@@ -4,7 +4,7 @@
 Everything is embedded so the page works as a single file, offline or hosted,
 except data/sim.json (the 2030 simulator's year of hourly data), which the page
 fetches only when someone opens the simulator, and data/plants.json and data/subs.json
-(smaller generators and substations), which load just after the map appears.
+(smaller generators and substations), which load just after the map appears, and data/places.json (town and village names), which loads when the map is first zoomed in.
 Pass --inline to embed everything in one self-contained file.
 """
 import sys
@@ -17,6 +17,7 @@ PARTS = {
     "__PYL__": "data/gridlines.json",
     "__ROUTES__": "data/routes.json",
     "__PLANTS__": "data/plants.json",
+    "__TOWNS__": "data/places.json",
     "__SUBS__": "data/subs.json",
     "__WINDA__": "data/windareas.json",
     "__XCHK__": "data/xchk.json",
@@ -39,7 +40,7 @@ def main():
     for key, path in PARTS.items():
         if key not in html:
             raise SystemExit(f"placeholder {key} missing from src/app.html")
-        if key in ("__PLANTS__", "__SUBS__") and not inline:
+        if key in ("__PLANTS__", "__SUBS__", "__TOWNS__") and not inline:
             html = html.replace(key, "null")
             continue
         text = (ROOT / path).read_text(encoding="utf-8").strip()

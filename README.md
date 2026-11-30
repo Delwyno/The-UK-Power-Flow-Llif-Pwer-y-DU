@@ -9,6 +9,7 @@ The map is a single self-contained web page (`index.html`). The `src/`, `data/` 
 **Map tab**
 - **Major sites.** Around 90 power stations, interconnectors and grid links, each with capacity, status and dates. Each has a route showing where its electricity typically goes, drawn along real 400 kV and 275 kV pylon lines.
 - **Smaller generators.** About 2,600 more from OpenStreetMap appear when you zoom in, including about 270 in Wales.
+- **Place names.** Cities, towns and villages are labelled as you zoom in, in English or Welsh, so you can see where a site is.
 - **Year slider (2026–2040).** Planned projects such as Wylfa, Hinkley Point C and Sizewell C switch on, and older nuclear stations close.
 - **Grid infrastructure layer.** Lines coloured by voltage, about 400 substations and offshore wind farm areas. Tapping a substation shows which mapped power stations route through it.
 - **Wales view.** Welsh capacity, the latest Welsh generation mix, and the links out of Wales.
@@ -113,6 +114,7 @@ data/subsidy.json     support scheme for each tracked wind farm, with sources (e
 data/queue.json       the connection queue by connection site (loads when needed)
 data/constraints.json NESO's daily constraint costs, for the cross-check (loads when needed)
 data/gazetteer.json   named substations and power stations from OpenStreetMap, for placing queue sites
+data/places.json      town and village names for the map (loads when you zoom in), from GeoNames, with Welsh names for places in Wales
 data/open/            open data: CSV files and index.json
 tools/build.py        assembles index.html from src/ and data/
 tools/update_snapshot.py   refreshes the offline snapshot, forecast accuracy, weekly digest and Wales figures (daily)
@@ -169,6 +171,7 @@ All feeds were confirmed working on the live site on 29 September 2026.
 |---|---|
 | Major sites: capacities, dates, notes | Compiled from public announcements; checked September 2026 |
 | Lines, substations, smaller generators, wind farm areas | © OpenStreetMap contributors, via Geofabrik (Open Database Licence) |
+| Town and city names (about 4,300 places of 1,000 people or more) | GeoNames (geonames.org), CC BY 4.0; Welsh names added by hand |
 | Historic generation mix and carbon intensity | NESO Data Portal |
 | Region boundaries (GSP regions grouped into 14 regions) | NESO Data Portal |
 | Live mix, regional and import carbon | NESO Carbon Intensity API |
