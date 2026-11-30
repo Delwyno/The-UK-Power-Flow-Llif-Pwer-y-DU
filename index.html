@@ -344,7 +344,7 @@ h3{font-size:.95rem;font-weight:600;margin:16px 0 4px}
 .feeds li{display:flex;gap:8px;padding:2px 0;color:var(--muted)}
 .feeds li b{color:var(--ink);font-weight:600}
 .ok{color:#2fa84f}.bad{color:var(--warn)}
-.tabs{display:flex;gap:0;margin:-4px calc(6px - var(--pp,16px)) 14px;border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none}
+.tabs{display:flex;gap:0;margin:-4px calc(6px - var(--pp,16px)) 14px;border-bottom:1px solid var(--rule);overflow-x:auto;scrollbar-width:none;position:sticky;top:-4px;z-index:4;background:var(--panel)}   /* stays in view while a long panel scrolls */
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{flex:none;white-space:nowrap}
 .tabs button{font:inherit;font-weight:600;font-size:.8rem;background:none;border:0;border-bottom:3px solid transparent;padding:6px 5px;color:var(--muted);cursor:pointer;margin-bottom:-1px}
@@ -3329,12 +3329,12 @@ function position(){
 }
 /* town and city names: appear as you zoom in, biggest places first, and never sit on top of a site, a site label or the controls */
 let TOWNS=TOWNP, townLoading=false;
-const TOWN_K=[0,2.8,4.5,7,10];   // rank 1 (cities) from zoom 2.8, rank 4 (small villages) from zoom 10
+const TOWN_K=[0,2.8,4.5,8,99];   // rank 1 (cities) from zoom 2.8, towns over 10,000 from zoom 8; villages (rank 4) are not drawn
 function drawTowns(boxes,fits,hit,hitObst){
   const k=zt.k;
   if(k<TOWN_K[1]){ gTown.selectAll('*').remove(); return; }
   if(!TOWNS){ if(!townLoading){ townLoading=true; lazyJSON('places').then(j=>{ TOWNS=j||[]; position(); }); } return; }
-  const maxRank=k>=TOWN_K[4]?4:k>=TOWN_K[3]?3:k>=TOWN_K[2]?2:1, cap=phoneW()?18:45, fs=phoneW()?.94:1;
+  const maxRank=k>=TOWN_K[3]?3:k>=TOWN_K[2]?2:1, cap=phoneW()?14:30, fs=phoneW()?.94:1;
   const out=[];
   for(const r of TOWNS){
     if(r[3]>maxRank) break;                      // the file is sorted by rank
@@ -5285,11 +5285,10 @@ function drawH2(){
     .attr('aria-label',s=>s.n).classed('on',s=>s.id===S.h2sel);
   const g=gH2.selectAll('g.h2s').data(on?H2.sites.filter(s=>!s.pts&&s.lat!=null):[],s=>s.id).join(en=>{ const g=en.append('g').attr('class','h2s').attr('tabindex',0).attr('role','button'); g.append('circle'); g.append('text'); g.append('title'); g.on('click',open).on('keydown',key); return g; });
   g.select('title').text(s=>`${s.n}: ${tr('h2s_'+s.st)}`);
-  const k=Math.min(1.5,Math.sqrt(Math.max(1,zt.k))), ph=(phoneW()?.85:1)*(tabOn?1:.8);
-  const rad=s=>Math.max(8.5,(6+Math.sqrt(s.mw||9)*1.7))*ph*k*(s.st==='sho'?.82:1);
+  const rad=s=>markerR({t:'x',mw:s.mw||9})*(phoneW()&&zt.k<SMALLK?.85:1)*(s.st==='sho'?.88:1);   // same size as the other site markers
   g.attr('aria-label',s=>`${s.n}: ${tr('h2s_'+s.st)}`).attr('data-st',s=>s.st).classed('on',s=>s.id===S.h2sel);
   g.select('circle').attr('r',rad).attr('class',null);
-  g.select('text').attr('font-size',s=>rad(s)*1.02).attr('y',s=>rad(s)*.36).html('H<tspan font-size=".64em" dy=".22em">2</tspan>');
+  g.select('text').attr('font-size',s=>rad(s)*1.08).attr('y',s=>rad(s)*.38).html('H<tspan font-size=".64em" dy=".22em">2</tspan>');
   g.sort((a,b)=>(b.mw||9)-(a.mw||9));
   positionH2();
 }
