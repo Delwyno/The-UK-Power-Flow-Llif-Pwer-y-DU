@@ -9,7 +9,7 @@ The map is a single self-contained web page (`index.html`). The `src/`, `data/` 
 **Map tab**
 - **Major sites.** Around 90 power stations, interconnectors and grid links, each with capacity, status and dates. Each has a route showing where its electricity typically goes, drawn along real 400 kV and 275 kV pylon lines.
 - **Smaller generators.** About 2,600 more from OpenStreetMap appear when you zoom in, including about 270 in Wales.
-- **Year slider (2026–2040).** Planned projects such as Wylfa, Hinkley Point C and Sizewell C switch on, and older nuclear stations close.
+- **Year slider (2026–2040).** Planned projects such as Gwyndod (Wylfa), Hinkley Point C and Sizewell C switch on, and older nuclear stations close.
 - **Grid infrastructure layer.** Lines coloured by voltage, about 400 substations and offshore wind farm areas. Tapping a substation shows which mapped power stations route through it.
 - **Wales view.** Welsh capacity, the latest Welsh generation mix, and the links out of Wales.
 - **Postcode check** (hosted version only). Local carbon intensity, the cleanest time in the next 24 hours, and the nearest sites.

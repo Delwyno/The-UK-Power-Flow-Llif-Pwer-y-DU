@@ -443,6 +443,662 @@
      -0.98
     ]
    ]
+  },
+  {
+   "id": "har2-aldbrough",
+   "n": "Aldbrough Hydrogen Pathfinder",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Aldbrough Pathfinder Ltd",
+   "reg": {
+    "en": "East Yorkshire",
+    "cy": "Dwyrain Swydd Efrog"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 53.83,
+   "lon": -0.12
+  },
+  {
+   "id": "har2-bardon",
+   "n": "Bardon Hill Hydrogen",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Hygen Energy Holdings",
+   "reg": {
+    "en": "East Midlands",
+    "cy": "Dwyrain Canolbarth Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 52.69,
+   "lon": -1.36
+  },
+  {
+   "id": "har2-binn",
+   "n": "Binn Ecopark Hydrogen Facility",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Binn Ecopark Hydrogen Ltd",
+   "reg": {
+    "en": "Scotland",
+    "cy": "Yr Alban"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 56.33,
+   "lon": -3.39
+  },
+  {
+   "id": "har2-creca",
+   "n": "Creca Hydrogen Facility",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Green Cat Hydrogen",
+   "reg": {
+    "en": "Scotland",
+    "cy": "Yr Alban"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 55.05,
+   "lon": -3.25
+  },
+  {
+   "id": "har2-fawley",
+   "n": "Fawley Green Hydrogen",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Hynamics UK",
+   "reg": {
+    "en": "South East",
+    "cy": "De Ddwyrain Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 50.83,
+   "lon": -1.34
+  },
+  {
+   "id": "har2-grangemouth",
+   "n": "Grangemouth Green Hydrogen",
+   "k": "el",
+   "mw": 200,
+   "st": "sho",
+   "dev": "RWE",
+   "reg": {
+    "en": "Scotland",
+    "cy": "Yr Alban"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding. The developer’s planned capacity is reported as 200 MW.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid. Adroddir mai capasiti arfaethedig y datblygwr yw 200 MW."
+   },
+   "src": [
+    16,
+    18
+   ],
+   "har2": true,
+   "lat": 56.01,
+   "lon": -3.71
+  },
+  {
+   "id": "har2-gh5",
+   "n": "Green Hydrogen 5",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Green Hydrogen 5 Ltd",
+   "reg": {
+    "en": "Wales",
+    "cy": "Cymru"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true
+  },
+  {
+   "id": "har2-grenian",
+   "n": "Grenian Hydrogen St Helens",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Grenian Hydrogen Ltd",
+   "reg": {
+    "en": "North West",
+    "cy": "Gogledd Orllewin Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 53.45,
+   "lon": -2.73
+  },
+  {
+   "id": "har2-harper",
+   "n": "Harper Lane Hydrogen",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Hygen Energy Holdings",
+   "reg": {
+    "en": "Greater London",
+    "cy": "Llundain Fwyaf"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 51.69,
+   "lon": -0.32
+  },
+  {
+   "id": "har2-hartlebury",
+   "n": "Hartlebury Green Hydrogen",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Carlton Power",
+   "reg": {
+    "en": "West Midlands",
+    "cy": "Gorllewin Canolbarth Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 52.34,
+   "lon": -2.24
+  },
+  {
+   "id": "har2-humberh2ub",
+   "n": "Humber H2ub",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Uniper Hydrogen UK",
+   "reg": {
+    "en": "East Midlands",
+    "cy": "Dwyrain Canolbarth Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 53.65,
+   "lon": -0.26
+  },
+  {
+   "id": "har2-irvine",
+   "n": "Irvine Green Hydrogen Project",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "ScottishPower",
+   "reg": {
+    "en": "Scotland",
+    "cy": "Yr Alban"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 55.61,
+   "lon": -4.67
+  },
+  {
+   "id": "har2-kemsley",
+   "n": "Lhyfe Kemsley",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Lhyfe",
+   "reg": {
+    "en": "South East",
+    "cy": "De Ddwyrain Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 51.36,
+   "lon": 0.73
+  },
+  {
+   "id": "har2-wallsend",
+   "n": "Lhyfe Wallsend",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Lhyfe",
+   "reg": {
+    "en": "North East",
+    "cy": "Gogledd Ddwyrain Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 54.99,
+   "lon": -1.53
+  },
+  {
+   "id": "har2-magor",
+   "n": "Magor Net Zero (South Wales Net Zero)",
+   "k": "el",
+   "mw": 20,
+   "st": "sho",
+   "dev": "Protium (Magor Net Zero Ltd)",
+   "reg": {
+    "en": "Wales",
+    "cy": "Cymru"
+   },
+   "asof": "2026-11",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the HAR2 shortlist. On 19 November 2026 Protium said the project had been invited to the invitation-to-offer stage, the first step towards a contract. No contract has been signed.",
+    "cy": "Ar restr fer HAR2. Ar 19 Tachwedd 2026 dywedodd Protium fod y prosiect wedi’i wahodd i’r cam gwahoddiad i gynnig, y cam cyntaf tuag at gontract. Nid oes contract wedi’i lofnodi."
+   },
+   "src": [
+    16,
+    17
+   ],
+   "har2": true,
+   "lat": 51.58,
+   "lon": -2.83,
+   "use": {
+    "en": "Hydrogen for Budweiser Brewing Group’s brewery in Monmouthshire.",
+    "cy": "Hydrogen ar gyfer bragdy Budweiser Brewing Group yn Sir Fynwy."
+   }
+  },
+  {
+   "id": "har2-pembroke",
+   "n": "Pembroke Green Hydrogen 1",
+   "k": "el",
+   "mw": 100,
+   "st": "sho",
+   "dev": "RWE",
+   "reg": {
+    "en": "Wales",
+    "cy": "Cymru"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding. The developer’s planned capacity is reported as 100 MW.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid. Adroddir mai capasiti arfaethedig y datblygwr yw 100 MW."
+   },
+   "src": [
+    16,
+    18
+   ],
+   "har2": true,
+   "lat": 51.69,
+   "lon": -4.98
+  },
+  {
+   "id": "har2-selmsmuir",
+   "n": "Selms Muir Hydrogen",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "European Energy UK",
+   "reg": {
+    "en": "Scotland",
+    "cy": "Yr Alban"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true
+  },
+  {
+   "id": "har2-shetland",
+   "n": "Shetland Hydrogen Project 1",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Statkraft",
+   "reg": {
+    "en": "Scotland",
+    "cy": "Yr Alban"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 60.45,
+   "lon": -1.25
+  },
+  {
+   "id": "har2-singleton",
+   "n": "Singleton Birch Kilns",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Centrica Energy Storage",
+   "reg": {
+    "en": "East Midlands",
+    "cy": "Dwyrain Canolbarth Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 53.57,
+   "lon": -0.4
+  },
+  {
+   "id": "har2-southtees",
+   "n": "South Tees Net Zero",
+   "k": "el",
+   "mw": 70,
+   "st": "sho",
+   "dev": "Protium (South Tees Net Zero Ltd)",
+   "reg": {
+    "en": "North East",
+    "cy": "Gogledd Ddwyrain Lloegr"
+   },
+   "asof": "2026-11",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the HAR2 shortlist. On 19 November 2026 Protium said the project had been invited to the invitation-to-offer stage, the first step towards a contract. No contract has been signed.",
+    "cy": "Ar restr fer HAR2. Ar 19 Tachwedd 2026 dywedodd Protium fod y prosiect wedi’i wahodd i’r cam gwahoddiad i gynnig, y cam cyntaf tuag at gontract. Nid oes contract wedi’i lofnodi."
+   },
+   "src": [
+    16,
+    17
+   ],
+   "har2": true,
+   "lat": 54.6,
+   "lon": -1.1,
+   "use": {
+    "en": "Up to 11,000 tonnes of green hydrogen a year for industrial customers across Teesside.",
+    "cy": "Hyd at 11,000 tunnell o hydrogen gwyrdd y flwyddyn i gwsmeriaid diwydiannol ledled Teesside."
+   }
+  },
+  {
+   "id": "har2-staustell",
+   "n": "St Austell Green Hydrogen",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Four Zeros Energy",
+   "reg": {
+    "en": "South West",
+    "cy": "De Orllewin Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 50.34,
+   "lon": -4.79
+  },
+  {
+   "id": "har2-strathallan",
+   "n": "Strathallan Hydrogen Facility",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Strathallan Hydrogen Ltd",
+   "reg": {
+    "en": "Scotland",
+    "cy": "Yr Alban"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 56.31,
+   "lon": -3.72
+  },
+  {
+   "id": "har2-teesph2",
+   "n": "Tees Green Hydrogen Phase 2",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "EDF Renewables Hydrogen",
+   "reg": {
+    "en": "North East",
+    "cy": "Gogledd Ddwyrain Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 54.575,
+   "lon": -1.16
+  },
+  {
+   "id": "har2-teesmorgen",
+   "n": "Teesside Green Hydrogen",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "MorGen Energy",
+   "reg": {
+    "en": "North East",
+    "cy": "Gogledd Ddwyrain Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 54.62,
+   "lon": -1.17
+  },
+  {
+   "id": "har2-tyseley",
+   "n": "Tyseley 10MW",
+   "k": "el",
+   "mw": 10,
+   "st": "sho",
+   "dev": "Motive Fuels",
+   "reg": {
+    "en": "West Midlands",
+    "cy": "Gorllewin Canolbarth Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding. The project name gives 10 MW.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid. Mae enw’r prosiect yn nodi 10 MW."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 52.45,
+   "lon": -1.83
+  },
+  {
+   "id": "har2-walsall",
+   "n": "Walsall Green Hydrogen",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "Carlton Power",
+   "reg": {
+    "en": "West Midlands",
+    "cy": "Gorllewin Canolbarth Lloegr"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 52.59,
+   "lon": -1.98
+  },
+  {
+   "id": "har2-whiteleeph2",
+   "n": "Whitelee Green Hydrogen Phase 2",
+   "k": "el",
+   "mw": null,
+   "st": "sho",
+   "dev": "ScottishPower",
+   "reg": {
+    "en": "Scotland",
+    "cy": "Yr Alban"
+   },
+   "asof": "2025-04",
+   "chk": "2026-11-30",
+   "txt": {
+    "en": "On the April 2025 shortlist for the second hydrogen funding round (HAR2). A place on the shortlist is not funding.",
+    "cy": "Ar y rhestr fer ym mis Ebrill 2025 ar gyfer ail rownd ariannu hydrogen (HAR2). Nid yw lle ar y rhestr fer yn golygu cyllid."
+   },
+   "src": [
+    16
+   ],
+   "har2": true,
+   "lat": 55.67,
+   "lon": -4.3
   }
  ],
  "src": {
@@ -505,6 +1161,56 @@
   "15": [
    "Deeside.com: HyNet CO₂ pipeline through Flintshire (May 2025)",
    "https://www.deeside.com/penspen-wins-contract-for-hynet-co%e2%82%82-pipeline-through-flintshire/"
+  ],
+  "16": [
+   "DESNZ: HAR2 shortlisted projects (Apr 2025)",
+   "https://www.gov.uk/government/publications/hydrogen-allocation-round-2-har2-projects/hydrogen-allocation-round-2-har2-shortlisted-projects"
+  ],
+  "17": [
+   "gasworld (Nov 2026): first HAR2 projects reach invitation to offer",
+   "https://www.gasworld.com/story/uks-long-delayed-second-hydrogen-funding-round-advances-first-projects/2264435.article/"
+  ],
+  "18": [
+   "H2 View: HAR2 shortlist capacities",
+   "https://h2-view.com/story/uk-government-shortlists-27-projects-totalling-875mw-in-har2/2124138.article"
   ]
- }
+ },
+ "changes": [
+  {
+   "d": "2026-11-19",
+   "id": "har2-southtees",
+   "kind": "h2",
+   "t": {
+    "en": "South Tees Net Zero (70 MW) became one of the first HAR2 projects invited to make an offer.",
+    "cy": "Roedd South Tees Net Zero (70 MW) ymhlith y prosiectau HAR2 cyntaf i gael eu gwahodd i gynnig."
+   }
+  },
+  {
+   "d": "2026-11-19",
+   "id": "har2-magor",
+   "kind": "h2",
+   "t": {
+    "en": "Magor Net Zero (20 MW, Monmouthshire) was invited to make an offer under HAR2 too.",
+    "cy": "Cafodd Magor Net Zero (20 MW, Sir Fynwy) ei wahodd i gynnig o dan HAR2 hefyd."
+   }
+  },
+  {
+   "d": "2026-06-26",
+   "id": "wylfa|nu",
+   "kind": "site",
+   "t": {
+    "en": "The new Wylfa power station was named Gwyndod, chosen by the local community.",
+    "cy": "Enwyd gorsaf bŵer newydd Wylfa yn Gwyndod, enw a ddewiswyd gan y gymuned leol."
+   }
+  },
+  {
+   "d": "2026-04-13",
+   "id": "wylfa|nu",
+   "kind": "site",
+   "t": {
+    "en": "Contract signed for three Rolls-Royce small modular reactors at Wylfa. Work starts on site.",
+    "cy": "Llofnodwyd contract ar gyfer tri adweithydd modiwlar bach Rolls-Royce yn Wylfa. Mae’r gwaith ar y safle’n dechrau."
+   }
+  }
+ ]
 }
