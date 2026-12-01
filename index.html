@@ -186,6 +186,7 @@ table.sites .ti svg{width:14px;height:14px;color:var(--c)}
 .moving .lf,.moving .link,.moving .flow,.moving .flowbase{vector-effect:non-scaling-stroke}
 .lf.still{animation:none;stroke-dasharray:none;opacity:.45}
 .mk.compact .ico{display:none}
+.mk.compact:not(.grp){opacity:.62}   /* the many small generators sit back so the bigger sites and place names read first */
 #map:active{cursor:grabbing}
 .land path{fill:var(--land);stroke:var(--coast);stroke-width:.5;vector-effect:non-scaling-stroke}
 .land path.uk{fill:var(--land-uk)}
@@ -400,7 +401,7 @@ h3{font-size:.95rem;font-weight:600;margin:16px 0 4px}
 .mk.fut .ico{color:var(--c)}
 .mk .ring{fill:none;stroke:var(--ink);stroke-width:2;display:none}
 .mk.on .ring{display:block}
-.mk .curt{fill:none;stroke:var(--warn);stroke-width:2.5;display:none;animation:pulse 1.4s ease-in-out infinite}
+.mk .curt{fill:none;stroke:var(--warn);stroke-width:1.8;display:none;animation:pulse 1.4s ease-in-out infinite}
 .mk.curtailed .curt{display:block}
 @keyframes pulse{50%{stroke-opacity:.25}}
 .od{cursor:pointer;stroke:var(--panel);stroke-width:.8}
@@ -419,9 +420,9 @@ h3{font-size:.95rem;font-weight:600;margin:16px 0 4px}
 .lbl{font:600 11.5px "Barlow",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--land-uk);stroke-width:3.5px;stroke-linejoin:round;pointer-events:none}
 .lbl.hub{font-size:12.5px;font-weight:700}
 .lbl.site{font-weight:600;font-size:11px;fill:var(--ink);opacity:.85}
-.town{font:500 10.5px "Barlow",sans-serif;fill:var(--muted);paint-order:stroke;stroke:var(--land-uk);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
-.town.t1{font-size:13px;font-weight:600;fill:var(--ink)}
-.town.t2{font-size:11.5px;fill:var(--ink);opacity:.85}
+.town{font:500 9.5px "Barlow",sans-serif;fill:var(--muted);paint-order:stroke;stroke:var(--land-uk);stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.town.t1{font-size:12px;font-weight:600;fill:var(--ink)}
+.town.t2{font-size:10.5px;fill:var(--ink);opacity:.8}
 .towndot{fill:var(--muted);opacity:.7;pointer-events:none}
 .moving .town,.moving .towndot{display:none}
 @media (max-width:599px){
@@ -3333,12 +3334,14 @@ function position(){
 }
 /* town and city names: appear as you zoom in, biggest places first, and never sit on top of a site, a site label or the controls */
 let TOWNS=TOWNP, townLoading=false;
-const TOWN_K=[0,2.8,4.5,8,99];   // rank 1 (cities) from zoom 2.8, towns over 10,000 from zoom 8; villages (rank 4) are not drawn
+const TOWN_K=[0,3,5,8.5,99];   // rank 1 (cities) from zoom 2.8, towns over 10,000 from zoom 8; villages (rank 4) are not drawn
 function drawTowns(boxes,fits,hit,hitObst){
   const k=zt.k;
   if(k<TOWN_K[1]){ gTown.selectAll('*').remove(); return; }
   if(!TOWNS){ if(!townLoading){ townLoading=true; lazyJSON('places').then(j=>{ TOWNS=j||[]; position(); }); } return; }
-  const maxRank=k>=TOWN_K[3]?3:k>=TOWN_K[2]?2:1, cap=phoneW()?14:30, fs=phoneW()?.94:1;
+  const maxRank=k>=TOWN_K[3]?3:k>=TOWN_K[2]?2:1, cap=phoneW()?10:22, fs=phoneW()?.94:1;
+  const h2p=(S.h2&&S.tab==='map'&&!S.sel&&!S.h2sel)?H2.sites.filter(z=>z.lat!=null&&!z.pts&&z.st!=='sho'||(z.st==='sho'&&k>=3&&z.lat!=null)).map(z=>xy([z.lat,z.lon])):[];
+  const clearH2=b=>!h2p.some(q=>b.x0<q[0]+11&&b.x1>q[0]-11&&b.y0<q[1]+11&&b.y1>q[1]-11);
   const out=[];
   for(const r of TOWNS){
     if(r[3]>maxRank) break;                      // the file is sorted by rank
@@ -3348,7 +3351,7 @@ function drawTowns(boxes,fits,hit,hitObst){
     const w=name.length*(r[3]===1?7:5.6)*fs+4;   // estimated width, so no layout pass is needed
     const x0=p[0]+5, y0=p[1]-8;
     const tryB=[{x:p[0]+5,a:'start',b:{x0:p[0]-3,x1:p[0]+5+w,y0:p[1]-8,y1:p[1]+5}},{x:p[0]-5,a:'end',b:{x0:p[0]-5-w,x1:p[0]+3,y0:p[1]-8,y1:p[1]+5}}];
-    const c=tryB.find(c=>fits(c.b)&&!hit(c.b)&&!hitObst(c.b,null));
+    const c=tryB.find(c=>fits(c.b)&&clearH2(c.b)&&!hit(c.b)&&!hitObst(c.b,null));
     if(!c) continue;
     boxes.push(c.b); out.push({k:r[0]+r[1],n:name,p,c,rk:r[3]});
     if(out.length>=cap) break;
@@ -5331,7 +5334,7 @@ function drawH2(){
     .attr('aria-label',s=>s.n).classed('on',s=>s.id===S.h2sel);
   const g=gH2.selectAll('g.h2s').data(on?H2.sites.filter(s=>!s.pts&&s.lat!=null):[],s=>s.id).join(en=>{ const g=en.append('g').attr('class','h2s').attr('tabindex',0).attr('role','button'); g.append('circle'); g.append('text'); g.append('title'); g.on('click',open).on('keydown',key); return g; });
   g.select('title').text(s=>`${s.n}: ${tr('h2s_'+s.st)}`);
-  const rad=s=>markerR({t:'x',mw:s.mw||9})*(phoneW()&&zt.k<SMALLK?.85:1)*(s.st==='sho'?.88:1);   // same size as the other site markers
+  const rad=s=>markerR({t:'x',mw:s.mw||9})*(phoneW()&&zt.k<SMALLK?.85:1)*(s.st==='sho'?.88:1)*(tabOn?1:.9);   // same size as the other site markers
   g.attr('aria-label',s=>`${s.n}: ${tr('h2s_'+s.st)}`).attr('data-st',s=>s.st).classed('on',s=>s.id===S.h2sel);
   g.select('circle').attr('r',rad).attr('class',null);
   g.select('text').attr('font-size',s=>rad(s)*1.08).attr('y',s=>rad(s)*.38).html('H<tspan font-size=".64em" dy=".22em">2</tspan>');
@@ -5340,7 +5343,7 @@ function drawH2(){
 }
 function positionH2(){ if(!gH2) return;
   gH2.selectAll('g.h2s').attr('transform',s=>{ const p=xy([s.lat,s.lon]); return `translate(${p[0]},${p[1]})`; })
-    .style('display',s=>(s.st==='sho'&&S.tab!=='hydrogen'&&zt.k<3)?'none':null);   // shortlisted sites appear when zoomed in, so the first view stays uncluttered
+    .style('display',s=>S.tab==='hydrogen'?null:(s.st==='sho'&&zt.k<3)||(['pre','pau','pla'].includes(s.st)&&zt.k<2)?'none':null);   // zoomed out only the funded sites show; the rest appear as you zoom in
   gH2.selectAll('path.h2pipe').attr('d',s=>d3.line()(s.pts.map(xy)));
 }
 
