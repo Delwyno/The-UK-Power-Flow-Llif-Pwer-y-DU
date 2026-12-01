@@ -89,7 +89,7 @@ jobs:
           mkdir "$RUNNER_TEMP/pub"
           # keep the other kind of card (daily files stay when a weekly card is made, and the other way round)
           if git clone -q --depth 1 -b daily-card "$URL" "$RUNNER_TEMP/old" 2>/dev/null; then
-            find "$RUNNER_TEMP/old" -maxdepth 1 -type f \( -name '*.png' -o -name '*.txt' -o -name '*.json' \) -exec cp {} "$RUNNER_TEMP/pub/" \;
+            find "$RUNNER_TEMP/old" -maxdepth 1 -type f \( -name '*.png' -o -name '*.txt' -o -name '*.json' -o -name '*.mp4' \) -exec cp {} "$RUNNER_TEMP/pub/" \;
           fi
           cp "$RUNNER_TEMP"/card/*.png "$RUNNER_TEMP"/card/*.txt "$RUNNER_TEMP"/card/*.json "$RUNNER_TEMP/pub/"
           cd "$RUNNER_TEMP/pub"
