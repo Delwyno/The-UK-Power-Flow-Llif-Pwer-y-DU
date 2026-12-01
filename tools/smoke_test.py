@@ -12,8 +12,8 @@ Screenshots of anything that fails go in --out.
 
   python3 tools/smoke_test.py [--out DIR] [--offline --d3 PATH]
 
---offline blocks every outside address (live feeds, fonts, the d3 library), serving d3 from PATH instead, so the test
-runs with no network; the map then shows its built-in snapshot. The GitHub workflow runs it online.
+--offline blocks every outside address (live feeds, fonts, the d3 library), so the test runs with no network; the map then
+shows its built-in snapshot. --d3 PATH serves d3 from a local file, online or offline. The GitHub workflow runs it online.
 Exit status 1 if anything failed.
 """
 import argparse
@@ -66,8 +66,8 @@ def main():
             pg.on("pageerror", lambda e: errs.append(str(e)[:300]))
             if a.offline:
                 pg.route(lambda u: not u.startswith("http://127.0.0.1"), lambda r: r.abort())
-                if d3:
-                    pg.route("**/d3.min.js", lambda r: r.fulfill(body=d3, content_type="application/javascript"))
+            if d3:   # a local copy of d3, for machines that can't reach its CDN
+                pg.route("**/d3.min.js", lambda r: r.fulfill(body=d3, content_type="application/javascript"))
             pg.goto(url, wait_until="load")
             pg.wait_for_timeout(4000)
             pg.evaluate("[...document.querySelectorAll('button')].filter(b=>/^(Got it|Iawn)$/.test(b.innerText.trim())).forEach(b=>b.click())")
