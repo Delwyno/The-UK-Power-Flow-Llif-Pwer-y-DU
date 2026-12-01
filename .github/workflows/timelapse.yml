@@ -1,0 +1,63 @@
+# Time-lapse: on Monday mornings, record the map's "Replay the last 7 days" as a 15-second square video, in English and
+# Welsh, ready to post. Published next to the weekly cards on the daily-card branch:
+#   https://raw.githubusercontent.com/<owner>/<repo>/daily-card/timelapse-en.mp4   (and timelapse-cy.mp4)
+# The map's Curtailment > Costs > "Share the week" block links to them. Nothing is posted anywhere automatically.
+name: Time-lapse
+
+on:
+  schedule:
+    - cron: "41 7 * * 1"      # Mondays about 07:41 UK time, after the daily data refresh; GitHub can run scheduled jobs late
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-card          # shares the branch with the card workflow, so the two never push at once
+  cancel-in-progress: false
+
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the browser tooling and ffmpeg
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          command -v ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+
+      - name: Record the week
+        run: python3 tools/timelapse.py --out "$RUNNER_TEMP/film"
+
+      - name: Keep a dated copy (14 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: timelapse
+          path: ${{ runner.temp }}/film/*.mp4
+          retention-days: 14
+
+      - name: Publish to the daily-card branch
+        run: |
+          set -e
+          URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          mkdir "$RUNNER_TEMP/pub"
+          if git clone -q --depth 1 -b daily-card "$URL" "$RUNNER_TEMP/old" 2>/dev/null; then
+            find "$RUNNER_TEMP/old" -maxdepth 1 -type f \( -name '*.png' -o -name '*.txt' -o -name '*.json' -o -name '*.mp4' \) -exec cp {} "$RUNNER_TEMP/pub/" \;
+          fi
+          cp "$RUNNER_TEMP"/film/*.mp4 "$RUNNER_TEMP/pub/"
+          cd "$RUNNER_TEMP/pub"
+          git init -q -b daily-card
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Time-lapse for the week to $(date -u +%F)"
+          git push -q -f "$URL" HEAD:daily-card
