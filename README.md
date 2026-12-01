@@ -111,6 +111,8 @@ data/bmu_fuel.json    which BM units are wind and which are gas (from Elexon; ca
 data/health.json      data freshness report, written by tools/health.py
 data/hydrogen.json    hydrogen projects and pipeline, curated by hand with sources and status dates
 data/watch.json        extra web pages the weekly source check keeps an eye on
+data/methods.json      the “How this map works” text, English and Welsh (loads when first opened)
+data/corrections.json  the changes and corrections log shown under “How accurate is this?”
 data/subsidy.json     support scheme for each tracked wind farm, with sources (edit by hand)
 data/queue.json       the connection queue by connection site (loads when needed)
 data/constraints.json NESO's daily constraint costs, for the cross-check (loads when needed)
@@ -126,6 +128,8 @@ tools/update_neso.py       refreshes the connection queue and official constrain
 tools/export_open.py       writes the open data CSVs (daily)
 tools/daily_card.py        draws yesterday's shareable cards and post text, in English and Welsh (daily)
 tools/check_sources.py     weekly: flags cited web pages that have changed, moved or disappeared (opens one GitHub issue)
+tools/smoke_test.py        opens the map in a headless browser and clicks through every tab; run on every change
+tools/timelapse.py         records the last 7 days as a 15-second video, English and Welsh (Mondays)
 tools/requirements.txt
 ```
 

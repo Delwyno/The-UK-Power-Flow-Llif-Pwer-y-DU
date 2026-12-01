@@ -29,6 +29,7 @@ PARTS = {
     "__SUBSIDY__": "data/subsidy.json",
     "__HYDROGEN__": "data/hydrogen.json",
     "__ANALYTICS__": "data/analytics.json",
+    "__METHODS__": "data/methods.json",
 }
 
 def main():
@@ -40,7 +41,7 @@ def main():
     for key, path in PARTS.items():
         if key not in html:
             raise SystemExit(f"placeholder {key} missing from src/app.html")
-        if key in ("__PLANTS__", "__SUBS__", "__TOWNS__") and not inline:
+        if key in ("__PLANTS__", "__SUBS__", "__TOWNS__", "__METHODS__") and not inline:
             html = html.replace(key, "null")
             continue
         text = (ROOT / path).read_text(encoding="utf-8").strip()

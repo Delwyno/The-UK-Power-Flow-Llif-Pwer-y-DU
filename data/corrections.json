@@ -1,0 +1,7 @@
+[
+ {"d":"2026-12-01","k":"fix","en":"Bubble labels for turned-down wind sat behind the wind farm markers and could not be read. Moved above each circle.","cy":"Roedd labeli’r swigod gwynt a droddwyd i lawr y tu ôl i farcwyr y ffermydd gwynt ac nid oedd modd eu darllen. Wedi’u symud uwchben pob cylch."},
+ {"d":"2026-11-30","k":"update","en":"Wylfa’s new power station renamed Gwyndod, the name GBE-N announced in June 2026.","cy":"Ailenwyd gorsaf bŵer newydd Wylfa yn Gwyndod, yr enw a gyhoeddodd GBE-N ym mis Mehefin 2026."},
+ {"d":"2026-11-30","k":"update","en":"Added the 27 projects on the April 2025 hydrogen shortlist (HAR2), marked as shortlisted, not funded. South Tees and Magor updated to say they were invited to make an offer on 19 November 2026.","cy":"Ychwanegwyd y 27 prosiect ar restr fer hydrogen Ebrill 2025 (HAR2), wedi’u marcio fel rhai ar y rhestr fer, nid wedi’u hariannu. Diweddarwyd South Tees a Magor i ddweud iddyn nhw gael eu gwahodd i gynnig ar 19 Tachwedd 2026."},
+ {"d":"2026-11-30","k":"fix","en":"Hydrogen markers on the main map could not be tapped where they overlapped a region’s carbon circle. Fixed.","cy":"Nid oedd modd tapio marcwyr hydrogen ar y prif fap lle’r oedden nhw’n gorgyffwrdd â chylch carbon rhanbarth. Wedi’i drwsio."},
+ {"d":"2026-11-20","k":"fix","en":"The 12-month cost total showed dates without years, so it was unclear which year each end fell in. Years added.","cy":"Roedd cyfanswm costau 12 mis yn dangos dyddiadau heb flynyddoedd, felly nid oedd yn glir ym mha flwyddyn yr oedd pob pen. Ychwanegwyd blynyddoedd."}
+]
