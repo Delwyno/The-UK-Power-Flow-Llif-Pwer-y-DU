@@ -624,6 +624,10 @@ h3{font-size:.95rem;font-weight:600;margin:16px 0 4px}
 .h2layer g.h2s[data-st=sho] circle{stroke-width:2;stroke-dasharray:.1 3.6;stroke-linecap:round}
 .h2layer g.h2s text{fill:#fff;font-family:"Barlow Semi Condensed",sans-serif;font-weight:800;text-anchor:middle;pointer-events:none}
 .h2layer g.h2s[data-st=pau] text,.h2layer g.h2s[data-st=pre] text,.h2layer g.h2s[data-st=pla] text,.h2layer g.h2s[data-st=sho] text{fill:#2aa7e0}
+#map .culayer{pointer-events:none}
+.culayer circle{fill:#d6333a;fill-opacity:.2;stroke:#d6333a;stroke-opacity:.75;stroke-width:1.4}
+.culayer text{font:700 10px "Barlow Semi Condensed",sans-serif;fill:#b3262c;text-anchor:middle;paint-order:stroke;stroke:var(--panel);stroke-width:3px;stroke-linejoin:round}
+.sharecard{display:block;width:100%;height:auto;border-radius:10px;margin:.6rem 0;border:1px solid var(--rule)}
 details.recent{margin:.5rem 0 .75rem;border:1px solid var(--line,#d9dee3);border-radius:10px;padding:.35rem .7rem}
 details.recent summary{cursor:pointer;font-weight:600}
 .chglist{list-style:none;margin:.4rem 0 .2rem;padding:0}
@@ -2346,7 +2350,7 @@ en:{sp_h:'Electricity supply',sp_t:'Generation on the transmission grid plus imp
  pr_avg:'Average switch-off price over the last 30 days: {list}.',pr_avg_ro:'Renewables Obligation {v}',pr_avg_ic:'early CfDs {v}',pr_avg_cfd:'auction CfDs {v}',
  pr_note:'Price is each wind farm’s payments divided by the energy it was turned down by. Farms turned down by less than 200 MWh are left out.',
  sub_h:'Support scheme:',sub_price:'Switch-off price over the last 30 days: {v}.',
- sub_why_ro:'Each MWh earns certificates worth well over £50, so switching off costs it that income.',sub_why_ic:'Its guaranteed price is far above today’s market price, and it loses the top-up on every MWh it doesn’t generate.',
+ sub_k:'Strike price {a} in 2012 prices, about {b} in 2024 prices{part}.',sub_k_up:'Wholesale price in the latest half-hour: {m}. At that price the top-up is about {g} on each MWh it generates. Payments follow inflation, so the real figure is a little higher.',sub_k_dn:'Wholesale price in the latest half-hour: {m}, above its strike price, so it pays the difference back on each MWh.',sub_k_part:' (on {mw} MW of its capacity)',c_cub:'Turned-down wind',cub_t:'Circle size: wind turned down at each farm over the last 30 days. Tap the farm to open it.',cub_ttl:'{n}: {g} turned down in 30 days',card_h:'Share the week',card_t:'A ready-made card for LinkedIn or WhatsApp, made on Monday mornings from the figures on this page. The post text goes with it.',card_week:'Last week',card_day:'Yesterday',card_land:'Download wide',card_port:'Download tall',card_copy:'Copy the post text',card_copied:'Copied',card_none:'The card has not been made yet.',card_alt:'Card summarising {w} on the grid',sub_why_ro:'Each MWh earns certificates worth well over £50, so switching off costs it that income.',sub_why_ic:'Its guaranteed price is far above today’s market price, and it loses the top-up on every MWh it doesn’t generate.',
  sub_why_cfd:'Its guaranteed price is close to the market price, so little top-up is lost when it’s switched off.',sub_why_part:'Only part of its output has a guaranteed price near the market price, so switching off costs it relatively little.',
  wk_chip:'{v} of wind turned down',wk_btn:'Replay the last 7 days',wk_h:'The last 7 days, hour by hour',wk_meta:'The {n} stations that report to Elexon',wk_live:'Back to live',wk_slider:'Hour to show',
  wk_gen:'Generating',wk_gen_s:'reporting stations',wk_cut:'Wind turned down',wk_cut_s:'this hour',wk_top:'Turned down most this hour',wk_none:'No wind was being turned down this hour.',
@@ -2549,7 +2553,7 @@ cy:{sp_h:'Cyflenwad trydan',sp_t:'Cynhyrchu ar y grid trawsyrru ynghyd â mewnfo
  pr_avg:'Pris diffodd cyfartalog dros y 30 diwrnod diwethaf: {list}.',pr_avg_ro:'Rhwymedigaeth Ynni Adnewyddadwy {v}',pr_avg_ic:'CfDs cynnar {v}',pr_avg_cfd:'CfDs arwerthiant {v}',
  pr_note:'Y pris yw taliadau pob fferm wynt wedi’u rhannu â’r ynni y cafodd ei throi i lawr. Mae ffermydd a gafodd eu troi i lawr o lai na 200 MWh wedi’u gadael allan.',
  sub_h:'Cynllun cymorth:',sub_price:'Pris diffodd dros y 30 diwrnod diwethaf: {v}.',
- sub_why_ro:'Mae pob MWh yn ennill tystysgrifau sy’n werth ymhell dros £50, felly mae diffodd yn costio’r incwm hwnnw iddi.',sub_why_ic:'Mae ei phris gwarantedig ymhell uwchlaw pris y farchnad heddiw, ac mae’n colli’r atodiad ar bob MWh nad yw’n ei gynhyrchu.',
+ sub_k:'Pris streic {a} ym mhrisiau 2012, tua {b} ym mhrisiau 2024{part}.',sub_k_up:'Pris cyfanwerthu yn yr hanner awr ddiweddaraf: {m}. Ar y pris hwnnw mae’r ychwanegiad tua {g} ar bob MWh y mae’n ei gynhyrchu. Mae taliadau’n dilyn chwyddiant, felly mae’r ffigur go iawn ychydig yn uwch.',sub_k_dn:'Pris cyfanwerthu yn yr hanner awr ddiweddaraf: {m}, uwchlaw ei bris streic, felly mae’n talu’r gwahaniaeth yn ôl ar bob MWh.',sub_k_part:' (ar {mw} MW o’i gapasiti)',c_cub:'Gwynt wedi’i droi i lawr',cub_t:'Maint y cylch: gwynt a droddwyd i lawr ym mhob fferm dros y 30 diwrnod diwethaf. Tapiwch y fferm i’w hagor.',cub_ttl:'{n}: {g} wedi’i droi i lawr mewn 30 diwrnod',card_h:'Rhannu’r wythnos',card_t:'Cerdyn parod ar gyfer LinkedIn neu WhatsApp, a wneir fore Llun o’r ffigurau ar y dudalen hon. Daw testun y post gydag ef.',card_week:'Yr wythnos ddiwethaf',card_day:'Ddoe',card_land:'Lawrlwytho llydan',card_port:'Lawrlwytho tal',card_copy:'Copïo testun y post',card_copied:'Wedi’i gopïo',card_none:'Nid yw’r cerdyn wedi’i wneud eto.',card_alt:'Cerdyn yn crynhoi {w} ar y grid',sub_why_ro:'Mae pob MWh yn ennill tystysgrifau sy’n werth ymhell dros £50, felly mae diffodd yn costio’r incwm hwnnw iddi.',sub_why_ic:'Mae ei phris gwarantedig ymhell uwchlaw pris y farchnad heddiw, ac mae’n colli’r atodiad ar bob MWh nad yw’n ei gynhyrchu.',
  sub_why_cfd:'Mae ei phris gwarantedig yn agos at bris y farchnad, felly ychydig o atodiad sy’n cael ei golli pan gaiff ei diffodd.',sub_why_part:'Dim ond rhan o’i hallbwn sydd â phris gwarantedig agos at bris y farchnad, felly mae diffodd yn costio cymharol ychydig iddi.',
  wk_chip:'{v} o wynt wedi’i droi i lawr',wk_btn:'Ail-chwarae’r 7 diwrnod diwethaf',wk_h:'Y 7 diwrnod diwethaf, awr wrth awr',wk_meta:'Y {n} gorsaf sy’n adrodd i Elexon',wk_live:'Yn ôl i’r byw',wk_slider:'Yr awr i’w dangos',
  wk_gen:'Yn cynhyrchu',wk_gen_s:'gorsafoedd sy’n adrodd',wk_cut:'Gwynt wedi’i droi i lawr',wk_cut_s:'yr awr hon',wk_top:'Wedi’u troi i lawr fwyaf yr awr hon',wk_none:'Doedd dim gwynt yn cael ei droi i lawr yr awr hon.',
@@ -3057,7 +3061,7 @@ function liveMW(d){ if(S.wk&&WK) return wkMW(d); const r=realMW(d); if(r!=null) 
 const liveNow = () => S.live && S.year===2026;
 
 /* ---------------- state + helpers ---------------- */
-const S = {year:2026, types:new Set(Object.keys(T)), future:true, h2:true, grid:true, live:true, pyl:true, osm:true, sel:null, view:'overview', tab:'map', replayIdx:null, pc:null, infra:false, reg:true, cmpA:2026, cmpB:2035, cmp:false};
+const S = {year:2026, types:new Set(Object.keys(T)), future:true, h2:true, cub:false, grid:true, live:true, pyl:true, osm:true, sel:null, view:'overview', tab:'map', replayIdx:null, pc:null, infra:false, reg:true, cmpA:2026, cmpB:2035, cmp:false};
 const pc = k => Array.isArray(k) ? {c:k} : {n:pn(k), c:[P[k][1],P[k][2]], hub:!!P[k][3], k};
 const fmtMW = mw => mw>=1000 ? (mw/1000).toFixed(mw>=10000?0:1).replace(/\.0$/,'')+' GW' : Math.round(mw)+' MW';
 const fmtLive = mw => mw>=1000 ? fmtMW(Math.round(mw/10)*10) : (mw<20? Math.round(mw) : Math.round(mw/5)*5)+' MW';
@@ -3246,7 +3250,7 @@ function render(){
   mg.sort((a,b)=>b.mw-a.mw);
   if(sel&&!sel.osm&&!sel.sub&&!sel.region) mg.filter(d=>d===sel).raise();
   gReg.raise();
-  drawQueue(); drawH2();
+  drawQueue(); drawH2(); drawCu();
   // live flows for everything
   const lf=[];
   if(liveNow()) vis.forEach(d=>{
@@ -3282,7 +3286,7 @@ function position(){
   gMarks.selectAll('g.mk').attr('transform',d=>{const p=xy(d.t==='ic'?pc(d.g).c:d.c);return `translate(${p[0]},${p[1]})`;});
   gLive.selectAll('path').attr('d',d=>pathD(d.pts));
   gReg.selectAll('g.rg').attr('transform',d=>{const p=xy(d.c);return `translate(${p[0]},${p[1]})`;});
-  positionQueue(); positionH2();
+  positionQueue(); positionH2(); positionCu();
   gRoute.selectAll('path.flowbase,path.flow').attr('d',d=>pathD(d.pts));
   gRoute.selectAll('circle.st').attr('cx',d=>xy(d.c)[0]).attr('cy',d=>xy(d.c)[1]);
   gPc.selectAll('circle').attr('cx',d=>xy(d.c)[0]).attr('cy',d=>xy(d.c)[1]);
@@ -3746,14 +3750,14 @@ function curtailPanel(){
   const liveLine=`<p><b>${tc==null?tr('st_c_need'):tc>5?tr('st_c_live',{v:fmtLive(tc)}):tr('st_c_none')}</b>${tc>5&&LIVE.curtPay&&Object.keys(LIVE.curtPay).length?' '+tr('curt_tot_pay',{p:fmtGBP(Object.values(LIVE.curtPay).reduce((a,b)=>a+b,0))}):''}</p>`;
   let h=tabs()+`<h2>${tr('cu_h')}</h2><p>${tr('cu_t')}</p><div class="seg" role="tablist" aria-label="${tr('tab_cu')}" style="grid-template-columns:repeat(3,1fr)">${[['farms','cu_s_farms'],['costs','cu_s_costs'],['why','cu_s_why']].map(([k,l])=>`<button role="tab" data-cu="${k}" aria-selected="${S.cu===k}">${tr(l)}</button>`).join('')}</div>`;
   if(S.cu==='costs') h+=liveLine+costBlock();
-  else if(S.cu==='farms') h+=liveCurtBox()+todayBox()+(location.protocol.startsWith('http')?wkButton():'')+curtTrack()+(haveCur?pricesBlock()+officialBlock():'');
+  else if(S.cu==='farms') h+=`<p class="fine">${tr('cub_t')}</p>`+liveCurtBox()+todayBox()+(location.protocol.startsWith('http')?wkButton():'')+curtTrack()+(haveCur?pricesBlock()+officialBlock():'');
   else h+=`<div class="story"><h3>${tr('st_c_h')}</h3><p>${tr('st_c_t')}</p>
   <div class="cibig" style="grid-template-columns:1fr 1fr"><div><b>£380m</b><span>${tr('st_c_wind')}</span></div><div><b>£1.08bn</b><span>${tr('st_c_gas')}</span></div></div>
   <div class="cibig" style="grid-template-columns:1fr 1fr"><div><b>10.2 TWh</b><span>${tr('st_c_twh')}</span></div><div><b>≈4.0 Mt</b><span>${tr('st_c_co2')}</span></div></div>
   <p class="fine">${tr('st_c_ctx')} <a href="https://www.wind-watch.org/news/2025/12/30/britain-spent-1-5bn-in-2025-to-turn-off-wind-farms-and-fire-up-gas-plants-when-electric-grid-couldnt-cope/" target="_blank" rel="noopener">${tr('st_c_src')} ↗</a> · <a href="https://eandt.theiet.org/2026/01/22/record-wasted-wind-power-2025-could-have-powered-every-home-london" target="_blank" rel="noopener">${tr('st_c_src2')} ↗</a> ${tr('st_c_co2note')}</p>
   ${scenarioBlock()}
   <button class="pbtn ghost" data-k="egl2|grid">${tr('st_c_btn')}</button></div>`;
-  $p.innerHTML=h; wireTabs(); wirePanel();
+  $p.innerHTML=h; wireTabs(); wirePanel(); wireCards();
   $p.querySelectorAll('[data-cu]').forEach(b=>b.onclick=()=>{ S.cu=b.dataset.cu; panel(); $p.scrollTop=0; });
   const chart=(id,draw,kind)=>{ const el=document.getElementById(id); if(el){ draw(el); makeZoomable(el,kind); } };
   chart('chcurt',drawCurt,'curtd'); chart('choc',drawOC,'oc'); chart('chtoday',drawToday,'today'); chart('chcostd',drawCostD,'costd'); chart('chgasd',drawGasD,'gasd'); chart('chcostm',drawCostMonths,'costm');
@@ -4236,9 +4240,9 @@ function buildChrome(){
   yr.setAttribute('aria-label',tr('year')); svg.attr('aria-label',tr('maplabel'));
   const groups={ovl:document.getElementById('lg-ovl'),gen:document.getElementById('lg-gen'),net:document.getElementById('lg-net')};
   Object.values(groups).forEach(g=>g.innerHTML='');
-  const tog=[['live','c_live','livechip','ovl'],['future','c_future','ring','ovl'],['reg','c_reg','dots','ovl'],...Object.keys(T).map(t=>[t,'t_'+t,'type',t==='ic'?'net':'gen']),['h2','c_h2','h2','gen'],['grid','c_grid','line','net'],['pyl','c_pyl','pyl','net'],['infra','c_infra','pyl','net'],['osm','c_osm','dots','gen']];
+  const tog=[['live','c_live','livechip','ovl'],['future','c_future','ring','ovl'],['reg','c_reg','dots','ovl'],['cub','c_cub','dots','ovl'],...Object.keys(T).map(t=>[t,'t_'+t,'type',t==='ic'?'net':'gen']),['h2','c_h2','h2','gen'],['grid','c_grid','line','net'],['pyl','c_pyl','pyl','net'],['infra','c_infra','pyl','net'],['osm','c_osm','dots','gen']];
   tog.forEach(([k,lab,cls,grpn])=>{
-    const b=document.createElement('button'); b.className='chip '+(cls==='type'||cls==='h2'?'':cls); b.dataset.k=k;
+    const b=document.createElement('button'); b.className='chip '+(cls==='type'||cls==='h2'?'':cls); b.dataset.k=k; if(k==='cub') b.title=tr('cub_t');
     const on = cls==='type'? S.types.has(k) : S[k]; b.setAttribute('aria-pressed',on);
     if(cls==='type'){ b.style.setProperty('--c',col(k)); b.innerHTML=`<span class="ib">${icon(k)}</span>${tr(lab)}`; } else if(cls==='h2'){ b.style.setProperty('--c',H2COL); b.innerHTML=`<span class="ib">${h2Sym('op',18)}</span>${tr(lab)}`; } else b.innerHTML=`<i></i>${tr(lab)}`;
     b.onclick=()=>{ if(cls==='type'){ S.types.has(k)?S.types.delete(k):S.types.add(k); b.setAttribute('aria-pressed',S.types.has(k)); } else { S[k]=!S[k]; b.setAttribute('aria-pressed',S[k]); } render(); panel(); renderQV(); };
@@ -4887,6 +4891,25 @@ const wPaid = t => t.wp!=null?t.wp:t.wg;           // paid to wind farms (days n
 const wBack = t => t.wr||0;                        // paid BACK by wind farms that bid positive prices to be turned down
 const costTotal = x => wPaid(x.t)+(x.t.gg||0);     // what was paid out
 const costNet = x => (x.t.wg||0)+(x.t.gg||0);      // net of receipts: the one comparable with NESO's own total
+/* ---- ready-made share cards: made by tools/daily_card.py (GitHub Action) and published to the daily-card branch ---- */
+const CARD_BASE='https://raw.githubusercontent.com/delwyno/The-UK-Power-Flow-Llif-Pwer-y-DU/daily-card/';
+function cardUrl(kind,shape){ return CARD_BASE+'card-'+(kind==='week'?'week-':'')+LANG+'-'+shape+'.png'; }
+function cardBlock(){
+  if(!location.protocol.startsWith('http')) return '';
+  const k=S.cardKind==='day'?'day':'week';
+  return `<h3 class="cth">${tr('card_h')}</h3><p>${tr('card_t')}</p>
+    <div class="seg" role="tablist" style="grid-template-columns:repeat(2,1fr)">${['week','day'].map(x=>`<button role="tab" data-cardk="${x}" aria-selected="${x===k}">${tr('card_'+x)}</button>`).join('')}</div>
+    <img class="sharecard" src="${cardUrl(k,'landscape')}?t=${Math.floor(Date.now()/3e5)}" alt="${tr('card_alt',{w:tr('card_'+k).toLowerCase()})}" loading="lazy">
+    <div class="row"><button class="pbtn" data-cardd="landscape">${tr('card_land')}</button><button class="pbtn" data-cardd="portrait">${tr('card_port')}</button><button class="pbtn ghost" id="cardcopy">${tr('card_copy')}</button></div>`;
+}
+function wireCards(){
+  $p.querySelectorAll('img.sharecard').forEach(i=>i.addEventListener('error',()=>{ const m=document.createElement('p'); m.className='meta'; m.textContent=tr('card_none'); i.replaceWith(m); },{once:true}));
+  $p.querySelectorAll('[data-cardk]').forEach(b=>b.onclick=()=>{ S.cardKind=b.dataset.cardk; rerender(); });
+  $p.querySelectorAll('[data-cardd]').forEach(b=>b.onclick=async()=>{ const k=S.cardKind==='day'?'day':'week', shape=b.dataset.cardd;
+    try{ const r=await fetch(cardUrl(k,shape)); if(!r.ok) throw 0; const u=URL.createObjectURL(await r.blob()), a=document.createElement('a'); a.href=u; a.download=`uk-power-flow-${k}-${LANG}-${shape}.png`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(u),2000); }catch(e){ window.open(cardUrl(k,shape),'_blank','noopener'); } });
+  const cc=document.getElementById('cardcopy'); if(cc) cc.onclick=async()=>{ const k=S.cardKind==='day'?'day':'week';
+    try{ const r=await fetch(CARD_BASE+'post-'+(k==='week'?'week-':'')+LANG+'.txt'); if(!r.ok) throw 0; await navigator.clipboard.writeText(await r.text()); const o=cc.textContent; cc.textContent=tr('card_copied'); setTimeout(()=>cc.textContent=o,1800); }catch(e){ cc.textContent=tr('card_none'); } };
+}
 function costBlock(){
   loadToday();
   const have=need(['cost','con','cur'],()=>{ if(S.tab==='curtail'&&!S.sel) rerender(); });
@@ -4923,7 +4946,7 @@ function costBlock(){
     <div class="csrec"><b>${tr('cs_rec_h')}</b><span>${fmtDate(rec.d)+' '+rec.d.slice(0,4)}: ${fmtGBPs(costTotal(rec))} <small>${tr('cs_split',{w:fmtGBPs(wPaid(rec.t)),g:fmtGBPs(rec.t.gg)})}</small></span></div>
     ${canSave()?`<div class="row">${csvButton('cost',tr('dl_daily'))}</div>`:''}
     <p class="fine">${tr('cs_src')} ${tr('cs_hh_note')} <button class="linkbtn inl" data-methods="costs">${tr('m_link')}</button></p>`;
-  return h;
+  return h+cardBlock();
 }
 const MON_EN=['January','February','March','April','May','June','July','August','September','October','November','December'], MON_CY=['Ionawr','Chwefror','Mawrth','Ebrill','Mai','Mehefin','Gorffennaf','Awst','Medi','Hydref','Tachwedd','Rhagfyr'];
 const monthName = m => (LANG==='cy'?MON_CY:MON_EN)[m-1];
@@ -5033,10 +5056,18 @@ function pricesBlock(){
   h+=`<p class="fine">${tr('pr_note')} <button class="linkbtn inl" data-methods="subsidy">${tr('m_link')}</button></p>`;
   return h;
 }
+const CPI_2012_TO_2024 = 1/0.7177;   // GOV.UK: to go from 2024 to 2012 prices, multiply by 0.7177 (CfD AR7 methodology note)
+function strikeLine(f){   // a Contract for Difference tops the market price up to the strike price, or takes the excess back
+  if(!f||!f.k||!['ic','cfd','part'].includes(f.s)) return '';
+  const k24=f.k*CPI_2012_TO_2024, pr=LIVE&&LIVE.price&&LIVE.price.length?LIVE.price[LIVE.price.length-1].p:null, gbp=v=>'£'+Math.round(v)+'/MWh';
+  let h=`<br><span>${tr('sub_k',{a:gbp(f.k),b:gbp(k24),part:f.s==='part'&&f.mw?tr('sub_k_part',{mw:f.mw}):''})}</span>`;
+  if(pr!=null&&isFinite(pr)) h+=`<br><span>${k24>pr?tr('sub_k_up',{m:gbp(pr),g:gbp(k24-pr)}):tr('sub_k_dn',{m:gbp(pr)})}</span>`;
+  return h;
+}
 function subsidyLine(d){
   const f=SUBSIDY[d.id]; if(!f) return '';
   const P=HIST.cur?farmPrices(30)[d.id]:null;
-  return `<div class="subs"><b>${tr('sub_h')}</b> ${schemeLabel(f)}${P&&P.p!=null?` ${tr('sub_price',{v:perMWh(P.p)})}`:''}<br><span>${tr('sub_why_'+f.s)}</span></div>`;
+  return `<div class="subs"><b>${tr('sub_h')}</b> ${schemeLabel(f)}${P&&P.p!=null?` ${tr('sub_price',{v:perMWh(P.p)})}`:''}<br><span>${tr('sub_why_'+f.s)}</span>${strikeLine(f)}</div>`;
 }
 
 /* ======================= the last 7 days, hour by hour ======================= */
@@ -5274,6 +5305,21 @@ function h2Wales(){
   const rows=['westwales','hybont','holyhead','hynet'].map(h2Site).filter(Boolean);
   return `<h3>${tr('h2w_h')}</h3><p>${tr('h2w_t')}</p><ul class="curtlist h2list">${rows.map(h2Row).join('')}</ul>`;
 }
+/* ---- bubbles: how much wind each farm has had turned down over the last 30 days ---- */
+let gCu=null;
+function drawCu(){
+  if(!gCu) gCu=gOver.insert('g',()=>gMarks.node()).attr('class','culayer');   // under the site markers, so taps still reach them
+  const on=(S.cub&&S.tab==='map'||S.tab==='curtail')&&!S.sel&&!S.h2sel;
+  let rows=[];
+  if(on&&need(['cur'],()=>drawCu())){ const P=farmPrices(30); rows=SITES.filter(z=>(z.t==='ow'||z.t==='nw')&&z.c&&P[z.id]&&P[z.id].mwh>=100).map(z=>({s:z,mwh:P[z.id].mwh})).sort((a,b)=>b.mwh-a.mwh); }
+  const k=Math.min(1.35,Math.sqrt(Math.max(1,zt.k))), rad=r=>(4+Math.sqrt(r.mwh/1000)*1.6)*k;
+  const g=gCu.selectAll('g.cub').data(rows,r=>r.s.key).join(en=>{ const e=en.append('g').attr('class','cub'); e.append('circle'); e.append('text'); return e; });
+  g.select('circle').attr('r',rad);
+  g.select('text').attr('dy',3.5).text(r=>rad(r)>=19?Math.round(r.mwh/1000)+' GWh':'');
+  gCu.selectAll('g.cub').sort((a,b)=>b.mwh-a.mwh);
+  positionCu();
+}
+function positionCu(){ if(gCu) gCu.selectAll('g.cub').attr('transform',r=>{ const p=xy(r.s.c); return `translate(${p[0]},${p[1]})`; }); }
 let gH2=null;
 function drawH2(){
   if(!gH2) gH2=gOver.append('g').attr('class','h2layer');   // above the regional hit-circles, so a tap lands on the marker
