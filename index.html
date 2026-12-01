@@ -627,7 +627,7 @@ h3{font-size:.95rem;font-weight:600;margin:16px 0 4px}
 .h2layer g.h2s[data-st=pau] text,.h2layer g.h2s[data-st=pre] text,.h2layer g.h2s[data-st=pla] text,.h2layer g.h2s[data-st=sho] text{fill:#2aa7e0}
 #map .culayer{pointer-events:none}
 .culayer circle{fill:#d6333a;fill-opacity:.2;stroke:#d6333a;stroke-opacity:.75;stroke-width:1.4}
-.culayer text{font:700 10px "Barlow Semi Condensed",sans-serif;fill:#b3262c;text-anchor:middle;paint-order:stroke;stroke:var(--panel);stroke-width:3px;stroke-linejoin:round}
+.culayer text{font:700 12px "Barlow Semi Condensed",sans-serif;fill:#a31f26;text-anchor:middle;paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
 .sharecard{display:block;width:100%;height:auto;border-radius:10px;margin:.6rem 0;border:1px solid var(--rule)}
 details.recent{margin:.5rem 0 .75rem;border:1px solid var(--line,#d9dee3);border-radius:10px;padding:.35rem .7rem}
 details.recent summary{cursor:pointer;font-weight:600}
@@ -5318,7 +5318,7 @@ function drawCu(){
   const k=Math.min(1.35,Math.sqrt(Math.max(1,zt.k))), rad=r=>(4+Math.sqrt(r.mwh/1000)*1.6)*k;
   const g=gCu.selectAll('g.cub').data(rows,r=>r.s.key).join(en=>{ const e=en.append('g').attr('class','cub'); e.append('circle'); e.append('text'); return e; });
   g.select('circle').attr('r',rad);
-  g.select('text').attr('dy',3.5).text(r=>rad(r)>=19?Math.round(r.mwh/1000)+' GWh':'');
+  g.select('text').attr('y',r=>-rad(r)-5).text(r=>rad(r)>=14?Math.round(r.mwh/1000)+' GWh':'');   // above the circle, clear of the farm marker in its centre
   gCu.selectAll('g.cub').sort((a,b)=>b.mwh-a.mwh);
   positionCu();
 }
