@@ -1,0 +1,71 @@
+# Source check: once a week, look at every web page the hydrogen entries, the subsidy figures and a short watch list
+# (data/watch.json) cite, and say which ones have changed, moved or disappeared.
+#   * it keeps the last copy of each page on a branch called source-check, overwritten every run
+#   * if anything needs a look it opens (or updates) one GitHub issue labelled "source-check"; if nothing does, it stays quiet
+# It never edits the map or its data. Run it by hand from the Actions tab at any time.
+name: Check sources
+
+on:
+  schedule:
+    - cron: "23 7 * * 1"      # Mondays about 07:23 UK time; GitHub can run scheduled jobs late
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: check-sources
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Get the copies from last time
+        run: |
+          URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git clone -q --depth 1 -b source-check "$URL" "$RUNNER_TEMP/old" 2>/dev/null && [ -f "$RUNNER_TEMP/old/source-state.json" ]; then
+            cp "$RUNNER_TEMP/old/source-state.json" source-state.json
+          else
+            echo '{}' > source-state.json
+          fi
+
+      - name: Check the pages
+        run: python3 tools/check_sources.py --state source-state.json --report source-report.md
+
+      - name: Keep the copies for next time
+        run: |
+          set -e
+          URL="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          mkdir "$RUNNER_TEMP/pub"
+          cp source-state.json source-report.md "$RUNNER_TEMP/pub/"
+          cd "$RUNNER_TEMP/pub"
+          git init -q -b source-check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Source check $(date -u +%F)"
+          git push -q -f "$URL" HEAD:source-check
+
+      - name: Open or update the issue if anything needs a look
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -q "Nothing has changed" source-report.md; then echo "Nothing to report."; exit 0; fi
+          if ! grep -qE "^### (Changed|Moved|Not reachable)" source-report.md; then echo "Only new or blocked pages; nothing to raise."; exit 0; fi
+          gh label create source-check --color 2aa7e0 --description "A cited page changed, moved or disappeared" 2>/dev/null || true
+          N=$(gh issue list --label source-check --state open --json number --jq '.[0].number // empty')
+          if [ -n "$N" ]; then
+            gh issue edit "$N" --body-file source-report.md
+          else
+            gh issue create --title "Sources to re-check" --label source-check --body-file source-report.md
+          fi
+          cat source-report.md >> "$GITHUB_STEP_SUMMARY"
