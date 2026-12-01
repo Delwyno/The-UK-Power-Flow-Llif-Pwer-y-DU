@@ -1,0 +1,54 @@
+# Smoke test: every time the map's files change on main (or in a pull request), open the map in a headless browser,
+# click through every tab in English and Welsh, on a desktop and a phone screen, and fail if anything errors.
+# GitHub emails you when a run fails. Screenshots of what failed are kept with the run for 14 days.
+# It also warns if index.html is out of date with src/app.html (that is, it wasn't rebuilt with tools/build.py).
+name: Smoke test
+
+on:
+  push:
+    branches: [main]
+    paths: ["index.html", "src/**", "data/**", "tools/build.py", "tools/smoke_test.py"]
+  pull_request:
+    paths: ["index.html", "src/**", "data/**", "tools/build.py", "tools/smoke_test.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the browser tooling (uses the Chrome already on the runner)
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: "1"
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Is index.html up to date?
+        run: |
+          cp index.html "$RUNNER_TEMP/index.uploaded.html"
+          python3 tools/build.py >/dev/null
+          if ! cmp -s index.html "$RUNNER_TEMP/index.uploaded.html"; then
+            echo "::warning::index.html differs from what tools/build.py makes from src/app.html. Testing the uploaded index.html (the one the site serves)."
+          fi
+          cp "$RUNNER_TEMP/index.uploaded.html" index.html
+
+      - name: Click through the map
+        run: python3 tools/smoke_test.py --out "$RUNNER_TEMP/smoke"
+
+      - name: Keep screenshots of anything that failed
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-test-failures
+          path: ${{ runner.temp }}/smoke
+          retention-days: 14
