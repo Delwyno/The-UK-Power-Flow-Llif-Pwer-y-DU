@@ -364,3 +364,13 @@ date,wind_farm,site_id,scheme,turned_down_mwh,payments_gbp,gbp_per_mwh
 2026-11-30,Greater Gabbard,gabbard,ro,126,20532,162.95
 2026-11-30,Walney 1 & 2,walney,ro,106,19784,186.64
 2026-11-30,Walney Extension,walneyx,ic,39,3732,95.69
+2026-12-01,Seagreen,seagreen,part,15982,243091,15.21
+2026-12-01,Moray East,morayeast,cfd,13516,0,0.0
+2026-12-01,Moray West,moraywest,part,10464,146743,14.02
+2026-12-01,Walney 1 & 2,walney,ro,20,3736,186.8
+2026-12-01,Beatrice,beatrice,ic,1057,67962,64.3
+2026-12-01,East Anglia ONE,ea1,cfd,2812,48580,17.28
+2026-12-01,Neart na Gaoithe,nng,cfd,3029,2385,0.79
+2026-12-02,Moray East,morayeast,cfd,10941,0,0.0
+2026-12-02,Moray West,moraywest,part,893,3196,3.58
+2026-12-02,Beatrice,beatrice,ic,550,3,0.01
