@@ -1,0 +1,16 @@
+Ddoe ar y grid (Gwener 4 Rha)
+Gwynt wedi’i droi i lawr: 12.3 GWh, £33,100 wedi’i dalu i ffermydd gwynt
+(net −£2.0 miliwn ar ôl i £2.0 miliwn gael ei dalu’n ôl)
+Nwy wedi’i droi i fyny oherwydd cyfyngiadau’r grid: £1.6 miliwn
+Carbon cyfartalog: 240 gCO₂/kWh (uchel iawn). Glanaf: 22:00 (205), mwyaf budr: 06:00 (261)
+Gwynt a gynhyrchodd 16% o drydan Prydain, nwy 55%. 29% o wynt, solar, niwclear a dŵr.
+56% yn fwy budr na’r 7 diwrnod blaenorol.
+Digon i bweru tua 1.7 miliwn o gartrefi am ddiwrnod: dyna’r gwynt a droddwyd i lawr.
+Galw ar y grid trawsyrru: isaf 33.0 GW (03:30), uchaf 42.0 GW (17:00).
+Rhanbarth glanaf: Gogledd yr Alban (0). Mwyaf budr: De Cymru (377).
+Rhagolwg Dydd Sadwrn: glanaf 00:00–03:30 (tua 194 gCO₂/kWh).
+Map byw: https://delwyno.github.io/The-UK-Power-Flow-Llif-Pwer-y-DU/
+Data: NESO, Elexon BMRS
+
+Testun amgen ar gyfer y ddelwedd:
+Cerdyn yn dangos Dydd Gwener 4 Rhagfyr ar grid trydan Prydain: 12.3 GWh o wynt wedi’i droi i lawr, dwysedd carbon cyfartalog o 240 gCO₂/kWh, siart bob hanner awr a chymysgedd cynhyrchu: gwynt 16%, nwy 55%.
