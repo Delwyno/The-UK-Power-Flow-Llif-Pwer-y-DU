@@ -387,3 +387,9 @@ date,wind_farm,site_id,scheme,turned_down_mwh,payments_gbp,gbp_per_mwh
 2026-12-05,Neart na Gaoithe,nng,cfd,208,4006,19.26
 2026-12-06,Seagreen,seagreen,part,606,9216,15.21
 2026-12-06,Moray East,morayeast,cfd,602,0,0.0
+2026-12-07,Seagreen,seagreen,part,270,4103,15.2
+2026-12-07,Moray East,morayeast,cfd,2936,0,0.0
+2026-12-07,Beatrice,beatrice,ic,435,0,0.0
+2026-12-07,Neart na Gaoithe,nng,cfd,885,0,0.0
+2026-12-07,Hornsea One,hornsea1,ic,142,0,0.0
+2026-12-07,Triton Knoll,triton,cfd,120,0,0.0
