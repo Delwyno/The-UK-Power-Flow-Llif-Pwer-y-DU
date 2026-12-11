@@ -1,0 +1,15 @@
+Yr wythnos ddiwethaf ar y grid (Llun 30 Tac – Sul 6 Rha)
+Gwynt wedi’i droi i lawr: 216 GWh, £2.9 miliwn wedi’i dalu i ffermydd gwynt
+(net −£3.3 miliwn ar ôl i £6.2 miliwn gael ei dalu’n ôl)
+Nwy wedi’i droi i fyny oherwydd cyfyngiadau’r grid: £21.3 miliwn
+Carbon cyfartalog: 198 gCO₂/kWh (uchel). Glanaf: Maw (114), mwyaf budr: Sul (249)
+24% yn fwy budr na’r wythnos gynt.
+Gwynt a gynhyrchodd 28% o drydan Prydain, nwy 45%.
+Digon i bweru tua 4.2 miliwn o gartrefi am wythnos: dyna’r gwynt a droddwyd i lawr.
+Galw ar y grid trawsyrru: isaf 26.2 GW (Maw 03:30), uchaf 43.7 GW (Iau 16:30).
+Rhanbarth glanaf: Gogledd yr Alban (0). Mwyaf budr: De Cymru (340).
+Map byw: https://delwyno.github.io/The-UK-Power-Flow-Llif-Pwer-y-DU/
+Data: NESO, Elexon BMRS
+
+Testun amgen ar gyfer y ddelwedd:
+Cerdyn yn dangos yr wythnos Llun 30 Tac – Sul 6 Rha ar grid trydan Prydain: 216 GWh o wynt wedi’i droi i lawr, dwysedd carbon cyfartalog o 198 gCO₂/kWh, siart fesul diwrnod a chymysgedd cynhyrchu: gwynt 28%, nwy 45%.
