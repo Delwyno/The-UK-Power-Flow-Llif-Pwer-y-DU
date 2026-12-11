@@ -404,3 +404,8 @@ date,wind_farm,site_id,scheme,turned_down_mwh,payments_gbp,gbp_per_mwh
 2026-12-09,Moray West,moraywest,part,8758,140721,16.07
 2026-12-09,Neart na Gaoithe,nng,cfd,2076,52009,25.05
 2026-12-09,Walney Extension,walneyx,ic,83,7075,85.24
+2026-12-10,Moray East,morayeast,cfd,10463,0,0.0
+2026-12-10,Seagreen,seagreen,part,4894,76153,15.56
+2026-12-10,Moray West,moraywest,part,4518,49734,11.01
+2026-12-10,Hornsea One,hornsea1,ic,1166,64121,54.99
+2026-12-10,Neart na Gaoithe,nng,cfd,36,584,16.22
