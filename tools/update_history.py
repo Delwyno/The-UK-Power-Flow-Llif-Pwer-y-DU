@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Rebuild data/history.json and data/sim.json from NESO's historic generation mix CSV.
 
-history.json  annual, monthly and typical carbon intensity (embedded in the page)
-sim.json      one base year of hourly demand and output, for the 2030 simulator
-              (loaded by the page only when the simulator is opened)
+history.json      annual, monthly and typical carbon intensity (embedded in the page)
+sim.json          one base year of hourly demand and output, for the 2030 simulator
+                  (loaded by the page only when the simulator is opened)
+history_mix.json  the generation mix from 2009 to today for the History explorer: daily averages for every
+                  day, hourly for the last 90 days, half-hourly for the last 14, plus top-10 records
+                  (loaded by the page only when History is opened)
 
 Usage:
   python tools/update_history.py                 # downloads the latest CSV from NESO
@@ -17,6 +20,7 @@ URL = ("https://api.neso.energy/dataset/88313ae5-94e4-4ddc-a790-593554d8c6b9/"
        "resource/f93d1835-75bc-43e5-84ad-12472b180a98/download/df_fuel_ckan.csv")
 OUT = Path(__file__).resolve().parent.parent / "data" / "history.json"
 SIM = OUT.parent / "sim.json"
+MIX = OUT.parent / "history_mix.json"
 
 # Installed GB capacity (GW) in each base year the simulator can replay. The page scales
 # each hour's output by (chosen capacity / base capacity), so these must describe the
@@ -95,6 +99,85 @@ def records(df, days_back=30):
         if d in recent and length >= 8 and length > max([r[0] for r in runs if r[2] < a] or [0]):
             ms.append({"d": str(d), "k": "run", "v": length / 2})
     return rec, sorted(ms, key=lambda m: m["d"])
+
+# The History explorer's sources, in stacking order (bottom to top). Wind includes NESO's estimate of
+# embedded wind; solar is NESO's estimate of all solar, most of it on local networks.
+MIX_COLS = [("nuclear", ["NUCLEAR"]), ("biomass", ["BIOMASS"]), ("hydro", ["HYDRO"]), ("wind", ["WIND", "WIND_EMB"]),
+            ("solar", ["SOLAR"]), ("storage", ["STORAGE"]), ("imports", ["IMPORTS"]), ("other", ["OTHER"]),
+            ("coal", ["COAL"]), ("gas", ["GAS"])]
+MIX_UNIT = 10   # MW per step in the packed arrays: integers keep the file small
+
+
+def mix_frame(df):
+    d = df.set_index("DATETIME").sort_index()
+    d = d[~d.index.duplicated(keep="last")]
+    out = pd.DataFrame(index=d.index)
+    for k, cols in MIX_COLS:
+        out[k] = sum(d[c].clip(lower=0).fillna(0) if c in d else 0 for c in cols)
+    out["ci"] = d["CARBON_INTENSITY"]
+    return out
+
+
+def top10(series, when, n=10, one_per_day=True, low=False):
+    """Top n values of a half-hourly or daily series, with at most one per day so one storm can't fill the list."""
+    s = series.dropna().sort_values(ascending=low)
+    seen, out = set(), []
+    for t, v in s.items():
+        day = when(t)
+        if one_per_day and day in seen:
+            continue
+        seen.add(day)
+        out.append([round(float(v), 1), t if isinstance(t, str) else t.strftime("%Y-%m-%dT%H:%MZ")])
+        if len(out) >= n:
+            break
+    return out
+
+
+def build_mix(df):
+    m = mix_frame(df)
+    if len(m) < 1000:
+        raise ValueError("too few rows for the mix")
+    fuels = [k for k, _ in MIX_COLS]
+    loc = m.index.tz_localize("UTC").tz_convert("Europe/London")
+    ukday = pd.Series(loc.date, index=m.index)
+    pk = lambda ser: [None if v != v else int(round(float(v) / MIX_UNIT)) for v in ser]
+    # daily averages, one entry per UK calendar day with no gaps
+    D = m.groupby(ukday.values).mean()
+    D.index = pd.to_datetime(D.index)
+    D = D.reindex(pd.date_range(D.index.min(), D.index.max(), freq="D"))
+    # hourly for the last 90 days and half-hourly for the last 14 (UTC timestamps)
+    last = m.index.max()
+    H = m[m.index > last - pd.Timedelta(days=90)].resample("1h").mean()
+    HH = m[m.index > last - pd.Timedelta(days=14)].resample("30min").mean()
+    block = lambda F, t0, step: {"t0": t0, "step": step, "s": {k: pk(F[k]) for k in fuels},
+                                 "ci": [None if v != v else int(round(float(v))) for v in F["ci"]]}
+    out = {"source": "NESO historic generation mix (df_fuel_ckan.csv)", "unit": MIX_UNIT, "fuels": fuels,
+           "to": last.strftime("%Y-%m-%dT%H:%MZ"),
+           "day": block(D, D.index[0].strftime("%Y-%m-%d"), "1d"),
+           "hour": block(H, H.index[0].strftime("%Y-%m-%dT%H:%MZ"), "1h"),
+           "hh": block(HH, HH.index[0].strftime("%Y-%m-%dT%H:%MZ"), "30m")}
+    # top-10 records: peak output and peak share by source (half-hour and day), renewables and fossil share, carbon
+    tot = m[fuels].sum(axis=1).replace(0, float("nan"))
+    hday = lambda t: str(t.tz_localize("UTC").tz_convert("Europe/London").date())
+    dday = lambda t: t[:10]
+    Dd = D.dropna(subset=["ci"]); Dd.index = Dd.index.strftime("%Y-%m-%d")
+    dtot = Dd[fuels].sum(axis=1).replace(0, float("nan"))
+    rec = {}
+    for k in fuels:
+        if k == "other":
+            continue
+        rec[k] = {"gw": top10(m[k] / 1000, hday), "pc": top10(m[k] / tot * 100, hday),
+                  "gw_d": top10(Dd[k] / 1000, dday), "pc_d": top10(Dd[k] / dtot * 100, dday)}
+    ren = m[["wind", "solar", "hydro"]].sum(axis=1); fos = m[["gas", "coal"]].sum(axis=1)
+    dren = Dd[["wind", "solar", "hydro"]].sum(axis=1); dfos = Dd[["gas", "coal"]].sum(axis=1)
+    rec["renewables"] = {"pc": top10(ren / tot * 100, hday), "pc_d": top10(dren / dtot * 100, dday)}
+    rec["fossil"] = {"pc": top10(fos / tot * 100, hday), "pc_d": top10(dfos / dtot * 100, dday)}
+    rec["ci_low"] = {"hh": top10(m["ci"], hday, low=True), "d": top10(Dd["ci"], dday, low=True)}
+    rec["ci_high"] = {"hh": top10(m["ci"], hday), "d": top10(Dd["ci"], dday)}
+    out["rec"] = rec
+    MIX.write_text(json.dumps(out, separators=(",", ":")).replace("NaN", "null"))
+    print(f"history_mix.json: {len(D)} days, {len(H)} hours, {len(HH)} half-hours, {MIX.stat().st_size/1024:.0f} KB")
+
 
 def build_sim(df):
     need = ["WIND", "SOLAR", "NUCLEAR", "GAS"]
@@ -197,6 +280,10 @@ def main():
     out["typ_from"] = (last - pd.Timedelta(days=730)).strftime("%Y-%m-%d")
     OUT.write_text(json.dumps(out, separators=(",", ":")).replace("NaN", "null"))
     print(f"history.json: {len(out['yr'])} years, latest {out['ytd']}, record {out['record']}")
+    try:
+        build_mix(df)
+    except Exception as e:  # the History explorer's data is optional; never block the history refresh
+        print("history_mix.json: not updated -", e, file=sys.stderr)
     try:
         build_sim(df)
     except Exception as e:  # the simulator data is optional; never block the history refresh

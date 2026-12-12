@@ -28,7 +28,7 @@ How the figures are made (all from Elexon's own published calculations)
 Indicative figures are published about 15 minutes after each half hour and may be revised later.
 Contains BMRS data (c) Elexon Limited.
 """
-import json, os, sys, time, urllib.request
+import json, os, re, sys, time, urllib.request
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
@@ -76,6 +76,15 @@ def period_start(d, sp):
 def hour_of(d, sp):
     return period_start(d, sp).astimezone(UK).hour
 
+def is_battery(r):
+    """Elexon gives batteries no fuel type. Treat a transmission or embedded unit as a battery when it can both
+    generate and take power and its id ends in B-n (the usual naming for battery units) or its name or company
+    says battery, BESS or storage. Used only for the map's live battery figure, never for the cost figures."""
+    unit = str(r.get("elexonBmUnit") or "")
+    text = f"{r.get('bmUnitName') or ''} {r.get('leadPartyName') or ''}"
+    return (not r.get("fuelType") and re.match(r"^[TE]_", unit) is not None and num(r.get("generationCapacity")) >= 1
+            and num(r.get("demandCapacity")) < 0 and (re.search(r"B-\d+$", unit) or re.search(r"BESS|BATT|STOR", text, re.I)) is not None)
+
 _FUEL = None
 def bm_fuel():
     """Sets of wind and gas BM unit ids (both the Elexon and the National Grid forms), cached on disk."""
@@ -83,15 +92,19 @@ def bm_fuel():
     if _FUEL is not None:
         return _FUEL
     try:
-        wind, gas = set(), set()
+        wind, gas, bat, batmw = set(), set(), set(), 0.0
         for r in rows(get("/reference/bmunits/all")):
             ft = str(r.get("fuelType") or "").upper()
             tgt = wind if ft in WIND_TYPES else gas if ft in GAS_TYPES else None
             if tgt is not None:
                 tgt.update(i for i in (r.get("elexonBmUnit"), r.get("nationalGridBmUnit")) if i)
+            elif is_battery(r):
+                bat.update(i for i in (r.get("elexonBmUnit"), r.get("nationalGridBmUnit")) if i)
+                batmw += num(r.get("generationCapacity"))
         if len(wind) < 30 or len(gas) < 20:
             raise ValueError(f"unexpectedly few units (wind {len(wind)}, gas {len(gas)}): the fuelType field may have changed")
-        FUEL.write_text(json.dumps({"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "wind": sorted(wind), "gas": sorted(gas)}, separators=(",", ":")))
+        FUEL.write_text(json.dumps({"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "wind": sorted(wind), "gas": sorted(gas),
+                                   "bat": sorted(bat), "batmw": round(batmw)}, separators=(",", ":")))
         _FUEL = (wind, gas)
     except Exception as e:
         print("BM unit reference not updated -", e, file=sys.stderr)

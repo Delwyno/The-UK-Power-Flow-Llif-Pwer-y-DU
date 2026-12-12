@@ -646,6 +646,49 @@ h3{font-size:.95rem;font-weight:600;margin:16px 0 4px}
 .hltrust{font-size:.78rem;margin-top:8px}
 .hlgo button:hover{border-color:var(--ink)}
 .hlgo button:focus-visible{outline:2px solid var(--ic);outline-offset:2px}
+.nowstrip{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:0 0 4px}
+.nowstrip.three{grid-template-columns:1fr 1fr 1fr}
+.nowstrip div{background:var(--panel);padding:9px 10px}.nowstrip b{display:block;font:700 1.45rem/1.05 "Barlow Semi Condensed",sans-serif}.nowstrip span{font-size:.78rem;color:var(--muted);line-height:1.25;display:block;margin-top:2px}
+.nowfine{margin:0 0 12px}
+.bestcard{all:unset;box-sizing:border-box;cursor:pointer;width:100%;border:1px solid var(--rule);border-radius:10px;padding:9px 12px;margin:0 0 6px;display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.92rem}
+.bestcard small{display:block;color:var(--muted);font-size:.76rem}.bestcard b{font:700 1.15rem "Barlow Semi Condensed",sans-serif;white-space:nowrap}
+.bestcard:hover{border-color:var(--ink)}.bestcard:focus-visible{outline:2px solid var(--ic);outline-offset:2px}
+.tourlink{display:block;margin:0 0 14px;font-size:.84rem}
+#tourbtn .lab{display:inline}
+.solarline{display:flex;gap:6px;align-items:baseline}
+.mk .pctbg{fill:none;stroke:var(--rule);stroke-width:2.8}.mk .pctarc{fill:#14262c;opacity:.85}
+@media (min-width:821px){ body.histwide .sheet{width:calc(min(1060px,66vw) / var(--sz,1))} }
+.hx h2{margin:0 0 2px}.hx .sub{color:var(--muted);margin:0 0 10px}
+.hxctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
+.hxpre{display:flex;flex-wrap:wrap;gap:6px}
+.hxpre button,.hxcut{font:600 .8rem "Barlow",sans-serif;padding:5px 10px;border-radius:999px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);cursor:pointer}
+.hxpre button[aria-pressed=true]{background:var(--ink);color:var(--panel);border-color:var(--ink)}
+.hxcut[aria-pressed=true]{background:#fde2e2;color:#a31f26;border-color:#f3b5b5}.hxcut:disabled{opacity:.45;cursor:default}
+.hxdate{font-size:.8rem;color:var(--muted);display:inline-flex;gap:4px;align-items:center}.hxdate input{font:500 .8rem "Barlow",sans-serif;border:1px solid var(--rule);border-radius:6px;padding:3px 5px;background:var(--panel);color:var(--ink)}
+.hxsp{flex:1}
+.seg2{display:inline-flex;border:1px solid var(--rule);border-radius:8px;overflow:hidden}.seg2 button{all:unset;cursor:pointer;font:600 .8rem "Barlow",sans-serif;padding:5px 10px}.seg2 button[aria-pressed=true]{background:var(--soft,#e9eef0)}
+.seg2 button:focus-visible,.hxpre button:focus-visible,.hxsw:focus-visible{outline:2px solid var(--ic);outline-offset:1px}
+.hxcards{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:10px;overflow:hidden;margin:0 0 10px}
+.hxcards div{background:var(--panel);padding:8px 10px}.hxcards b{display:block;font:700 1.25rem/1.1 "Barlow Semi Condensed",sans-serif}.hxcards span{font-size:.74rem;color:var(--muted)}
+.hxbody{display:grid;grid-template-columns:1fr 280px;gap:16px}
+.hxchart{position:relative}.hxrange{margin-bottom:4px}
+.hxtip{position:absolute;top:6px;width:180px;background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:6px 8px;font-size:.74rem;box-shadow:0 4px 14px rgba(0,0,0,.12);pointer-events:none}
+.hxtip b{display:block;margin-bottom:3px}.hxtip span{display:flex;gap:5px;align-items:center}.hxtip i{width:8px;height:8px;border-radius:2px;flex:none}.hxtip em{margin-left:auto;font-style:normal;font-weight:600}.hxtip .ci{color:var(--muted);margin-top:3px}
+.hxln{stroke:var(--ink);stroke-width:1;opacity:.6}
+.hxtab{width:100%;border-collapse:collapse;font-size:.82rem}.hxtab th{text-align:right;font-weight:600;color:var(--muted);padding:3px;border-bottom:1px solid var(--rule)}.hxtab th:first-child{text-align:left}
+.hxtab td{padding:3px;border-bottom:1px solid var(--rule);text-align:right;white-space:nowrap}.hxtab td:first-child{text-align:left}
+.hxtab tr.off td{color:var(--muted)}
+.hxsw{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px}.hxsw i{width:24px;height:13px;border-radius:7px;background:var(--rule);position:relative;flex:none}
+.hxsw i::after{content:'';position:absolute;top:2px;left:2px;width:9px;height:9px;border-radius:50%;background:#fff;transition:left .15s}
+.hxsw[aria-pressed=true] i{background:var(--c)}.hxsw[aria-pressed=true] i::after{left:13px}
+.rech{margin:18px 0 6px}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.rcard{border:1px solid var(--rule);border-left:4px solid var(--c);border-radius:9px}
+.rcard.open{grid-column:1/-1}
+.rhead{all:unset;cursor:pointer;display:block;width:100%;box-sizing:border-box;padding:7px 9px}.rhead span{display:block;font-size:.76rem;color:var(--muted)}.rhead b{display:block;font:700 1.2rem "Barlow Semi Condensed",sans-serif}.rhead small{font-size:.74rem}
+.rhead:focus-visible{outline:2px solid var(--ic);outline-offset:-2px}
+.rcard ol{margin:0;padding:4px 12px 10px 30px;columns:2;font-size:.82rem}.rcard li{break-inside:avoid;padding:2px 0}.rcard li b{display:inline-block;min-width:62px}
+@media (max-width:820px){ .hxbody{grid-template-columns:1fr} .hxcards{grid-template-columns:repeat(2,1fr)} .hxcards div:last-child:nth-child(odd){grid-column:1/-1} .rcard ol{columns:1} .hxsp{display:none} }
 details.recent{margin:.5rem 0 .75rem;border:1px solid var(--line,#d9dee3);border-radius:10px;padding:.35rem .7rem}
 details.recent summary{cursor:pointer;font-weight:600}
 .chglist{list-style:none;margin:.4rem 0 .2rem;padding:0}
@@ -767,6 +810,7 @@ body.rzing{user-select:none;-webkit-user-select:none;cursor:col-resize}
         </div>
         <select id="jump" hidden></select>
         <button class="tbtn" id="layersbtn" aria-haspopup="dialog" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="lab"></span></button>
+        <button class="tbtn txt" id="tourbtn"><span class="lab"></span></button>
         <button class="tbtn" id="tablebtn" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3.5" y="4.5" width="17" height="15" rx="1.5"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 9.5v10"/></svg><span class="lab"></span></button>
         <button class="tbtn txt" id="walesbtn" aria-pressed="false"><span class="lab"></span></button>
         <button class="tbtn txt" id="langbtn" lang="cy"><span class="lab"></span></button>
@@ -2546,7 +2590,7 @@ en:{sp_h:'Electricity supply',sp_t:'Generation on the transmission grid plus imp
  st_q_a:'Queue before reform',st_q_b:'Prioritised pipeline (Dec 2025)',st_q_c:'Needed by 2030',st_q_d:'Transmission demand prioritised',st_q_note:'Generation and storage, GW. Demand, much of it data centres, is shown separately.',
  st_p_h:'Clean hours are cheap hours',st_p_t:'When the wind blows, gas plants are pushed off the system and both carbon and wholesale prices fall. The chart compares the two over the last day.',st_p_need:'This comparison needs live prices from Elexon, so it appears on the hosted version of the map.',price:'Wholesale price, £/MWh',
  st_c_h:'Wind that can’t get south',st_c_t:'Scotland often has more wind power than the lines to England can carry. When that happens the grid operator pays Scottish wind farms to turn down and gas plants further south to turn up. New subsea links such as Eastern Green Link 1 and 2 are being built to fix this.',st_c_live:'Right now about {v} of wind is being turned down.',st_c_none:'No wind farms on the map are being turned down right now.',st_c_need:'Live curtailment appears on the hosted version.',st_c_btn:'Show Eastern Green Link 2',
- tab_map:'Map',tab_ci:'Carbon intensity',ci_now:'Right now',ci_today:'Today’s average',ci_ytd:'{y} so far',ci_unit:'gCO₂/kWh',
+ tab_now:'Now',tab_hist:'History',back_now:'← Back to Now',tour:'Take the tour',w_tom:'tomorrow at {t}',w_day:'{d} at {t}',ts_wind:'wind turned down now',ts_gas:'gas turned up now',ts_rate:'about {v} an hour',ts_bat_out:'batteries supplying the grid',ts_bat_in:'batteries charging',ts_bat_idle:'batteries, little in or out',ts_note:'Balancing Mechanism actions at {t}, across every wind and gas unit; batteries are the units registered there. The hourly rate uses current bid and offer prices, so treat it as a guide.',bc_h:'Best time to use power',bc_s:'Lowest carbon in the next 24 hours. Tap to plan.',sp_sol:'Plus about {v} GW of solar, most of it on rooftops and local networks (Elexon estimate, {t}).',sp_sol0:'Solar: almost none right now (Elexon estimate, {t}).',c_pct:'% of capacity',pct_aria:'running at {p}% of its capacity',fuel_storage:'Storage',hx_h:'History',hx_sub:'Britain’s electricity from 2009 to today, with the wind that was turned down',hx_fail:'The history data isn’t available yet. The daily update makes it, so it should appear after the next one runs.',hx_range:'Period',hx_p1d:'1 day',hx_p1w:'1 week',hx_p30:'30 days',hx_p90:'90 days',hx_p1y:'1 year',hx_pall:'All, from 2009',hx_from:'From',hx_to:'to',hx_mix:'Mix',hx_type:'Type',hx_cut:'Wind turned down',hx_avg:'average generation',hx_top:'largest source',hx_ren:'renewable share',hx_ci:'average carbon intensity',hx_cutc:'wind turned down · {p} paid',hx_peak:'peak generation',hx_res_30m:'half-hourly',hx_res_1h:'hourly averages',hx_res_1d:'daily averages',hx_res_7d:'weekly averages',hx_src:'Source',hx_energy:'Energy',hx_tabnote:'Tap a source to hide or show it.',hx_note:'NESO historic generation mix: generation on the transmission grid plus NESO’s estimates of embedded wind and solar. Shares are of all generation shown.',hx_cutnote:'Wind turned down comes from the dashboard’s cost history, which starts in 2025.',hx_aria:'Generation mix from {a} to {b}',hx_week:'(week)',hx_clean:'Renewables',hx_lowc:'Nuclear and biomass',hx_fossil:'Fossil fuels',hx_imports:'Imports',hx_otherT:'Storage and other',rc_h:'Records since 2009',rc_gw:'Peak GW',rc_pc:'Peak share',rc_hh:'Half-hour',rc_d:'Day',rc_renewables:'Renewables share',rc_fossil:'Fossil share',rc_ci_low_hh:'Greenest half-hour',rc_ci_low_d:'Greenest day',rc_ci_high_hh:'Most carbon-intensive half-hour',rc_ci_high_d:'Most carbon-intensive day',rc_note:'Top 10 from NESO’s half-hourly data to {to}, at most one per day so a single storm or sunny spell can’t fill a list. Tap a card for the full list, and a date to see that week above.',tab_map:'Map',tab_ci:'Carbon intensity',ci_now:'Right now',ci_today:'Today’s average',ci_ytd:'{y} so far',ci_unit:'gCO₂/kWh',
  ci_explain:'Carbon intensity is how much CO₂ is emitted for each kilowatt hour of electricity used in Great Britain. It falls when wind, solar, nuclear and imports are high, and rises when gas plants run harder.',
  ci_short:'Today, half hour by half hour',ci_short_live:'Last 24 hours and next 48 hours',actual:'Actual',forecast:'Forecast',now:'now',
  ci_best:'Cleanest time still to come: {t} (about {g} gCO₂/kWh).',
@@ -2749,7 +2793,7 @@ cy:{sp_h:'Cyflenwad trydan',sp_t:'Cynhyrchu ar y grid trawsyrru ynghyd â mewnfo
  st_q_a:'Ciw cyn y diwygio',st_q_b:'Piblinell flaenoriaeth (Rhag 2025)',st_q_c:'Angen erbyn 2030',st_q_d:'Galw trawsyrru â blaenoriaeth',st_q_note:'Cynhyrchu a storio, GW. Dangosir galw, llawer ohono’n ganolfannau data, ar wahân.',
  st_p_h:'Oriau glân yw oriau rhad',st_p_t:'Pan fo’r gwynt yn chwythu, caiff gorsafoedd nwy eu gwthio oddi ar y system ac mae carbon a phrisiau cyfanwerthu yn gostwng. Mae’r siart yn cymharu’r ddau dros y diwrnod diwethaf.',st_p_need:'Mae angen prisiau byw gan Elexon ar gyfer y gymhariaeth hon, felly mae’n ymddangos ar fersiwn gwe’r map.',price:'Pris cyfanwerthu, £/MWh',
  st_c_h:'Gwynt sy’n methu cyrraedd y de',st_c_t:'Yn aml mae gan yr Alban fwy o bŵer gwynt nag y gall y llinellau i Loegr ei gludo. Pan fo hynny’n digwydd mae gweithredwr y grid yn talu ffermydd gwynt yn yr Alban i droi i lawr a gorsafoedd nwy ymhellach i’r de i droi i fyny. Mae cysylltiadau tanfor newydd fel Eastern Green Link 1 a 2 yn cael eu hadeiladu i ddatrys hyn.',st_c_live:'Ar hyn o bryd mae tua {v} o wynt yn cael ei droi i lawr.',st_c_none:'Nid oes yr un fferm wynt ar y map yn cael ei throi i lawr ar hyn o bryd.',st_c_need:'Mae cwtogi byw yn ymddangos ar fersiwn gwe’r map.',st_c_btn:'Dangos Eastern Green Link 2',
- tab_map:'Map',tab_ci:'Dwysedd carbon',ci_now:'Ar hyn o bryd',ci_today:'Cyfartaledd heddiw',ci_ytd:'{y} hyd yma',ci_unit:'gCO₂/kWh',
+ tab_now:'Nawr',tab_hist:'Hanes',back_now:'← Yn ôl i Nawr',tour:'Cymryd y daith',w_tom:'yfory am {t}',w_day:'{d} am {t}',ts_wind:'gwynt wedi’i droi i lawr nawr',ts_gas:'nwy wedi’i droi i fyny nawr',ts_rate:'tua {v} yr awr',ts_bat_out:'batris yn cyflenwi’r grid',ts_bat_in:'batris yn gwefru',ts_bat_idle:'batris, fawr ddim i mewn nac allan',ts_note:'Gweithredoedd y Mecanwaith Cydbwyso am {t}, ar draws pob uned wynt a nwy; y batris yw’r unedau sydd wedi’u cofrestru yno. Mae’r gyfradd yr awr yn defnyddio prisiau cynnig presennol, felly ystyriwch hi’n ganllaw.',bc_h:'Yr amser gorau i ddefnyddio pŵer',bc_s:'Y carbon isaf yn y 24 awr nesaf. Tapiwch i gynllunio.',sp_sol:'Hefyd tua {v} GW o solar, y rhan fwyaf ar doeau a rhwydweithiau lleol (amcangyfrif Elexon, {t}).',sp_sol0:'Solar: bron dim ar hyn o bryd (amcangyfrif Elexon, {t}).',c_pct:'% o’r capasiti',pct_aria:'yn rhedeg ar {p}% o’i gapasiti',fuel_storage:'Storio',hx_h:'Hanes',hx_sub:'Trydan Prydain o 2009 hyd heddiw, gyda’r gwynt a gafodd ei droi i lawr',hx_fail:'Nid yw’r data hanes ar gael eto. Y diweddariad dyddiol sy’n ei wneud, felly dylai ymddangos ar ôl yr un nesaf.',hx_range:'Cyfnod',hx_p1d:'1 diwrnod',hx_p1w:'1 wythnos',hx_p30:'30 diwrnod',hx_p90:'90 diwrnod',hx_p1y:'1 flwyddyn',hx_pall:'Y cyfan, o 2009',hx_from:'O',hx_to:'i',hx_mix:'Cymysgedd',hx_type:'Math',hx_cut:'Gwynt wedi’i droi i lawr',hx_avg:'cynhyrchu cyfartalog',hx_top:'ffynhonnell fwyaf',hx_ren:'cyfran adnewyddadwy',hx_ci:'dwysedd carbon cyfartalog',hx_cutc:'gwynt wedi’i droi i lawr · {p} wedi’i dalu',hx_peak:'cynhyrchu brig',hx_res_30m:'bob hanner awr',hx_res_1h:'cyfartaleddau fesul awr',hx_res_1d:'cyfartaleddau dyddiol',hx_res_7d:'cyfartaleddau wythnosol',hx_src:'Ffynhonnell',hx_energy:'Ynni',hx_tabnote:'Tapiwch ffynhonnell i’w chuddio neu ei dangos.',hx_note:'Cymysgedd cynhyrchu hanesyddol NESO: cynhyrchu ar y grid trawsyrru ynghyd ag amcangyfrifon NESO o wynt a solar wedi’u hymgorffori. Mae’r cyfrannau o’r holl gynhyrchu a ddangosir.',hx_cutnote:'Daw’r gwynt a droddwyd i lawr o hanes costau’r dangosfwrdd, sy’n dechrau yn 2025.',hx_aria:'Cymysgedd cynhyrchu o {a} i {b}',hx_week:'(wythnos)',hx_clean:'Adnewyddadwy',hx_lowc:'Niwclear a biomas',hx_fossil:'Tanwydd ffosil',hx_imports:'Mewnforion',hx_otherT:'Storio ac arall',rc_h:'Recordiau ers 2009',rc_gw:'GW brig',rc_pc:'Cyfran brig',rc_hh:'Hanner awr',rc_d:'Diwrnod',rc_renewables:'Cyfran adnewyddadwy',rc_fossil:'Cyfran ffosil',rc_ci_low_hh:'Hanner awr glanaf',rc_ci_low_d:'Diwrnod glanaf',rc_ci_high_hh:'Hanner awr fwyaf carbon-ddwys',rc_ci_high_d:'Diwrnod mwyaf carbon-ddwys',rc_note:'Y 10 uchaf o ddata hanner awr NESO hyd at {to}, un y diwrnod ar y mwyaf fel na all un storm neu gyfnod heulog lenwi rhestr. Tapiwch gerdyn am y rhestr lawn, a dyddiad i weld yr wythnos honno uchod.',tab_map:'Map',tab_ci:'Dwysedd carbon',ci_now:'Ar hyn o bryd',ci_today:'Cyfartaledd heddiw',ci_ytd:'{y} hyd yma',ci_unit:'gCO₂/kWh',
  ci_explain:'Dwysedd carbon yw faint o CO₂ a allyrrir am bob cilowat awr o drydan a ddefnyddir ym Mhrydain. Mae’n gostwng pan fo gwynt, solar, niwclear a mewnforion yn uchel, ac yn codi pan fo gorsafoedd nwy yn rhedeg yn galetach.',
  ci_short:'Heddiw, fesul hanner awr',ci_short_live:'Y 24 awr diwethaf a’r 48 awr nesaf',actual:'Gwirioneddol',forecast:'Rhagolwg',now:'nawr',
  ci_best:'Yr amser glanaf sydd i ddod: {t} (tua {g} gCO₂/kWh).',
@@ -3079,7 +3123,7 @@ function liveMW(d){ if(S.wk&&WK) return wkMW(d); const r=realMW(d); if(r!=null) 
 const liveNow = () => S.live && S.year===2026;
 
 /* ---------------- state + helpers ---------------- */
-const S = {year:2026, types:new Set(Object.keys(T)), future:true, h2:true, cub:false, grid:true, live:true, pyl:true, osm:true, sel:null, view:'overview', tab:'map', replayIdx:null, pc:null, infra:false, reg:true, cmpA:2026, cmpB:2035, cmp:false};
+const S = {year:2026, types:new Set(Object.keys(T)), future:true, h2:true, cub:false, pct:false, grid:true, live:true, pyl:true, osm:true, sel:null, view:'overview', tab:'map', replayIdx:null, pc:null, infra:false, reg:true, cmpA:2026, cmpB:2035, cmp:false};
 const pc = k => Array.isArray(k) ? {c:k} : {n:pn(k), c:[P[k][1],P[k][2]], hub:!!P[k][3], k};
 const fmtMW = mw => mw>=1000 ? (mw/1000).toFixed(mw>=10000?0:1).replace(/\.0$/,'')+' GW' : Math.round(mw)+' MW';
 const fmtLive = mw => mw>=1000 ? fmtMW(Math.round(mw/10)*10) : (mw<20? Math.round(mw) : Math.round(mw/5)*5)+' MW';
@@ -3252,6 +3296,7 @@ function render(){
     g.append('circle').attr('class','hitc').attr('fill','transparent');
     g.append('circle').attr('class','curt');
     g.append('circle').attr('class','ring');
+    g.append('circle').attr('class','pctbg'); g.append('path').attr('class','pctarc');
     g.append('circle').attr('class','dot');
     g.append('use').attr('class','ico').attr('href',d=>'#i-'+d.t);
     g.append('text').attr('class','cnt').attr('dy',3.5);
@@ -3264,7 +3309,12 @@ function render(){
   mg.select('.dot').attr('fill',d=>col(d.t)); mg.select('.cnt').text(d=>d._n>1?d._n:'');
   mg.each(function(d){const s=d3.select(this),r=mR(d),q=r*1.25;
     s.select('.hitc').attr('r',Math.max(r+4,13)); s.select('.ring').attr('r',r+4); s.select('.curt').attr('r',r+5);
-    s.select('.dot').attr('r',r); s.select('.ico').attr('x',-q/2).attr('y',-q/2).attr('width',q).attr('height',q);});
+    s.select('.dot').attr('r',r); s.select('.ico').attr('x',-q/2).attr('y',-q/2).attr('width',q).attr('height',q);
+    // share of capacity running now, as an arc round the marker (live sites only)
+    const rm=S.pct&&liveNow()&&!d.osm&&!(d._n>1)&&d.mw>0&&d.t!=='ic'&&!future(d)?realMW(d):null, on=rm!=null, f=on?Math.max(0,Math.min(1,rm/d.mw)):0;
+    s.select('.pctbg').attr('r',r+3.2).style('display',on?null:'none');
+    s.select('.pctarc').style('display',on?null:'none').attr('d',on?d3.arc().innerRadius(r+1.8).outerRadius(r+4.6).startAngle(0).endAngle(Math.max(.001,f)*2*Math.PI)():null);
+    if(on) s.attr('aria-label',nm(d)+', '+tr('pct_aria',{p:Math.round(f*100)}));});
   mg.sort((a,b)=>b.mw-a.mw);
   if(sel&&!sel.osm&&!sel.sub&&!sel.region) mg.filter(d=>d===sel).raise();
   gReg.raise();
@@ -3431,6 +3481,8 @@ function liveBlock(d,c){
   return h+`<div class="livebox" style="--c:${c}"><b>${tr('now_notyet')}</b></div>`;
 }
 function panel(){
+  const wide=S.tab==='carbon'&&!S.sel&&!isSheet();
+  if(document.body.classList.contains('histwide')!==wide){ document.body.classList.toggle('histwide',wide); requestAnimationFrame(()=>window.dispatchEvent(new Event('resize'))); }
   if(S.view==='wales' && !S.sel) return walesPanel();
   if(!S.sel) return overview();
   const d=byId[S.sel];
@@ -3565,7 +3617,9 @@ function whyNow(){
 }
 function tabs(){ const fut=S.tab==='sim'||S.tab==='compare'||S.tab==='queue'||S.tab==='hydrogen';
   const b=(k,label,sel,extra='')=>`<button role="tab" data-tab="${k}" aria-selected="${sel}" ${extra}>${label}</button>`;
-  let h=`<div class="tabs" role="tablist">${b('map',tr('tab_map'),S.tab==='map')}${b('carbon','Carbon',S.tab==='carbon',`aria-label="${tr('tab_ci')}"`)}${b('stories',tr('tab_st'),S.tab==='stories')}${b('curtail',tr('tab_cu'),S.tab==='curtail')}${b('plan',tr('plan'),S.tab==='plan')}${b('future',tr('tab_fut'),fut)}</div>`;
+  // Plan and Stories still exist (the Now tab and the tour button open them); they sit under Now in the tab bar
+  let h=`<div class="tabs" role="tablist">${b('map',tr('tab_now'),S.tab==='map'||S.tab==='plan'||S.tab==='stories')}${b('carbon',tr('tab_hist'),S.tab==='carbon')}${b('curtail',tr('tab_cu'),S.tab==='curtail')}${b('future',tr('tab_fut'),fut)}</div>`;
+  if(S.tab==='plan'||S.tab==='stories') h+=`<button class="back" data-go="map">${tr('back_now')}</button>`;
   if(fut) h+=`<div class="seg" role="tablist" aria-label="${tr('tab_fut')}"><button role="tab" data-fut="sim" aria-selected="${S.tab==='sim'}">${tr('fut_sim')}</button><button role="tab" data-fut="compare" aria-selected="${S.tab==='compare'}">${tr('fut_cmp')}</button><button role="tab" data-fut="queue" aria-selected="${S.tab==='queue'}">${tr('fut_q')}</button><button role="tab" data-fut="hydrogen" aria-selected="${S.tab==='hydrogen'}">${tr('fut_h')}</button></div>`;
   if(fut&&(S.tab==='sim'||(S.tab==='hydrogen'&&!S.h2sel))) h+=changesBlock();
   return h; }
@@ -3598,7 +3652,7 @@ function overview(){
   const ic=LINKS.filter(active).reduce((a,d)=>a+d.mw,0);
   const order=['ow','nw','nu','gas','bio','hy','so','ti'];
   let h=tabs();
-  if(liveNow()&&S.replayIdx==null&&y===2026) h+=headline();
+  if(liveNow()&&S.replayIdx==null&&y===2026) h+=headline()+turnStrip()+bestCard();
   if(liveNow()){
     const when=fmtWhen(curWhen());
     h+=`<h2>${LIVE.mode==='live'&&S.replayIdx==null?tr('live'):tr('snap')}</h2><div class="meta">${tr('gbelec',{when})}</div>${mixBlock(curMix())}`;
@@ -3958,11 +4012,157 @@ function comparePanel(){
   document.getElementById('cmHl').onclick=()=>{ S.cmp=!S.cmp; if(S.cmp){ S.year=Math.max(S.cmpA,S.cmpB); yr.value=S.year; updYear(); } render(); comparePanel(); };
 }
 function syncChip(k){ const b=chips.querySelector(`[data-k="${k}"]`); if(b) b.setAttribute('aria-pressed',S[k]); }
+function hxFmt(t,o={}){   // '8 Dec 2026', '8 Dec 2026, 13:30', 'Tue 8 Dec 2026': built from the site's month and day names, since some browsers have no Welsh dates
+  const dt=new Date(t), p=ukParts(dt), y=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',year:'numeric'}).format(dt);
+  const M=(LANG==='cy'?CY_M:EN_M)[p.m-1], wd=o.wd?(LANG==='cy'?CY_D[EN_D[p.wd]]:p.wd)+' ':'';
+  return `${wd}${p.d} ${M}${o.noYear?'':' '+y}${o.time?`, ${p.hh}:${p.mm}`:''}`;
+}
+/* ======================= History explorer: the generation mix from 2009 to today (NESO), with wind turned down ======================= */
+let MIX=null, MIX_ST='';   // data/history_mix.json, loaded the first time History opens
+const HX_SRC=[['nuclear','nu'],['biomass','bio'],['hydro','hy'],['wind','ow'],['solar','so'],['storage','#7f93e0'],['imports','ic'],['other','#9aa5aa'],['coal','#6b5b4b'],['gas','gas']];
+const HX_TYPE=[['clean',['wind','solar','hydro'],'ow'],['lowc',['nuclear','biomass'],'nu'],['fossil',['gas','coal'],'gas'],['imports',['imports'],'ic'],['otherT',['storage','other'],'#9aa5aa']];
+const hxCol=c=>c[0]==='#'?c:col(c);
+const S_HX={p:'30d',unit:'gw',view:'mix',off:new Set(),cut:true,from:null,to:null,mark:null};
+function loadMix(){
+  if(MIX||MIX_ST) return; MIX_ST='load';
+  if(!location.protocol.startsWith('http')&&typeof MIX_INLINE!=='undefined'&&MIX_INLINE){ MIX=MIX_INLINE; MIX_ST='ok'; return; }
+  lazyJSON('history_mix').then(j=>{ if(j&&j.day&&j.hh&&j.hour){ MIX=j; MIX_ST='ok'; } else MIX_ST='fail'; if(S.tab==='carbon') drawHx(); }).catch(()=>{ MIX_ST='fail'; if(S.tab==='carbon') drawHx(); });
+  need(['cost'],()=>{ if(S.tab==='carbon'&&MIX) drawHx(); });
+}
+function hxBlock(B){   // one resolution block -> {t:[ms], v:{fuel:[MW]}, ci:[]}
+  const n=B.ci.length, step=B.step==='1d'?864e5:B.step==='1h'?36e5:18e5, t0=Date.parse(B.step==='1d'?B.t0+'T12:00:00Z':B.t0);
+  const t=Array.from({length:n},(_,i)=>t0+i*step), v={}; MIX.fuels.forEach(k=>v[k]=B.s[k].map(x=>x==null?null:x*MIX.unit));
+  return {t,v,ci:B.ci,step:B.step==='1d'?'1d':B.step==='1h'?'1h':'30m'};
+}
+function hxSeries(){
+  const H=S_HX, end=Date.parse(MIX.to), day=864e5;
+  let span, from, to=end, res;
+  const P={'1d':1,'1w':7,'30d':30,'90d':90,'1y':365,'all':1e9}[H.p];
+  if(H.p==='custom'&&H.from&&H.to){ from=Date.parse(H.from+'T00:00:00Z'); to=Math.min(end,Date.parse(H.to+'T23:59:00Z')); }
+  else from=Math.max(Date.parse(MIX.day.t0+'T00:00:00Z'),end-P*day);
+  span=(to-from)/day;
+  const hhB=hxBlock(MIX.hh), hB=hxBlock(MIX.hour), dB=hxBlock(MIX.day);
+  if(span<=14.5&&from>=hhB.t[0]-18e5) res=hhB; else if(span<=92&&from>=hB.t[0]-36e5) res=hB; else res=dB;
+  const keep=res.t.map((x,i)=>x>=from&&x<=to?i:-1).filter(i=>i>=0);
+  let out={t:keep.map(i=>res.t[i]),v:{},ci:keep.map(i=>res.ci[i]),step:res.step};
+  MIX.fuels.forEach(k=>out.v[k]=keep.map(i=>res.v[k][i]));
+  if(res===dB&&span>3*365){   // weekly means for long ranges
+    const w={t:[],v:{},ci:[],step:'7d'}; MIX.fuels.forEach(k=>w.v[k]=[]);
+    for(let i=0;i<out.t.length;i+=7){ const j=Math.min(out.t.length,i+7), m=a=>{ const x=a.slice(i,j).filter(v=>v!=null); return x.length?x.reduce((p,q)=>p+q,0)/x.length:null; };
+      w.t.push(out.t[i]); MIX.fuels.forEach(k=>w.v[k].push(m(out.v[k]))); w.ci.push(m(out.ci)); }
+    out=w; }
+  out.cut=hxCut(out); out.from=from; out.to=to;
+  return out;
+}
+function hxCut(o){   // average MW of wind turned down in each step, and £ paid, from the dashboard's cost history (2025 on)
+  const C=HIST.ready.cost&&HIST.cost&&HIST.cost.days; if(!C) return null;
+  const by={}; C.forEach(x=>by[x.d]=x);
+  const paid=x=>x.t?wPaid(x.t):0;
+  let any=false, gbp=0, mwh=0;
+  const mw=o.t.map(t=>{
+    if(o.step==='1d'||o.step==='7d'){ const n=o.step==='7d'?7:1; let s=0,k=0;
+      for(let i=0;i<n;i++){ const d=by[ukDate(new Date(t+i*864e5))]; if(d&&d.t&&d.t.wm!=null){ s+=d.t.wm; k++; gbp+=paid(d); mwh+=d.t.wm; } }
+      if(!k) return null; any=true; return s/(k*24); }
+    const dt=new Date(t), d=by[ukDate(dt)], h=+ukParts(dt).hh; if(!d||!Array.isArray(d.wm)||d.wm[h]==null) return null;
+    any=true; const share=o.step==='30m'?0.5:1; mwh+=d.wm[h]*share; if(Array.isArray(d.wp)&&d.wp[h]!=null) gbp+=d.wp[h]*share; return d.wm[h];
+  });
+  return any?{mw,gbp,mwh}:null;
+}
+function drawHx(){
+  const el=document.getElementById('hx'); if(!el) return;
+  loadMix();
+  if(!MIX){ el.innerHTML=`<h2>${tr('hx_h')}</h2><p class="sub">${tr('hx_sub')}</p><p class="meta">${MIX_ST==='fail'?tr('hx_fail'):tr('sh_loading')}</p>`; return; }
+  const H=S_HX, o=hxSeries(), groups=H.view==='type'?HX_TYPE.map(([k,fs,c])=>({k,fs,c:hxCol(c),l:tr('hx_'+k)})):HX_SRC.map(([k,c])=>({k,fs:[k],c:hxCol(c),l:tr('fuel_'+k)||k}));
+  const val=(g,i)=>g.fs.reduce((a,f)=>a+(o.v[f][i]||0),0), N=o.t.length;
+  const totAll=i=>MIX.fuels.reduce((a,f)=>a+(o.v[f][i]||0),0);
+  const hours=o.step==='30m'?.5:o.step==='1h'?1:o.step==='1d'?24:168;
+  const stats=groups.map(g=>{ let s=0,c=0; for(let i=0;i<N;i++){ const v=val(g,i); if(v!=null){ s+=v; c++; } } return {...g,avg:c?s/c:0,mwh:s*hours}; });
+  const allAvg=stats.reduce((a,x)=>a+x.avg,0), top=stats.slice().sort((a,b)=>b.avg-a.avg)[0];
+  const ren=['wind','solar','hydro'].reduce((a,f)=>a+d3.mean(o.v[f])||0,0)/Math.max(1,MIX.fuels.reduce((a,f)=>a+(d3.mean(o.v[f])||0),0))*100;
+  const ciAvg=d3.mean(o.ci.filter(v=>v!=null)), peak=d3.max(o.t.map((_,i)=>totAll(i)));
+  const fmtE=mwh=>mwh>=1e6?(mwh/1e6).toFixed(mwh>=1e8?0:1)+' TWh':mwh>=1000?(mwh/1000).toFixed(0)+' GWh':Math.round(mwh)+' MWh';
+  const dl=t=>hxFmt(t);
+  const pre=[['1d','hx_p1d'],['1w','hx_p1w'],['30d','hx_p30'],['90d','hx_p90'],['1y','hx_p1y'],['all','hx_pall']];
+  const cutOK=o.cut&&H.view==='mix'&&H.unit==='gw';
+  el.innerHTML=`<h2>${tr('hx_h')}</h2><p class="sub">${tr('hx_sub')}</p>
+    <div class="hxctl"><div class="hxpre" role="group" aria-label="${tr('hx_range')}">${pre.map(([k,l])=>`<button data-hxp="${k}" aria-pressed="${H.p===k}">${tr(l)}</button>`).join('')}</div>
+      <label class="hxdate">${tr('hx_from')} <input type="date" id="hxfrom" min="${MIX.day.t0}" max="${MIX.to.slice(0,10)}" value="${ukDate(new Date(o.from))}"></label><label class="hxdate">${tr('hx_to')} <input type="date" id="hxto" min="${MIX.day.t0}" max="${MIX.to.slice(0,10)}" value="${ukDate(new Date(o.to))}"></label>
+      <span class="hxsp"></span><span class="seg2" role="group"><button data-hxu="gw" aria-pressed="${H.unit==='gw'}">GW</button><button data-hxu="pc" aria-pressed="${H.unit==='pc'}">%</button></span>
+      <span class="seg2" role="group"><button data-hxv="mix" aria-pressed="${H.view==='mix'}">${tr('hx_mix')}</button><button data-hxv="type" aria-pressed="${H.view==='type'}">${tr('hx_type')}</button></span>
+      ${o.cut?`<button class="hxcut" data-hxc aria-pressed="${H.cut}"${H.view!=='mix'||H.unit!=='gw'?' disabled':''}>${H.cut?'✓ ':''}${tr('hx_cut')}</button>`:''}</div>
+    <div class="hxcards"><div><b>${(allAvg/1000).toFixed(1)} GW</b><span>${tr('hx_avg')}</span></div><div><b>${top.l} ${Math.round(top.avg/allAvg*100)}%</b><span>${tr('hx_top')}</span></div><div><b>${Math.round(ren)}%</b><span>${tr('hx_ren')}</span></div><div><b>${ciAvg!=null?Math.round(ciAvg)+' g':'–'}</b><span>${tr('hx_ci')}</span></div>
+      ${o.cut?`<div><b style="color:var(--warn)">${fmtE(o.cut.mwh)}</b><span>${tr('hx_cutc',{p:fmtGBPs(o.cut.gbp)})}</span></div>`:`<div><b>${(peak/1000).toFixed(1)} GW</b><span>${tr('hx_peak')}</span></div>`}</div>
+    <div class="hxbody"><div><div class="meta hxrange">${dl(o.from)} – ${dl(o.to)} · ${tr('hx_res_'+o.step)}</div><div id="hxc" class="hxchart"></div></div>
+      <div><table class="hxtab"><thead><tr><th>${tr('hx_src')}</th><th>${H.unit==='gw'?'GW':'GW'}</th><th>%</th><th>${tr('hx_energy')}</th></tr></thead><tbody>
+      ${stats.slice().sort((a,b)=>b.avg-a.avg).map(r=>`<tr class="${H.off.has(r.k)?'off':''}"><td><button class="hxsw" data-hxs="${r.k}" aria-pressed="${!H.off.has(r.k)}" style="--c:${r.c}"><i></i>${r.l}</button></td><td>${(r.avg/1000).toFixed(1)}</td><td>${(r.avg/allAvg*100).toFixed(1)}</td><td>${fmtE(r.mwh)}</td></tr>`).join('')}
+      </tbody></table><p class="fine">${tr('hx_tabnote')}</p></div></div>
+    <p class="fine">${tr('hx_note')} ${o.cut?tr('hx_cutnote'):''} <button class="linkbtn inl" data-methods="mix">${tr('m_link')}</button></p>`;
+  // chart
+  const box=document.getElementById('hxc'), w=box.clientWidth||600, hgt=isSheet()?220:300, m={l:36,r:8,t:10,b:22};
+  const vis=groups.filter(g=>!H.off.has(g.k)), keys=vis.map(g=>g.k);
+  const rows=o.t.map((t,i)=>{ const r={t}; const tot=totAll(i)||1; vis.forEach(g=>{ const v=val(g,i); r[g.k]=H.unit==='pc'?v/tot*100:v/1000; }); r.cut=cutOK&&H.cut&&o.cut.mw[i]!=null?o.cut.mw[i]/1000:0; return r; });
+  const st=d3.stack().keys(keys)(rows), topv=r=>keys.reduce((a,k)=>a+r[k],0);
+  const ymax=H.unit==='pc'?100:Math.max(1,d3.max(rows,r=>topv(r)+r.cut))*1.05;
+  const x=d3.scaleTime().domain([o.t[0],o.t[N-1]]).range([m.l,w-m.r]), y=d3.scaleLinear().domain([0,ymax]).nice().range([hgt-m.b,m.t]);
+  const sv=d3.select(box).append('svg').attr('width',w).attr('height',hgt).attr('role','img').attr('aria-label',tr('hx_aria',{a:dl(o.from),b:dl(o.to)}));
+  sv.append('g').attr('class','ax').attr('transform',`translate(0,${hgt-m.b})`).call(d3.axisBottom(x).ticks(w<500?4:7).tickSizeOuter(0).tickFormat(t=>{ const sp=(o.t[N-1]-o.t[0])/864e5, p=ukParts(t); return sp<=8?(p.hh==='00'&&p.mm==='00'?hxFmt(t,{noYear:true}):`${p.hh}:${p.mm}`):sp<=400?hxFmt(t,{noYear:true}):new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',year:'numeric'}).format(t); }));
+  sv.append('g').attr('class','ax').attr('transform',`translate(${m.l},0)`).call(d3.axisLeft(y).ticks(5).tickSize(-(w-m.l-m.r)).tickFormat(v=>H.unit==='pc'?v+'%':v)).call(g=>g.select('.domain').remove()).call(g=>g.selectAll('line').attr('stroke-opacity',.35));
+  const area=d3.area().x(d=>x(d.data.t)).y0(d=>y(d[0])).y1(d=>y(d[1])).curve(o.step==='7d'||o.step==='1d'?d3.curveMonotoneX:d3.curveStepAfter);
+  sv.append('g').selectAll('path').data(st).join('path').attr('d',area).attr('fill',d=>vis.find(g=>g.k===d.key).c).attr('opacity',.9);
+  if(cutOK&&H.cut){
+    const id='hxh'+Math.random().toString(36).slice(2,7), pat=sv.append('defs').append('pattern').attr('id',id).attr('width',5).attr('height',5).attr('patternUnits','userSpaceOnUse').attr('patternTransform','rotate(45)');
+    pat.append('rect').attr('width',5).attr('height',5).attr('fill','#f6c9cb'); pat.append('line').attr('y2',5).attr('stroke','#d6333a').attr('stroke-width',2);
+    sv.append('path').attr('d',d3.area().x(d=>x(d.t)).y0(d=>y(topv(d))).y1(d=>y(topv(d)+d.cut)).curve(d3.curveStepAfter)(rows)).attr('fill',`url(#${id})`).attr('stroke','#d6333a').attr('stroke-width',.5);
+  }
+  if(H.mark){ const mx=x(Date.parse(H.mark+'T12:00:00Z')); if(mx>=m.l&&mx<=w-m.r) sv.append('line').attr('x1',mx).attr('x2',mx).attr('y1',m.t).attr('y2',hgt-m.b).attr('stroke','var(--ink)').attr('stroke-dasharray','3 3'); }
+  // hover: values at the pointer
+  const tip=d3.select(box).append('div').attr('class','hxtip').style('display','none'), ln=sv.append('line').attr('class','hxln').attr('y1',m.t).attr('y2',hgt-m.b).style('display','none');
+  sv.append('rect').attr('x',m.l).attr('y',m.t).attr('width',w-m.l-m.r).attr('height',hgt-m.t-m.b).attr('fill','transparent').on('pointermove',e=>{
+    const [px]=d3.pointer(e), t=x.invert(px), i=Math.max(0,Math.min(N-1,d3.bisectLeft(o.t,+t)));
+    ln.style('display',null).attr('x1',x(o.t[i])).attr('x2',x(o.t[i]));
+    const when=o.step==='1d'||o.step==='7d'?hxFmt(o.t[i],{wd:o.step==='1d'}):hxFmt(o.t[i],{wd:true,time:true});
+    const items=vis.map(g=>[g.l,rows[i][g.k],g.c]).filter(r=>r[1]>(H.unit==='pc'?.5:.05)).sort((a,b)=>b[1]-a[1]);
+    tip.style('display',null).style('left',Math.min(w-190,Math.max(0,x(o.t[i])+10))+'px').html(`<b>${when}${o.step==='7d'?' '+tr('hx_week'):''}</b>${items.map(r=>`<span><i style="background:${r[2]}"></i>${r[0]}<em>${H.unit==='pc'?r[1].toFixed(0)+'%':r[1].toFixed(1)+' GW'}</em></span>`).join('')}${rows[i].cut?`<span><i style="background:#d6333a"></i>${tr('hx_cut')}<em>${rows[i].cut.toFixed(1)} GW</em></span>`:''}${o.ci[i]!=null?`<span class="ci">${Math.round(o.ci[i])} gCO₂/kWh</span>`:''}`);
+  }).on('pointerleave',()=>{ tip.style('display','none'); ln.style('display','none'); });
+  // controls
+  el.querySelectorAll('[data-hxp]').forEach(b=>b.onclick=()=>{ H.p=b.dataset.hxp; H.mark=null; drawHx(); });
+  el.querySelectorAll('[data-hxu]').forEach(b=>b.onclick=()=>{ H.unit=b.dataset.hxu; drawHx(); });
+  el.querySelectorAll('[data-hxv]').forEach(b=>b.onclick=()=>{ H.view=b.dataset.hxv; H.off.clear(); drawHx(); });
+  el.querySelectorAll('[data-hxs]').forEach(b=>b.onclick=()=>{ const k=b.dataset.hxs; H.off.has(k)?H.off.delete(k):H.off.add(k); if(H.off.size>=groups.length) H.off.delete(k); drawHx(); });
+  const hc=el.querySelector('[data-hxc]'); if(hc) hc.onclick=()=>{ H.cut=!H.cut; drawHx(); };
+  const fi=el.querySelector('#hxfrom'), ti=el.querySelector('#hxto');
+  const setRange=()=>{ if(!fi.value||!ti.value) return; let a=fi.value,b=ti.value; if(a>b) [a,b]=[b,a]; H.p='custom'; H.from=a; H.to=b; H.mark=null; drawHx(); };
+  fi.onchange=setRange; ti.onchange=setRange;
+  drawRecords();
+}
+/* ---- top-10 records since 2009 (NESO half-hours and days); each date opens that time in the explorer ---- */
+const S_REC={unit:'gw',per:'hh',open:null};
+function drawRecords(){
+  const el=document.getElementById('hxrec'); if(!el||!MIX||!MIX.rec) return;
+  const R=MIX.rec, U=S_REC, dl=s=>s.length>10?hxFmt(Date.parse(s.replace('Z',':00Z')),{time:true}):hxFmt(Date.parse(s+'T12:00:00Z'),{wd:true});
+  const fuels=['wind','solar','nuclear','gas','coal','biomass','hydro','imports','storage'].filter(k=>R[k]);
+  const list=k=>{ const r=R[k]; if(!r) return null; if(k==='ci_low'||k==='ci_high') return U.per==='hh'?r.hh:r.d;
+    if(k==='renewables'||k==='fossil') return U.per==='hh'?r.pc:r.pc_d; return U.unit==='gw'?(U.per==='hh'?r.gw:r.gw_d):(U.per==='hh'?r.pc:r.pc_d); };
+  const rv=(k,v)=>k.startsWith('ci_')?Math.round(v):(+v).toFixed(1); const unitOf=k=>k.startsWith('ci_')?' g':(k==='renewables'||k==='fossil'||U.unit==='pc')?'%':' GW';
+  const card=k=>{ const L=list(k); if(!L||!L.length) return ''; const c=k.startsWith('ci_')?(k==='ci_low'?'#2fa84f':'#d6333a'):k==='renewables'?col('ow'):k==='fossil'?col('gas'):hxCol((HX_SRC.find(x=>x[0]===k)||[])[1]||'#9aa5aa');
+    const lab=k.startsWith('ci_')?tr('rc_'+k+'_'+U.per):k==='renewables'||k==='fossil'?tr('rc_'+k):(tr('fuel_'+k)||k);
+    return `<div class="rcard${U.open===k?' open':''}" style="--c:${c}"><button class="rhead" data-rk="${k}" aria-expanded="${U.open===k}"><span>${lab}</span><b>${rv(k,L[0][0])}${unitOf(k)}</b><small>${dl(L[0][1])}</small></button>
+      ${U.open===k?`<ol>${L.map(r=>`<li><b>${rv(k,r[0])}${unitOf(k)}</b><button class="linkbtn" data-rgo="${r[1].slice(0,10)}">${dl(r[1])} →</button></li>`).join('')}</ol>`:''}</div>`; };
+  el.innerHTML=`<h3 class="rech">${tr('rc_h')}</h3><div class="hxctl"><span class="seg2"><button data-ru="gw" aria-pressed="${U.unit==='gw'}">${tr('rc_gw')}</button><button data-ru="pc" aria-pressed="${U.unit==='pc'}">${tr('rc_pc')}</button></span>
+      <span class="seg2"><button data-rp="hh" aria-pressed="${U.per==='hh'}">${tr('rc_hh')}</button><button data-rp="d" aria-pressed="${U.per==='d'}">${tr('rc_d')}</button></span></div>
+    <div class="rgrid">${fuels.map(card).join('')}${card('renewables')}${card('fossil')}${card('ci_low')}${card('ci_high')}</div>
+    <p class="fine">${tr('rc_note',{to:fmtDay(MIX.to.slice(0,10))})}</p>`;
+  el.querySelectorAll('[data-ru]').forEach(b=>b.onclick=()=>{ U.unit=b.dataset.ru; drawRecords(); });
+  el.querySelectorAll('[data-rp]').forEach(b=>b.onclick=()=>{ U.per=b.dataset.rp; drawRecords(); });
+  el.querySelectorAll('[data-rk]').forEach(b=>b.onclick=()=>{ U.open=U.open===b.dataset.rk?null:b.dataset.rk; drawRecords(); });
+  el.querySelectorAll('[data-rgo]').forEach(b=>b.onclick=()=>{ const d=b.dataset.rgo, t=Date.parse(d+'T12:00:00Z'), f=ukDate(new Date(t-3*864e5)), e=ukDate(new Date(Math.min(Date.parse(MIX.to),t+3*864e5)));
+    Object.assign(S_HX,{p:'custom',from:f,to:e,mark:d}); drawHx(); document.getElementById('hx').scrollIntoView({behavior:'smooth',block:'start'}); });
+}
 function carbonPanel(){
   const n=ciNow(), day=ciDayAvg();
   const yv = CI_YTD.v, ylab = tr('ci_ytd',{y:CI_YTD.y});
   const cell=(v,lab)=>`<div><b>${v==null?'–':v}</b><small>${tr('ci_unit')}</small><span><i class="rdot" style="--c:${CI_IDX_COL[ciIndex(v)]}"></i>${lab}</span></div>`;
-  let h=tabs()+`<h2>${tr('tab_ci')}</h2><div class="cibig">${cell(n.v,(n.stale?fmtWhen(new Date(n.t).toISOString()):tr('ci_now'))+' · '+tIdx(n.idx))}${cell(day,tr('ci_today'))}${cell(yv,ylab)}</div>`;
+  let h=tabs()+`<div id="hx" class="hx"></div><div id="hxrec"></div><h2 style="margin-top:22px">${tr('tab_ci')}</h2><div class="cibig">${cell(n.v,(n.stale?fmtWhen(new Date(n.t).toISOString()):tr('ci_now'))+' · '+tIdx(n.idx))}${cell(day,tr('ci_today'))}${cell(yv,ylab)}</div>`;
   h+=whyNow();
   h+=`<p>${tr('ci_explain')}</p>`;
   const now=Date.now(), fut=LIVE.ci.series.filter(x=>x.t>=now-1800000&&x.f!=null);
@@ -3975,7 +4175,7 @@ function carbonPanel(){
   h+=`<h3>${tr('imp_h')}</h3><div class="hbar">${['France','the Netherlands','Ireland'].map(c=>`<span>${country(c)}</span><div class="b" style="width:${IMPORT_CI[c]/5}%;--c:${CI_IDX_COL[ciIndex(IMPORT_CI[c])]}"></div><b>${IMPORT_CI[c]}</b>`).join('')}</div><p class="fine">${tr('imp_note')}</p>`;
   h+=`<p class="fine">${tr('ci_year_note',{y:CI_YTD.y,to:fmtDate(CI_YTD.to)})}</p>`;
   $p.innerHTML=h; wireTabs();
-  drawShort(document.getElementById('ch1')); drawLong(document.getElementById('ch2'));
+  drawHx(); drawShort(document.getElementById('ch1')); drawLong(document.getElementById('ch2'));
   makeZoomable(document.getElementById('ch1'),'short'); makeZoomable(document.getElementById('ch2'),'long');
   const ca=document.getElementById('chacc'); if(ca){ drawAcc(ca); makeZoomable(ca,'acc'); }
 }
@@ -4144,6 +4344,8 @@ function ukNow(){ const f=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lond
   const g=k=>f.find(p=>p.type===k).value; const hh=+g('hour')%24, mm=+g('minute');
   return {date:`${g('year')}-${g('month')}-${g('day')}`, sp:Math.floor((hh*60+mm)/30)+1}; }
 const bmuId = r => String(r.nationalGridBmUnit||r.bmUnit||r.bmUnitId||'').replace(/^[TE]_/,'').toUpperCase();
+const normId = id => String(id).replace(/^[TE]_/,'').toUpperCase();
+let BMF=null;   // wind, gas and battery BM unit ids (data/bmu_fuel.json), loaded with the first live balancing data
 function levelAt(recs, now){ // recs for one BMU: pick the segment covering now, else latest
   let best=null;
   for(const r of recs){ const a=Date.parse(r.timeFrom), b=Date.parse(r.timeTo); const lf=+r.levelFrom, lt=+r.levelTo;
@@ -4180,15 +4382,32 @@ async function refreshLive(){
       const g={}; arr(x).forEach(r=>{ const id=bmuId(r); if(id) (g[id]=g[id]||[]).push(r); });
       const lv={}; for(const id in g){ const v=levelAt(g[id],now); if(v!=null&&!isNaN(v)) lv[id]=v; }
       const s=bySite(lv); if(!Object.keys(s).length) throw new Error('no matches'); LIVE.bmu=s; LIVE._pnLevels=lv; },
+    elx_sol: async()=>{ const iso=ms=>new Date(ms).toISOString().slice(0,16)+'Z';
+      const x=await getJSON(`${ELX}/generation/actual/per-type/wind-and-solar?from=${iso(now-6*36e5)}&to=${iso(now)}&format=json`,15000);
+      const r=arr(x).filter(d=>d.psrType==='Solar').sort((a,b)=>a.startTime<b.startTime?1:-1)[0];
+      if(!r) throw new Error('no solar'); LIVE.solar={mw:+r.quantity,t:r.startTime}; },
     elx_boa: async()=>{ if(!LIVE._pnLevels) throw new Error('needs PN');
       const x=await getJSON(`${ELX}/balancing/acceptances/all?settlementDate=${date}&settlementPeriod=${sp}`,15000);
       const g={}; arr(x).forEach(r=>{ const id=bmuId(r); if(id) (g[id]=g[id]||[]).push(r); });
       const cut={}; for(const id in g){ const pn=LIVE._pnLevels[id]; if(pn==null) continue; const acc=levelAt(g[id],now); if(acc!=null&&pn-acc>0) cut[id]=pn-acc; }
-      const bs=bySite(cut); const out={}; for(const k in bs){ const s=SITES.find(x=>x.id===k); if(s&&(s.t==='ow'||s.t==='nw')) out[k]=bs[k]; } LIVE.curt=out; LIVE._cutIds=cut; },
-    elx_bod: async()=>{ if(!LIVE._cutIds||!Object.keys(LIVE._cutIds).length){ LIVE.curtPay={}; LIVE.curtBid={}; return 'skip'; }
+      const bs=bySite(cut); const out={}; for(const k in bs){ const s=SITES.find(x=>x.id===k); if(s&&(s.t==='ow'||s.t==='nw')) out[k]=bs[k]; } LIVE.curt=out; LIVE._cutIds=cut;
+      // every wind and gas unit in the Balancing Mechanism, not only the mapped sites
+      if(!BMF) BMF=await lazyJSON('bmu_fuel').then(j=>({wind:new Set(j.wind.map(normId)),gas:new Set(j.gas.map(normId)),bat:new Set((j.bat||[]).map(normId)),batmw:j.batmw})).catch(()=>null);
+      if(BMF){ let wind=0,gas=0,bat=null; const up={}, down={};
+        for(const id in g){ const pn=LIVE._pnLevels[id]; if(pn==null) continue; const acc=levelAt(g[id],now); if(acc==null) continue;
+          if(BMF.wind.has(id)&&pn-acc>0){ wind+=pn-acc; down[id]=pn-acc; }
+          if(BMF.gas.has(id)&&acc-pn>0){ gas+=acc-pn; up[id]=acc-pn; } }
+        if(BMF.bat.size){ bat=0; for(const id in LIVE._pnLevels){ if(!BMF.bat.has(id)) continue; const acc=g[id]?levelAt(g[id],now):null; bat+=acc!=null?acc:LIVE._pnLevels[id]; } }
+        LIVE.bal={wind,gas,bat,at:now,down,up,windGBP:0,gasGBP:0}; } },
+    elx_bod: async()=>{ const anyBal=LIVE.bal&&(Object.keys(LIVE.bal.down).length||Object.keys(LIVE.bal.up).length);
+      if((!LIVE._cutIds||!Object.keys(LIVE._cutIds).length)&&!anyBal){ LIVE.curtPay={}; LIVE.curtBid={}; return 'skip'; }
       // bid prices for the same half hour: a negative bid is what the grid operator pays per MWh to turn the unit down
       const x=await getJSON(`${ELX}/balancing/bid-offer/all?settlementDate=${date}&settlementPeriod=${sp}`,15000);
-      const bid={}; arr(x).forEach(r=>{ const id=bmuId(r), p=+r.pairId; if(!id||!(p<0)||r.bid==null) return; if(!bid[id]||p>bid[id].p) bid[id]={p,b:+r.bid}; });
+      const bid={}, off={}; arr(x).forEach(r=>{ const id=bmuId(r), p=+r.pairId; if(!id) return;
+        if(p<0&&r.bid!=null&&(!bid[id]||p>bid[id].p)) bid[id]={p,b:+r.bid};
+        if(p>0&&r.offer!=null&&(!off[id]||p<off[id].p)) off[id]={p,o:+r.offer}; });
+      if(LIVE.bal){ let w=0,gg=0; for(const id in LIVE.bal.down) if(bid[id]) w+=LIVE.bal.down[id]*Math.max(0,-bid[id].b);
+        for(const id in LIVE.bal.up) if(off[id]) gg+=LIVE.bal.up[id]*Math.max(0,off[id].o); LIVE.bal.windGBP=w; LIVE.bal.gasGBP=gg; }
       const pay={}, price={};
       for(const s of SITES){ if(!s.bmu||!(LIVE.curt&&LIVE.curt[s.id]>5)) continue; let gbp=0, mwh=0;
         for(const id in LIVE._cutIds){ if(!s.bmu.some(pr=>id.startsWith(pr))||!bid[id]) continue; const mw=LIVE._cutIds[id]; gbp+=mw*Math.max(0,-bid[id].b); mwh+=mw; }
@@ -4281,6 +4500,7 @@ function buildChrome(){
   document.querySelector('#langbtn .lab').textContent=isPhone()?(LANG==='cy'?'EN':'CY'):tr('other'); document.getElementById('langbtn').setAttribute('aria-label',tr('other'));
   document.querySelector('#layersbtn .lab').textContent=tr('layers'); document.getElementById('layersbtn').setAttribute('aria-label',tr('layers'));
   document.querySelector('#tablebtn .lab').textContent=tr('table'); document.getElementById('tablebtn').setAttribute('aria-label',tr('table'));
+  document.querySelector('#tourbtn .lab').textContent=tr('tour'); document.getElementById('tourbtn').onclick=()=>{ if(S.wk) wkStop(); S.sel=null; S.tab='stories'; S.view='overview'; render(); panel(); $p.scrollTop=0; if(isSheet()&&sheetState==='peek') setSheet('half'); };
   document.getElementById('search').placeholder=tr('s_ph'); document.getElementById('search').setAttribute('aria-label',tr('s_ph'));
   document.getElementById('layers-t').textContent=tr('layers');
   document.getElementById('lg-ovl-t').textContent=tr('g_ovl'); document.getElementById('lg-gen-t').textContent=tr('g_gen'); document.getElementById('lg-net-t').textContent=tr('g_net');
@@ -4298,7 +4518,7 @@ function buildChrome(){
   yr.setAttribute('aria-label',tr('year')); svg.attr('aria-label',tr('maplabel'));
   const groups={ovl:document.getElementById('lg-ovl'),gen:document.getElementById('lg-gen'),net:document.getElementById('lg-net')};
   Object.values(groups).forEach(g=>g.innerHTML='');
-  const tog=[['live','c_live','livechip','ovl'],['future','c_future','ring','ovl'],['reg','c_reg','dots','ovl'],['cub','c_cub','dots','ovl'],...Object.keys(T).map(t=>[t,'t_'+t,'type',t==='ic'?'net':'gen']),['h2','c_h2','h2','gen'],['grid','c_grid','line','net'],['pyl','c_pyl','pyl','net'],['infra','c_infra','pyl','net'],['osm','c_osm','dots','gen']];
+  const tog=[['live','c_live','livechip','ovl'],['future','c_future','ring','ovl'],['reg','c_reg','dots','ovl'],['pct','c_pct','dots','ovl'],['cub','c_cub','dots','ovl'],...Object.keys(T).map(t=>[t,'t_'+t,'type',t==='ic'?'net':'gen']),['h2','c_h2','h2','gen'],['grid','c_grid','line','net'],['pyl','c_pyl','pyl','net'],['infra','c_infra','pyl','net'],['osm','c_osm','dots','gen']];
   tog.forEach(([k,lab,cls,grpn])=>{
     const b=document.createElement('button'); b.className='chip '+(cls==='type'||cls==='h2'?'':cls); b.dataset.k=k; if(k==='cub') b.title=tr('cub_t');
     const on = cls==='type'? S.types.has(k) : S[k]; b.setAttribute('aria-pressed',on);
@@ -4870,6 +5090,7 @@ function supplyBlock(){
     <div class="csbar" role="img" aria-label="${tr('sp_h')}">${rows.map(r=>`<i style="width:${r.v/SUP.total*100}%;background:${col(r.c)}"></i>`).join('')}</div>
     <ul class="suplist">${rows.map(r=>`<li><span class="gdot" style="background:${col(r.c)}"></span><b>${tr('fuel_'+r.k)}</b><span>${(r.v/1000).toFixed(1)} GW · ${Math.round(r.v/SUP.total*100)}%</span></li>`).join('')}</ul>
     ${SUP.exp>=200?`<p class="meta">${tr('sp_exp',{v:(SUP.exp/1000).toFixed(1)})}</p>`:''}${bal}
+    ${LIVE.solar&&LIVE.solar.mw>=0?`<p class="meta solarline"><span class="gdot" style="background:${col('so')}"></span>${tr(LIVE.solar.mw>=50?'sp_sol':'sp_sol0',{v:(LIVE.solar.mw/1000).toFixed(1),t:fmtTime(LIVE.solar.t)})}</p>`:''}
     ${SUPS?`<div class="key"><span><i class="sq" style="background:var(--ink);height:3px;margin-top:5px"></i>${tr('sp_k_dem')}</span></div><div class="chart" id="chsup"></div>`:''}
     ${canSave()&&SUPS?`<div class="row">${csvButton('sup')}</div>`:''}<p class="fine">${tr('sp_note')} <button class="linkbtn inl" data-methods="supply">${tr('m_link')}</button></p></div>`;
 }
@@ -4906,6 +5127,27 @@ const lastHourOf = T => { if(!T||!T.through) return -1; const hh=+T.through.slic
 function todayCum(){ const T=TODAY, last=lastHourOf(T); let cw=0,cg=0; const w=[0],g=[0];
   let cn=0; const n=[0]; for(let h=0;h<=last;h++){ cw+=(T.wp?T.wp[h]:T.wg[h])||0; cg+=T.gg[h]||0; cn+=(T.wg[h]||0)+(T.gg[h]||0); w.push(cw); g.push(cg); n.push(cn); } return {w,g,n,last}; }
 /* ---- the first thing a visitor reads: one sentence on the grid right now, and three ways in ---- */
+function whenLabel(t){   // "14:00", "tomorrow at 00:00" or "Sunday at 03:30", so a time a day away never reads as the next half hour
+  const L=LANG==='cy'?'cy-GB':'en-GB', hm=new Date(t).toLocaleTimeString(L,{hour:'2-digit',minute:'2-digit',hourCycle:'h23',timeZone:'Europe/London'});
+  const d=ukDate(new Date(t)), td=ukDate(), tm=ukDate(new Date(Date.now()+864e5));
+  if(d===td) return hm; if(d===tm) return tr('w_tom',{t:hm});
+  return tr('w_day',{d:LANG==='cy'?['dydd Sul','dydd Llun','dydd Mawrth','dydd Mercher','dydd Iau','dydd Gwener','dydd Sadwrn'][EN_D[ukParts(new Date(t)).wd]]:new Date(t).toLocaleDateString('en-GB',{weekday:'long',timeZone:'Europe/London'}),t:hm});
+}
+/* ---- live: wind turned down and gas turned up in the Balancing Mechanism right now, and what the batteries are doing ---- */
+function turnStrip(){
+  const B=LIVE.bal; if(!B) return '';
+  const gw=v=>v>=1000?(v/1000).toFixed(1)+' GW':Math.round(v)+' MW', rate=v=>v>=50?` · ${tr('ts_rate',{v:fmtGBPs(v)})}`:'';
+  const bat=B.bat==null?'':`<div><b style="color:${col('bat')}">${gw(Math.abs(B.bat))}</b><span>${tr(B.bat>=20?'ts_bat_out':B.bat<=-20?'ts_bat_in':'ts_bat_idle')}</span></div>`;
+  return `<div class="nowstrip${bat?' three':''}"><div><b style="color:${B.wind>=1?'var(--warn)':'var(--muted)'}">${gw(B.wind)}</b><span>${tr('ts_wind')}${rate(B.windGBP)}</span></div><div><b style="color:${B.gas>=1?col('gas'):'var(--muted)'}">${gw(B.gas)}</b><span>${tr('ts_gas')}${rate(B.gasGBP)}</span></div>${bat}</div>
+    <p class="fine nowfine">${tr('ts_note',{t:fmtTime(new Date(B.at).toISOString())})} <button class="linkbtn inl" data-methods="balance">${tr('m_link')}</button></p>`;
+}
+function bestCard(){
+  const now=Date.now(), fut=(LIVE.ci.series||[]).filter(x=>x.t>now&&x.t<now+24*36e5&&x.f!=null);
+  if(!fut.length) return '';
+  const lo=fut.reduce((a,b)=>b.f<a.f?b:a);
+  return `<button class="bestcard" data-go="plan"><span>${tr('bc_h')}<small>${tr('bc_s')}</small></span><b>${whenLabel(lo.t)} · ${Math.round(lo.f)} g</b></button>
+    <button class="linkbtn tourlink" data-go="stories">${tr('tour')} →</button>`;
+}
 function headline(){
   const c=ciNow(), m=curMix()||{}, w=Math.round(m.wind||0), g=Math.round(m.gas||0);
   loadToday();
@@ -4916,7 +5158,7 @@ function headline(){
   const paid=day?wPaid(TODAY.t):0;
   let t=tr('hl_ci',{b:tIdx(c.idx),v:Math.round(c.v)})+' '+tr(w>=g?'hl_wind':'hl_gas',{w,g});
   if(paid>=10000) t+=' '+tr(day==='today'?'hl_paid':'hl_paid_y',{p:fmtGBP(paid)});
-  if(lo&&lo.f<c.v-15) t+=' '+tr('hl_low',{t:new Date(lo.t).toLocaleTimeString(LANG==='cy'?'cy-GB':'en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/London'}),v:Math.round(lo.f)});
+  if(lo&&lo.f<c.v-15) t+=' '+tr('hl_low',{t:whenLabel(lo.t),v:Math.round(lo.f)});
   return `<div class="headline" style="--c:${CI_IDX_COL[c.idx]}"><p>${t}</p><div class="hlgo">
     <button data-go="curtail" data-cu="farms">${tr('hl_q1')}</button><button data-go="plan">${tr('hl_q2')}</button><button data-go="curtail" data-cu="costs">${tr('hl_q3')}</button></div><button class="linkbtn hltrust" data-methods="trust">${tr('tr_h')}</button></div>`;
 }
@@ -5922,7 +6164,7 @@ if(isSheet()) setSheet('half');
     if(keep){ try{ w===BASE?localStorage.removeItem('pm_sw'):localStorage.setItem('pm_sw',String(w)); }catch(e){ /* storage blocked: the width just isn't remembered */ } } };
   let rt=0; new ResizeObserver(()=>{ clearTimeout(rt); rt=setTimeout(()=>{ if(node.clientWidth!==W||node.clientHeight!==H) setup(); },90); }).observe(document.querySelector('.mapwrap'));   // the map redraws once the panel settles
   try{ const s=+localStorage.getItem('pm_sw'); if(s&&!isSheet()) apply(s); else apply(BASE); }catch(e){ apply(BASE); }
-  addEventListener('resize',()=>{ if(!isSheet()) apply(cur()); });
+  addEventListener('resize',()=>{ if(!isSheet()&&!document.body.classList.contains('histwide')) apply(cur()); });   // the wide History panel keeps the reader's text size
   rz.addEventListener('pointerdown',e=>{ if(isSheet()) return; rz.setPointerCapture(e.pointerId); document.body.classList.add('rzing'); e.preventDefault(); });
   rz.addEventListener('pointermove',e=>{ if(rz.hasPointerCapture(e.pointerId)) apply(innerWidth-e.clientX); });
   const end=e=>{ if(!rz.hasPointerCapture(e.pointerId)) return; rz.releasePointerCapture(e.pointerId); document.body.classList.remove('rzing'); apply(cur(),true); };
