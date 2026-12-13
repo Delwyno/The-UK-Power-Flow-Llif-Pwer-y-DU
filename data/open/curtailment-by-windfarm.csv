@@ -413,3 +413,9 @@ date,wind_farm,site_id,scheme,turned_down_mwh,payments_gbp,gbp_per_mwh
 2026-12-11,Moray East,morayeast,cfd,6362,0,0.0
 2026-12-11,Moray West,moraywest,part,3669,46624,12.71
 2026-12-11,Hornsea Two,hornsea2,cfd,191,191,1.0
+2026-12-12,Moray East,morayeast,cfd,9045,0,0.0
+2026-12-12,Moray West,moraywest,part,8255,151486,18.35
+2026-12-12,Seagreen,seagreen,part,8981,139740,15.56
+2026-12-12,Beatrice,beatrice,ic,2725,203547,74.7
+2026-12-12,Clyde,clyde,ro,725,69666,96.09
+2026-12-12,Neart na Gaoithe,nng,cfd,1155,51447,44.54
