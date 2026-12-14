@@ -1517,6 +1517,13 @@ function drawDots(){
       if(s.key===sel){ ctx.strokeStyle=col('ink'); ctx.lineWidth=2; ctx.strokeRect(p[0]-r-3,p[1]-r-3,2*r+6,2*r+6); }
       pts.push([p[0],p[1],s]); }
   }
+  // big batteries (50 MW and over) show from the first view; the rest appear with the other small sites when you zoom in
+  if(S.osm && S.year===2026 && S.types.has('bat') && !showOsm()){
+    const ps=phoneW()?.85:1;
+    for(const o of OTHERS_BY_SIZE){ if(o.t!=='bat' || (o.mw||0)<50) continue;
+      const p=xy(o.c); if(p[0]<-6||p[1]<-6||p[0]>W+6||p[1]>H+6) continue;
+      drawBat(p, Math.max(4,Math.min(7,3+Math.sqrt(o.mw)/5))*ps, o.key===sel); pts.push([p[0],p[1],o]); }
+  }
   if(!showOsm()){ dotQT=pts.length?d3.quadtree(pts,d=>d[0],d=>d[1]):null; return; }
   const wOnly = S.view==='wales' && zt.k<OSMK;
   const minMW = zt.k<6 ? 5 : zt.k<9 ? 1 : 0, cell = zt.k<6 ? 12 : zt.k<9 ? 9 : 6, used=new Set();
@@ -1527,6 +1534,7 @@ function drawDots(){
     const p=xy(o.c); if(p[0]<-6||p[1]<-6||p[0]>W+6||p[1]>H+6) continue;
     const ck=Math.floor(p[0]/cell)+','+Math.floor(p[1]/cell);
     if(used.has(ck) && o.key!==sel) continue; used.add(ck);
+    if(o.t==='bat'){ drawBat(p,Math.max(3.6,osmR(o)+1)*phoneScale,o.key===sel); pts.push([p[0],p[1],o]); continue; }
     ctx.globalAlpha = S.sel? .3 : .7; ctx.fillStyle=col(o.t);
     ctx.beginPath(); ctx.arc(p[0],p[1],osmR(o)*phoneScale,0,6.2832); ctx.fill();
     pts.push([p[0],p[1],o]);
@@ -1566,6 +1574,16 @@ function groupFar(list){
 }
 function zoomInto(c){ const q=P0(c), k=Math.min(zt.k*2.2,SMALLK+.35);
   svg.transition().duration(450).call(zoom.transform,d3.zoomIdentity.translate(W/2,visH()/2).scale(k).translate(-q[0],-q[1])); }
+function drawBat(p,r,on){   // a battery site drawn as a small battery icon (white body, dark outline, terminal nub, charge bar), so it can't be mistaken for a substation square
+  const w=2.3*r, h=1.4*r, x=p[0]-w/2-r*.12, y=p[1]-h/2, nub=Math.max(1.6,r*.3);
+  ctx.globalAlpha=S.sel&&!on?.35:1;
+  ctx.fillStyle='#fff'; ctx.strokeStyle='#1d2a30'; ctx.lineWidth=Math.max(1.2,r*.28);
+  ctx.beginPath(); if(ctx.roundRect) ctx.roundRect(x,y,w,h,Math.min(2.5,r*.4)); else ctx.rect(x,y,w,h); ctx.fill(); ctx.stroke();
+  ctx.fillStyle='#1d2a30'; ctx.fillRect(x+w+ctx.lineWidth/2, p[1]-h*.24, nub, h*.48);
+  const g=Math.max(1.3,r*.32); ctx.fillStyle=col('bat'); ctx.fillRect(x+g,y+g,(w-2*g)*.7,h-2*g);
+  if(on){ ctx.globalAlpha=1; ctx.strokeStyle=col('ink'); ctx.lineWidth=2; ctx.strokeRect(x-4,y-4,w+nub+8,h+8); }
+  ctx.globalAlpha=1;
+}
 function osmR(d){ return d.mw? Math.max(2.6,Math.min(6,1.8+Math.sqrt(d.mw)/4)) : 2.6; }
 
 function render(){
