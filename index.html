@@ -3226,25 +3226,35 @@ function drawDots(){
   // big batteries (50 MW and over) show from the first view; the rest appear with the other small sites when you zoom in
   if(S.osm && S.year===2026 && S.types.has('bat') && !showOsm()){
     const ps=phoneW()?.85:1;
-    for(const o of OTHERS_BY_SIZE){ if(o.t!=='bat' || ((o.mw||0)<50 && !batLive(o))) continue;
+    const bmin=zt.k<1.8?50:zt.k<2.8?20:5;   // more batteries appear as you zoom in, before the other small sites do
+    for(const o of OTHERS_BY_SIZE){ if(o.t!=='bat' || ((o.mw||0)<bmin && !batLive(o))) continue;
       const p=xy(o.c); if(p[0]<-6||p[1]<-6||p[0]>W+6||p[1]>H+6) continue;
-      drawBat(p, Math.max(4,Math.min(7,3+Math.sqrt(o.mw||20)/5))*ps, o.key===sel, o); pts.push([p[0],p[1],o]); }
+      drawBat(p, Math.max(4,Math.min(7,3+Math.sqrt(o.mw||20)/5))*ps*Math.min(1.25,1+(zt.k-1)*.08), o.key===sel, o); pts.push([p[0],p[1],o]); }
   }
   if(!showOsm()){ dotQT=pts.length?d3.quadtree(pts,d=>d[0],d=>d[1]):null; return; }
   const wOnly = S.view==='wales' && zt.k<OSMK;
   const minMW = zt.k<6 ? 5 : zt.k<9 ? 1 : 0, cell = zt.k<6 ? 12 : zt.k<9 ? 9 : 6, used=new Set();
   const phoneScale = phoneW() ? .8 : 1;
+  const bats=[];
   for(const o of OTHERS_BY_SIZE){
+    if(o.t==='bat'){ if(S.types.has('bat')&&!(wOnly&&!o.w)) bats.push(o); continue; }   // batteries get their own pass below, so solar farms next to them can't hide them
     if(!S.types.has(o.t) || (wOnly && !o.w)) continue;
     if(o.key!==sel && (o.mw||0)<minMW && !(S.view==='wales'&&o.w&&zt.k>=6)) continue;
     const p=xy(o.c); if(p[0]<-6||p[1]<-6||p[0]>W+6||p[1]>H+6) continue;
     const ck=Math.floor(p[0]/cell)+','+Math.floor(p[1]/cell);
     if(used.has(ck) && o.key!==sel) continue; used.add(ck);
-    if(o.t==='bat'){ drawBat(p,Math.max(3.6,osmR(o)+1)*phoneScale,o.key===sel,o); pts.push([p[0],p[1],o]); continue; }
     ctx.globalAlpha = S.sel? .3 : .7; ctx.fillStyle=col(o.t);
     ctx.beginPath(); ctx.arc(p[0],p[1],osmR(o)*phoneScale,0,6.2832); ctx.fill();
     pts.push([p[0],p[1],o]);
     if(o.key===sel){ ctx.globalAlpha=1; ctx.strokeStyle=col('ink'); ctx.lineWidth=2; ctx.beginPath(); ctx.arc(p[0],p[1],osmR(o)+3,0,6.2832); ctx.stroke(); }
+  }
+  // batteries on top: every site once zoomed in (live ones always), thinned only against each other, and growing a little as you zoom
+  const bz=Math.min(1.7,1+Math.max(0,zt.k-OSMK)*.06), bcell=zt.k<6?10:zt.k<9?6:0, bused=new Set();
+  for(const o of bats){
+    const live=!!batLive(o); if(o.key!==sel && !live && zt.k<6 && (o.mw||0)<5) continue;
+    const p=xy(o.c); if(p[0]<-10||p[1]<-10||p[0]>W+10||p[1]>H+10) continue;
+    if(bcell){ const ck=Math.floor(p[0]/bcell)+','+Math.floor(p[1]/bcell); if(bused.has(ck)&&o.key!==sel&&!live) continue; bused.add(ck); }
+    drawBat(p,Math.max(3.6,osmR(o)+1)*phoneScale*bz,o.key===sel,o); pts.push([p[0],p[1],o]);
   }
   ctx.globalAlpha=1; dotQT=d3.quadtree(pts,d=>d[0],d=>d[1]);
 }
