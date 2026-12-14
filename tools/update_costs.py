@@ -82,8 +82,12 @@ def is_battery(r):
     says battery, BESS or storage. Used only for the map's live battery figure, never for the cost figures."""
     unit = str(r.get("elexonBmUnit") or "")
     text = f"{r.get('bmUnitName') or ''} {r.get('leadPartyName') or ''}"
-    return (not r.get("fuelType") and re.match(r"^[TE]_", unit) is not None and num(r.get("generationCapacity")) >= 1
-            and num(r.get("demandCapacity")) < 0 and (re.search(r"B-\d+$", unit) or re.search(r"BESS|BATT|STOR", text, re.I)) is not None)
+    if r.get("fuelType") or num(r.get("generationCapacity")) < 1 or num(r.get("demandCapacity")) >= 0:
+        return False
+    if re.match(r"^[TE]_", unit):
+        return (re.search(r"B-\d+$", unit) or re.search(r"BESS|BATT|STOR", text, re.I)) is not None
+    # a few batteries sit in supplier-registered "2__" units; count those only when the unit itself is named as a battery
+    return unit.startswith("2__") and re.search(r"BESS|BATTERY", str(r.get("bmUnitName") or ""), re.I) is not None
 
 _FUEL = None
 def bm_fuel():

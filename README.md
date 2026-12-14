@@ -120,6 +120,7 @@ data/curtail.json     daily curtailment totals and each wind farm's share (loads
 data/stations.json    each mapped station's hourly output for the last 14 days (loads when needed)
 data/costs.json        daily and hourly wind turn-down and gas turn-up costs (loads when needed)
 data/bmu_fuel.json    which BM units are wind, gas or batteries (from Elexon; cached)
+data/bat_sites.json   battery sites on the map matched to the BM units that report their live output (hand-matched)
 data/health.json      data freshness report, written by tools/health.py
 data/hydrogen.json    hydrogen projects and pipeline, curated by hand with sources and status dates
 data/watch.json        extra web pages the weekly source check keeps an eye on
