@@ -1521,10 +1521,12 @@ function drawDots(){
   // big batteries (50 MW and over) show from the first view; the rest appear with the other small sites when you zoom in
   if(S.osm && S.year===2026 && S.types.has('bat') && !showOsm()){
     const ps=phoneW()?.85:1;
-    const bmin=zt.k<1.8?50:zt.k<2.8?20:5;   // more batteries appear as you zoom in, before the other small sites do
-    for(const o of OTHERS_BY_SIZE){ if(o.t!=='bat' || ((o.mw||0)<bmin && !batLive(o))) continue;
+    // zoomed right out only the biggest batteries and the ones busy right now show, one per patch of map, so the overview stays readable
+    const bmin=zt.k<1.8?100:zt.k<2.8?50:5, busy=o=>{ const L=batLive(o); return L&&Math.abs(L.mw)>=(zt.k<1.8?20:1); }, bcell0=zt.k<1.8?22:zt.k<2.8?14:0, bu0=new Set();
+    for(const o of OTHERS_BY_SIZE){ if(o.t!=='bat' || ((o.mw||0)<bmin && !busy(o))) continue;
       const p=xy(o.c); if(p[0]<-6||p[1]<-6||p[0]>W+6||p[1]>H+6) continue;
-      drawBat(p, Math.max(4,Math.min(7,3+Math.sqrt(o.mw||20)/5))*ps*Math.min(1.25,1+(zt.k-1)*.08), o.key===sel, o); pts.push([p[0],p[1],o]); }
+      if(bcell0&&o.key!==sel){ const ck=Math.floor(p[0]/bcell0)+','+Math.floor(p[1]/bcell0); if(bu0.has(ck)) continue; bu0.add(ck); }
+      drawBat(p, (zt.k<1.8?Math.max(3.4,Math.min(5,2.6+Math.sqrt(o.mw||20)/7)):Math.max(4,Math.min(7,3+Math.sqrt(o.mw||20)/5))*Math.min(1.25,1+(zt.k-1)*.08))*ps, o.key===sel, o); pts.push([p[0],p[1],o]); }
   }
   if(!showOsm()){ dotQT=pts.length?d3.quadtree(pts,d=>d[0],d=>d[1]):null; return; }
   const wOnly = S.view==='wales' && zt.k<OSMK;
