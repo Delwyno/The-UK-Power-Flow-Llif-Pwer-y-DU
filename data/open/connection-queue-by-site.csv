@@ -21,7 +21,7 @@ High Marnham 400kV Substation,53.2283,-0.795,NGET,3596,0,9,2029,2033,0,0,bat:349
 East Kent connection node A 400kV Substation,,,NGET,3520,0,7,2033,2037,0,0,bat:3520
 Branxton 400kV Substation,55.9509,-2.4199,SPT,3510,0,5,2028,2029,0,0,ow:2760;bat:750
 Greens 400kV Substation,,,SHET,3500,0,4,2031,2032,0,0,ow:3500
-Bodelwyddan 400kV Substation,53.25,-3.4743,NGET,3468,0,5,2029,2029,1,0,ow:2600;bat:868
+Bodelwyddan 400kV,53.25,-3.4743,NGET,3468,0,5,2029,2029,1,0,ow:2600;bat:868
 Chickerell 400kV Substation,50.6237,-2.4881,NGET,3450,47,6,2028,2036,0,0,bat:3450
 West Anglia Connection Node F 400kV Substation,,,NGET,3429,0,6,2034,2034,0,0,bat:1729;dem:1700
 Hurlie 400kV substation,,,SHET,3408,0,4,2032,2034,0,0,ow:2808;dem:600
@@ -37,14 +37,14 @@ Eggborough 400kV Substation,53.7136,-1.1297,NGET,3000,0,3,2026,2027,0,1999,gas:2
 North Anglia Connection Node B 400kV Substation,,,NGET,3000,0,5,2034,2034,0,0,bat:3000
 Cilfynydd 400kV,51.6355,-3.3001,NGET,2998,0,10,2027,2035,1,0,bat:1690;dem:1025;so:175;nw:108
 Drakelow 400kV Substation,52.7727,-1.651,NGET,2994,0,8,2020,2029,0,380,bat:1589;dem:1025;gas:380
-Nursling 400kV Substation,50.9419,-1.4869,NGET,2980,50,3,2037,2037,0,0,gas:1500;bat:1480
+Nursling 400kV,50.9419,-1.4869,NGET,2980,50,3,2037,2037,0,0,gas:1500;bat:1480
 Walpole 400kV Substation,52.7269,0.1994,NGET,2917,850,3,2027,2031,0,0,gas:2000;bat:917
 Near Branxton 400kV Substation,,,SPT,2900,0,2,2032,2032,0,0,ow:2900
 Kingsnorth 400kV Substation,51.4189,0.5982,NGET,2850,0,4,2023,2030,0,50,gas:1800;bat:550;dem:500
 Staffordshire Connection Node A 400kV Substation,,,NGET,2760,0,3,2037,2037,0,0,dem:1000;so:960;bat:800
 Weston Marsh 400kV Substation,51.3453,-2.956,NGET,2730,0,3,2030,2033,0,0,ow:1500;bat:1230
-Thorpe Marsh 400kV Substation,53.5757,-1.0899,NGET,2720,0,5,2027,2030,0,0,bat:1694;dem:1025
-Penwortham 400kV Substation,53.7477,-2.7591,NGET,2694,20,5,2028,2029,0,0,ow:1980;dem:600;bat:114
+Thorpe Marsh 400kV,53.5757,-1.0899,NGET,2720,0,5,2027,2030,0,0,bat:1694;dem:1025
+Penwortham 400kV,53.7477,-2.7591,NGET,2694,20,5,2028,2029,0,0,ow:1980;dem:600;bat:114
 North Anglia Connection Node A 400kV,,,NGET,2510,0,6,2032,2034,0,0,bat:2510
 Trent Valley South Connection Node A 400kV,,,NGET,2500,0,3,2034,2034,0,0,bat:2500
 North Anglia Connection Node C 400kV Substation,,,NGET,2450,0,3,2034,2034,0,0,bat:1650;dem:800
@@ -56,7 +56,7 @@ North Anglia Connection Node E 400kV Substation,,,NGET,2390,0,7,2034,2034,0,0,ba
 West Anglia Connection Node I 400kV substation,,,NGET,2340,0,3,2034,2034,0,0,bat:2340
 Derbyshire Connection Node A 400kV Substation,,,NGET,2332,0,3,2037,2037,0,0,dem:1332;bat:1000
 Northern Shetland 400kV Substation,,,SHET,2300,0,2,2033,2033,0,0,ow:2300
-Coddington 400kV Substation,,,NGET,2240,0,4,2033,2034,0,0,bat:2240
+Coddington 400kV,,,NGET,2240,0,4,2033,2034,0,0,bat:2240
 Carrington 400KV Substation,53.433,-2.406,NGET,2130,0,3,2026,2027,0,50,bat:2130
 Willington 400kV Substation,52.8555,-1.5505,NGET,2125,0,4,2028,2028,0,0,bat:1100;dem:1025
 Cottam 400kV Substation,53.3008,-0.7816,NGET,2100,445,5,2028,2029,0,0,bat:2100
@@ -64,7 +64,7 @@ Enderby 400kV Substation,52.598,-1.217,NGET,2082,57,3,2028,2028,0,0,bat:2025;so:
 Market Harborough 400kV Substation,52.4645,-0.8858,NGET,2060,0,4,2031,2032,0,0,bat:2060
 West Anglia Connection Node C 400kV Substation,,,NGET,2050,0,3,2034,2034,0,0,bat:2050
 Derbyshire Connection Node G 400kV,,,NGET,2039,0,2,2037,2037,0,0,bat:2039
-Swansea North 400kV Substation,,,NGET,2021,21,9,2024,2028,0,12,bat:1621;dem:400
+Swansea North 400kV,,,NGET,2021,21,9,2024,2028,0,12,bat:1621;dem:400
 GALLOS 66KV OFFSHORE SUBSTATION,,,NGET,2000,0,1,2036,2036,0,0,ow:2000
 West Anglia Connection Node H 400kVSubstation,,,NGET,2000,0,2,2034,2034,0,0,bat:2000
 Machair 275/66kV Offshore Substation,,,SPT,2000,0,1,2033,2033,0,0,ow:2000
@@ -93,7 +93,7 @@ Woolavington 400kV Substation,,,NGET,1630,0,3,2030,2037,0,0,bat:1630
 West Anglia Connection Node A 400kV Substation,,,NGET,1600,0,2,2034,2034,0,0,dem:1600
 West Anglia Connection Node D 400kV Substation,,,NGET,1570,0,4,2030,2034,0,0,bat:1330;so:240
 Cheshire Connection Node A2 400kV,,,NGET,1550,0,2,2037,2037,0,0,bat:1000;dem:550
-Eaton Socon 400kV Substation,52.2145,-0.3014,NGET,1550,740,3,2028,2029,0,0,bat:1550
+Eaton Socon 400kV,52.2145,-0.3014,NGET,1550,740,3,2028,2029,0,0,bat:1550
 Rayleigh 400kV Substation,51.5941,0.5673,NGET,1530,0,3,2028,2032,0,0,bat:1530
 South Anglia Connection Node E 400kV Substation,,,NGET,1509,0,4,2034,2034,0,0,bat:1109;dem:400
 Bolney 400kV Substation,50.9751,-0.2349,NGET,1504,460,4,2028,2030,0,0,ow:1200;bat:304
@@ -128,7 +128,7 @@ Mablethorpe 400kV Substation,53.3181,0.2358,NGET,1274,0,2,2033,2033,0,0,dem:1025
 North Wales connection Node A 400kV Substation,,,NGET,1273,0,4,2030,2037,0,0,bat:1187;nw:86
 MERSEYSIDE CONNECTION NODE A 400KV SUBSTATION,,,NGET,1260,0,2,2037,2037,0,0,gas:910;bat:350
 WEST ANGLIA CONNECTION NODE B 400KV SUBSTATION,,,NGET,1250,0,2,2032,2033,0,0,dem:1000;bat:250
-Pembroke 400kV Substation,51.683,-4.99,NGET,1250,2199,6,2028,2029,1,0,ow:800;bat:450
+Pembroke 400kV,51.683,-4.99,NGET,1250,2199,6,2028,2029,1,0,ow:800;bat:450
 Kincardine North 400kV Substation,56.0751,-3.7303,SPT,1249,0,3,2030,2031,0,0,bat:1249
 Pont Abraham 33kV,,,NGET,1241,0,8,2026,2027,0,397,nw:1241
 South Anglia Connection Node A 400kV Substation,,,NGET,1240,0,2,2034,2034,0,0,bat:1240
@@ -146,7 +146,7 @@ New Deer 2 400kV Substation,57.4912,-2.2846,SHET,1180,0,3,2033,2033,0,0,bat:1180
 Branxton 400/132kV,55.9509,-2.4199,SPT,1167,0,2,2028,2029,0,0,bat:1167
 Bramford 400kV Substation,52.0711,1.0618,NGET,1163,98,6,2026,2029,0,50,bat:1163
 Cowley 400kV Substation,51.7108,-1.1902,NGET,1157,50,4,2025,2033,0,57,bat:1157
-Sundon 400kV Substation,51.9437,-0.4911,NGET,1150,50,3,2027,2027,0,0,bat:1150
+Sundon 400kV,51.9437,-0.4911,NGET,1150,50,3,2027,2027,0,0,bat:1150
 Alyth 400kV Substation,56.6093,-3.1634,SHET,1124,0,3,2033,2033,0,0,bat:1124
 Bicker Fen 400kV Substation,52.9315,-0.2211,NGET,1114,0,6,2026,2028,0,50,bat:1114
 Braintree 400kV Substation,51.8663,0.5743,NGET,1107,0,3,2026,2027,0,50,bat:1107
@@ -156,7 +156,7 @@ Derbyshire Connection Node B 400kV Substation,,,NGET,1090,0,3,2037,2037,0,0,bat:
 Pentir 400kV Substation,53.187,-4.1583,NGET,1082,0,2,2028,2032,1,0,dem:1025;bat:57
 Rhigos 400kV Substation,51.7466,-3.5483,NGET,1081,527,3,2030,2030,1,0,bat:750;nw:331
 Five Estuaries 220/66 kV Offshore Substation,,,NGET,1080,0,1,2030,2030,0,0,ow:1080
-Wylfa South 400kV Substation,53.4154,-4.4807,NGET,1080,0,4,2029,2037,1,0,dem:600;bat:480
+Wylfa South 400kV,53.4154,-4.4807,NGET,1080,0,4,2029,2037,1,0,dem:600;bat:480
 West Burton 400kV Substation,53.3593,-0.8089,NGET,1080,1333,2,2028,2028,0,0,bat:1080
 Hams Hall 400kV Substation,52.5311,-1.7137,NGET,1075,350,3,2028,2032,0,0,dem:1025;bat:50
 Ninfield 400kV Substation,50.8813,0.4483,NGET,1050,0,3,2031,2031,0,0,dem:600;bat:450
@@ -164,7 +164,7 @@ Jubilee Farm 275kV Substation,53.3674,-1.0386,NGET,1040,0,3,2034,2034,0,0,bat:10
 Killingholme 400kV Substation,53.6559,-0.2561,NGET,1040,619,2,2030,2031,0,0,gas:540;bat:500
 MERERID OFFSHORE WIND FARM 220/32KV SUBSTATION,,,NGET,1008,0,1,2036,2036,0,0,ow:1008
 Cousland 400kV,,,NGET,1008,0,1,2033,2033,0,0,ow:1008
-Aberthaw 275kV Substation,,,NGET,1004,0,5,2028,2029,0,0,bat:1004
+Aberthaw 275kV,,,NGET,1004,0,5,2028,2029,0,0,bat:1004
 New East Coast 400kV,,,SHET,1000,0,1,2035,2035,0,0,bat:1000
 London North West Connection Node A 400kV Substation,,,NGET,1000,0,1,2037,2037,0,0,bat:1000
 Dungeness 400kV,50.9144,0.9478,NGET,1000,0,2,2031,2034,0,0,bat:1000
@@ -185,7 +185,7 @@ Trent Valley North Connection Node F 400kV Substation,,,NGET,1000,0,1,2034,2034,
 North Falls Offshore Platform Substation,,,NGET,1000,0,1,2030,2030,0,0,ow:1000
 Derbyshire Connection Node C 400kV,,,NGET,1000,0,1,2033,2033,0,0,dem:1000
 London North East Connection Node A,,,NGET,1000,0,1,2031,2031,0,0,bat:1000
-Spittal 2 400kV Substation,58.4801,-3.4517,SHET,1000,0,1,2033,2033,0,0,bat:1000
+Spittal 2 400kV,58.4801,-3.4517,SHET,1000,0,1,2033,2033,0,0,bat:1000
 SPR CS1 275/66KV OFFSHORE SUBSTATION,,,NGET,1000,0,1,2037,2037,0,0,ow:1000
 London North East Connection Node A 400kV,,,NGET,1000,0,2,2033,2033,0,0,dem:700;bat:300
 London North West Connection Node B 400kV Substation,,,NGET,1000,0,1,2038,2038,0,0,bat:1000
@@ -241,8 +241,8 @@ West Country Connection Node D 400kV,,,NGET,700,0,2,2037,2037,0,0,bat:700
 Greystones A 275kV Substation,54.5753,-1.1248,NGET,700,150,1,2035,2035,0,0,gas:700
 South Wales East Node A 275kV Substation,,,NGET,699,0,2,2037,2037,0,0,bat:699
 NORTH KENT CONNECTION NODE C 132KV SUBSTATION,,,NGET,680,0,2,2037,2037,0,0,bat:680
-Glenmuckloch 132kV Substation,,,SPT,668,0,3,2029,2036,0,0,bat:400;hy:210;nw:58
-Loch Kemp 275kV Switching Station,,,SHET,660,0,1,2030,2030,0,0,hy:660
+Glenmuckloch 132kV,,,SPT,668,0,3,2029,2036,0,0,bat:400;hy:210;nw:58
+Loch Kemp 275kV Substation,,,SHET,660,0,1,2031,2031,0,0,hy:660
 Chesterfield 400kV Substation (Not yet constructed),53.2245,-1.3879,NGET,657,0,2,2032,2033,0,0,bat:657
 Bramford B 400kV,52.0711,1.0618,NGET,650,0,1,2032,2032,0,0,bat:650
 Braxbess 400/132kV Collector Substation,,,SPT,650,0,2,2028,2028,0,0,bat:650
@@ -296,12 +296,12 @@ Earl Shilton 275kV,,,NGET,500,0,1,2029,2029,0,0,bat:500
 ELSTREE B 275KV SUBSTATION,51.6603,-0.3441,NGET,500,0,1,2037,2037,0,0,bat:500
 Derbyshire Connection Node H 400kV Substation,,,NGET,500,0,1,2037,2037,0,0,bat:500
 Sealand 400kV Substation,,,NGET,500,0,1,2037,2037,0,0,bat:500
-Grendon 400kV Substation,52.243,-0.7273,NGET,500,0,1,2029,2029,0,0,bat:500
+Grendon 400kV,52.243,-0.7273,NGET,500,0,1,2029,2029,0,0,bat:500
 Kilmarnock South 400kV Substation,55.576,-4.464,SPT,500,300,1,2027,2027,0,0,bat:500
 Long Stratton 400kV,,,NGET,500,0,1,2031,2031,0,0,bat:500
 East Anglia Connection Node E 400kV Substation,,,NGET,500,0,1,2034,2034,0,0,bat:500
 Moffat 400kV Substation,55.3012,-3.4289,SPT,500,0,1,2031,2031,0,0,bat:500
-Thurso South 400kV Substation,58.5642,-3.5122,SHET,500,0,1,2034,2034,0,0,bat:500
+Thurso South 400kV,58.5642,-3.5122,SHET,500,0,1,2034,2034,0,0,bat:500
 NatPower Green Energy Park 400kV Substation,,,SPT,500,0,1,2036,2036,0,0,bat:500
 NATPOWER KINTORE 2 GREEN ENERGY PARK 275KV SUBSTATION,,,SHET,500,0,1,2033,2033,0,0,bat:500
 Coalburn 400kV GIS Substation,55.6155,-3.8674,SPT,500,0,1,2027,2027,0,0,bat:500
@@ -327,7 +327,7 @@ Warley 132kV Substation,51.5529,0.3003,NGET,480,99,2,2036,2036,0,0,bat:480
 Wakeleys 400kV,,,NGET,480,0,1,2033,2033,0,0,bat:480
 North Anglia Connection Node D 132kV Substation,,,NGET,478,0,2,2034,2034,0,0,bat:478
 Creyke Beck GSP,53.8008,-0.4157,NGET,470,100,2,2033,2036,0,0,so:470
-Spittal 132kV Substation,58.4801,-3.4517,SHET,462,0,2,2030,2030,0,0,bat:462
+Spittal 132kV,58.4801,-3.4517,SHET,462,0,2,2030,2030,0,0,bat:462
 CAITHNESS ENERGY STORAGE 400KV,58.464,-3.0809,SHET,456,0,1,2034,2034,0,0,bat:456
 Gresham House Gretna 400/132kv Substation,,,SPT,456,0,2,2031,2031,0,0,bat:456
 AYR DBB 275KV SUBSTATION,55.4572,-4.588,SPT,450,0,1,2037,2037,0,0,bat:450
@@ -345,6 +345,7 @@ Shrewsbury 400kV Substation,52.7093,-2.6927,NGET,431,0,1,2037,2037,0,0,so:431
 Minety 400kV Substation,51.6076,-2.0021,NGET,428,0,9,2024,2025,0,285,bat:428
 High Marnham 275kV,53.2283,-0.795,NGET,420,30,1,2033,2033,0,0,bat:420
 Leeds South Connection Node C 400kV Substation,,,NGET,410,0,1,2035,2035,0,0,bat:410
+Clydesmill 275/33kV,,,SPT,403,0,3,2027,2029,0,0,dem:300;so:63;bat:40
 Willington East 400kV Substation,52.8555,-1.5505,NGET,402,0,4,2026,2027,0,57,bat:402
 Borders Windfarm 132kV,,,SPT,400,0,1,2033,2033,0,0,nw:400
 Trent Valley South Connection Node A 400k,,,NGET,400,0,1,2039,2039,0,0,bat:400
@@ -368,14 +369,13 @@ KINGSNORTH B 400KV SUBSTATION,51.4189,0.5982,NGET,400,0,1,2032,2032,0,0,bat:400
 Kirkby 275kV Substation,53.4691,-2.8488,NGET,400,0,1,2028,2028,0,0,dem:400
 Linwood 400kV Substation,,,SPT,400,0,1,2033,2033,0,0,bat:400
 Newarthill 275kV,55.8246,-3.9461,SPT,400,0,1,2035,2035,0,0,dem:400
-Newchurch 400kV Substation,,,NGET,400,0,1,2031,2031,0,0,dem:400
+Newchurch 400kV,,,NGET,400,0,1,2031,2031,0,0,dem:400
 Norwich Main 400kW Substation,52.5742,1.2727,NGET,400,0,1,2031,2031,0,0,dem:400
 Rassau 400kV Substation,51.8086,-3.2265,NGET,400,0,1,2030,2030,1,0,bat:400
 Stoke Bardolph 400kV Substation,52.9602,-1.0502,NGET,400,0,3,2031,2031,0,0,bat:400
 Penrhos GSP,53.295,-4.5991,NGET,390,0,6,2025,2028,1,150,bio:210;ti:180
 New Deer 2 132kV Substation,57.4912,-2.2846,SHET,375,0,2,2033,2033,0,0,bat:375
 Ninfield GSP,50.8813,0.4483,NGET,370,0,2,2036,2036,0,0,bat:370
-Clydesmill 275/33kV,,,SPT,363,0,2,2027,2030,0,0,dem:300;so:63
 West London Connection Node B 132kV substation,,,NGET,360,0,2,2037,2037,0,0,bat:360
 Lovedean 400kV Substation,50.9168,-1.0397,NGET,356,20,3,2028,2029,0,0,bat:356
 Knocknagael 132kV Substation,57.4218,-4.2458,SHET,350,0,2,2029,2030,0,0,bat:350
@@ -392,7 +392,7 @@ Meadowmill 400/132kV Substation,,,SPT,342,0,2,2027,2027,0,0,bat:342
 HIGH MATHERNOCK 132KV,,,SPT,334,0,1,2029,2029,0,0,bat:334
 Hunterston 400/132kV,55.7208,-4.8897,SPT,325,0,3,2033,2033,0,0,bat:320;hy:5
 Gala North 400/132kV Substation,,,SPT,314,0,3,2030,2032,0,0,bat:314
-Osbaldwick 400kV Substation,53.9569,-1.0235,NGET,307,0,2,2027,2030,0,0,bat:307
+Osbaldwick 400kV,53.9569,-1.0235,NGET,307,0,2,2027,2030,0,0,bat:307
 Kintore 275kV,57.2189,-2.3844,SHET,300,0,1,2029,2029,0,0,bat:300
 Wylfa 400kV Substation,53.4154,-4.4807,NGET,300,0,1,2028,2028,1,0,bat:300
 Castlemilk 400kV Substation,,,SPT,300,0,1,2036,2036,0,0,so:300
@@ -433,7 +433,7 @@ Berkswell 275kV Substation,52.3863,-1.6155,NGET,257,0,2,2027,2027,0,0,bat:257
 Peat Law Renewable Energy Park 132kV,,,SPT,253,0,1,2033,2033,0,0,bat:253
 Pont Abraham 132KV,,,NGET,253,0,1,2026,2026,0,253,nw:253
 Braybrooke 400kV Substation,,,NGET,252,0,1,2031,2031,0,0,bat:252
-Caple Rig 132kV Substation,,,SPT,250,0,1,2029,2029,0,0,nw:250
+Caple Rig 132kV,,,SPT,250,0,1,2029,2029,0,0,nw:250
 Craigneuk 250MW BESS 275kV Substation,,,SPT,250,0,1,2034,2034,0,0,dem:250
 Staffordshire Connection Node B 132kV Substation,,,NGET,250,0,2,2037,2037,0,0,bat:250
 Greenock Road 275kV Substation,,,SPT,250,0,1,2033,2033,0,0,bat:250
@@ -444,7 +444,7 @@ TH Renfrwshire 275kV Substation,,,SPT,250,0,1,2033,2033,0,0,bat:250
 Harburn 400kV,,,SPT,250,0,1,2033,2033,0,0,dem:250
 Amersham Main 400kV Substation,51.6647,-0.6558,NGET,250,0,1,2034,2034,0,0,bat:250
 Berkswell B 275kV,52.3863,-1.6155,NGET,250,0,1,2033,2033,0,0,bat:250
-Dunan Hill 400kV substation,,,SHET,250,0,1,2035,2035,0,0,bat:250
+Dunan Hill 400kV,,,SHET,250,0,1,2035,2035,0,0,bat:250
 Kellingley 400kV Substation,53.7028,-1.2017,NGET,250,0,1,2033,2033,0,0,bat:250
 Earl Shilton 400kV Substation,,,NGET,250,0,1,2033,2033,0,0,bat:250
 Staythorpe 400kv,53.074,-0.857,NGET,250,0,1,2030,2030,0,0,bat:250
@@ -455,7 +455,7 @@ PENINSULA ENERGY PARK 220kV SUBSTATION,,,SHET,250,0,1,2035,2035,0,0,nw:250
 Elvanfoot 275/132/33kV,55.4374,-3.6721,SPT,250,0,1,2036,2036,0,0,bat:250
 Thornton B 400kV Substation,53.9002,-0.823,NGET,250,0,1,2035,2035,0,0,bat:250
 Waltham Cross B 400kV Substation,51.7141,-0.0115,NGET,250,0,1,2032,2032,0,0,bat:250
-Watchman 132kV Substation,,,SPT,250,0,1,2036,2036,0,0,bat:250
+Watchman 132kV,,,SPT,250,0,1,2036,2036,0,0,bat:250
 Rayleigh Main 132kV Substation,51.5941,0.5673,NGET,250,0,2,2023,2028,0,100,bat:250
 Lapwing Fen II (Walpole) IDNO Substation,,,NGET,250,0,1,2029,2029,0,0,bat:250
 Severn Connection Node B 400kV,51.5473,-2.9769,NGET,249,0,1,2037,2037,1,0,bat:249
@@ -465,7 +465,7 @@ Ecomossmorran 400kV Substation,,,SPT,249,0,1,2031,2031,0,0,bat:249
 Stocksbridge 400kV Substation,53.4877,-1.6014,NGET,249,0,1,2036,2036,0,0,dem:249
 Uskmouth 275kV Substation,51.5469,-2.9688,NGET,249,850,1,2029,2029,1,0,bat:249
 Leeds North Connection Node E 275kV Substation,53.814,-1.5422,NGET,249,0,1,2037,2037,0,0,bat:249
-Hutton 400kV Substation,54.4027,-1.4831,NGET,249,10,1,2037,2037,0,0,bat:249
+Hutton 400kV,54.4027,-1.4831,NGET,249,10,1,2037,2037,0,0,bat:249
 Exeter Main 400kV Substation,50.7679,-3.4046,NGET,249,0,1,2029,2029,0,0,bat:249
 Kemsley 400kV Substation,51.3681,0.7411,NGET,249,50,1,2027,2027,0,0,bat:249
 Penn 275kV Substation,52.5565,-2.2096,NGET,249,0,1,2033,2033,0,0,bat:249
@@ -491,7 +491,7 @@ Bicker Fen GSP,52.9315,-0.2211,NGET,240,0,1,2033,2033,0,0,bat:240
 Thorntonloch 400kV Substation,,,SPT,240,0,1,2031,2031,0,0,bat:240
 Hartmoor GSP,54.7009,-1.292,NGET,240,0,1,2039,2039,0,0,bat:240
 Hartmoor 275kV Substation,54.7009,-1.292,NGET,238,0,2,2027,2028,0,0,bat:238
-Gwyddelwern 400kV Substation,,,NGET,233,0,3,2027,2030,0,0,nw:148;so:85
+Gwyddelwern 400kV,,,NGET,233,0,3,2027,2030,0,0,nw:148;so:85
 Limekilns 132/33kV substation,58.5402,-3.7597,SHET,232,106,2,2030,2033,0,0,bat:232
 Leeds North Connection Node E 132KV Substation,53.814,-1.5422,NGET,230,0,1,2035,2035,0,0,bat:230
 Bendle Farm 132kV Substation,,,SPT,228,0,1,2031,2031,0,0,bat:228
@@ -511,11 +511,11 @@ Cnoc Buidhe 132kV/33kV Substation,,,SHET,220,0,2,2030,2032,0,0,bat:220
 L48 BESS Dams of Craigie,,,SHET,220,0,1,2033,2033,0,0,bat:220
 Rivox 132/33kV,,,SPT,220,0,1,2031,2031,0,0,bat:220
 Whiteminhill 275/33kV Substation,,,SPT,220,0,1,2036,2036,0,0,bat:220
-Pembroke 132kV Substation,51.683,-4.99,NGET,215,0,2,2028,2028,1,0,bat:120;ow:95
+Pembroke 400/132kV,51.683,-4.99,NGET,215,0,2,2028,2028,1,0,bat:120;ow:95
 Maybole GSP,55.3423,-4.6854,SPT,213,20,3,2032,2032,0,0,bat:175;nw:38
 Clash Gour Wind Farm 132kV Substation,,,SHET,210,0,1,2029,2029,0,0,bat:210
 Severn Connection Node A 132kV Substation,51.5473,-2.9769,NGET,210,50,2,2037,2037,1,0,bat:210
-Strathy South 132/33kV Substation,,,SHET,208,0,1,2030,2030,0,0,nw:208
+Strathy South 132/33kV,,,SHET,208,0,1,2030,2030,0,0,nw:208
 Ladyburn 132kV Substation,,,SPT,206,0,2,2031,2034,0,0,bat:206
 New Spittal 275kV Substation,58.4801,-3.4517,SHET,200,0,1,2037,2037,0,0,bat:200
 London North West Connection Node A 132kV Substation,,,NGET,200,0,1,2037,2037,0,0,bat:200
@@ -546,7 +546,7 @@ Slough East 132kV,,,NGET,200,0,1,2038,2038,0,0,bat:200
 Leslie 200MW BESS 275kV Substation,,,SPT,200,0,1,2032,2032,0,0,bat:200
 Peterhead 2 400kV Busbar Extension,57.476,-1.787,SHET,200,0,1,2033,2033,0,0,bat:200
 Borders Connection Node A 400kV Substation,,,NGET,200,0,1,2035,2035,0,0,bat:200
-Marchwood 400kV Substation,50.8983,-1.4405,NGET,200,920,1,2028,2028,0,0,bat:200
+Marchwood 400kV,50.8983,-1.4405,NGET,200,920,1,2028,2028,0,0,bat:200
 Milligansbush Battery Storage 132kV Substation,,,SPT,200,0,1,2031,2031,0,0,bat:200
 Strathleven GSP,55.9613,-4.5617,SPT,200,0,1,2031,2031,0,0,bat:200
 North Humber Connection Node B 132kV,,,NGET,200,0,1,2035,2035,0,0,bat:200
@@ -554,7 +554,7 @@ North Lanrigg Substation,,,SPT,200,0,1,2028,2028,0,0,dem:200
 Wearside Connection Node B2 400kV substation,,,NGET,200,0,1,2035,2035,0,0,bat:200
 Folly Farm 132kV Substation,,,NGET,200,0,1,2036,2036,0,0,bat:200
 London North East Connection Node A 132kv Substation,,,NGET,200,0,1,2038,2038,0,0,bat:200
-Pond Flexible Energy Park 132kV Substation,,,SPT,200,0,1,2031,2031,0,0,bat:200
+Pond Flexible Energy Park 132kV,,,SPT,200,0,1,2031,2031,0,0,bat:200
 Roger Hill Farm 132kV substation,,,SPT,200,0,1,2031,2031,0,0,bat:200
 East Kilbride 275kV Substation,55.7858,-4.1941,SPT,200,0,1,2033,2033,0,0,bat:200
 Peterhead 132KV Substation,57.476,-1.787,SHET,200,0,1,2030,2030,0,0,bat:200
@@ -578,7 +578,7 @@ Windyhill 275/132kV,55.9302,-4.3773,SPT,200,0,1,2025,2025,0,200,bat:200
 Windyhill 132kV,55.9302,-4.3773,SPT,200,0,1,2027,2027,0,0,bat:200
 Womblehill BESS Farm 132kV,,,SHET,200,0,1,2029,2029,0,0,bat:200
 GARTCLASH COLLECTOR 275KV SUBSTATION,,,SPT,200,0,1,2029,2029,0,0,bat:200
-Coalburn North 400kV Substation,55.6155,-3.8674,SPT,200,0,1,2027,2027,0,0,bat:200
+Coalburn North 400kV,55.6155,-3.8674,SPT,200,0,1,2027,2027,0,0,bat:200
 London West Connection Node A 400kV Substation,,,NGET,200,0,1,2038,2038,0,0,bat:200
 Fleet 400kV Substation,51.2511,-0.8809,NGET,200,0,4,2027,2028,0,0,so:104;bat:48;oth:48
 Arresgill 132kV Substation,,,SPT,199,0,2,2031,2031,0,0,nw:150;bat:49
@@ -658,7 +658,7 @@ Cairnford 33kV,57.4519,-2.8501,SHET,146,0,3,2027,2031,0,0,nw:103;bat:43
 Clashindarroch Windfarm Extension 132kV Substation,,,SHET,145,0,1,2033,2033,0,0,nw:145
 Quantans Hill 132kV Substation,,,SPT,145,0,2,2029,2029,0,0,nw:145
 SPT Margree collector substation,,,SPT,145,0,3,2029,2029,0,0,nw:145
-FARR WIND FARM 132/33KV SUBSTATION,57.3362,-4.1605,SHET,145,0,1,2030,2030,0,0,nw:145
+FARR WIND FARM 132/33KV,57.3362,-4.1605,SHET,145,0,1,2030,2030,0,0,nw:145
 Beinneun Windfarm 2,57.154,-4.8699,SHET,144,0,1,2037,2037,0,0,nw:144
 Garvary 132kV Substation,,,SHET,144,0,1,2029,2029,0,0,nw:144
 Rayleigh Main 400kV Substation,51.5941,0.5673,NGET,144,0,3,2028,2028,0,0,bat:144
@@ -701,7 +701,7 @@ Kirkby 275/33kV Substation,53.4691,-2.8488,NGET,114,0,3,2027,2027,0,0,bat:114
 LESSNESSOCK ENERGY PARK 132KV,,,SPT,114,0,1,2037,2037,0,0,bat:114
 Lethen Wind Farm 132/33kV Substation,,,SHET,114,0,1,2033,2033,0,0,nw:114
 Leuchland Farm IDNO,,,SHET,114,0,2,2033,2033,0,0,bat:114
-Lister Drive 275kV Substation,53.4195,-2.9262,NGET,114,0,2,2026,2027,0,57,bat:114
+Lister Drive 275kV,53.4195,-2.9262,NGET,114,0,2,2026,2027,0,57,bat:114
 Slickly Wind Farm 132kV,,,SHET,114,0,1,2029,2029,0,0,bat:114
 Coille Linne 132kV Substation,,,SHET,113,0,1,2037,2037,0,0,bat:113
 Teindland 132/33KV Wind Farm Substation,,,SHET,112,0,1,2029,2029,0,0,dem:112
@@ -750,7 +750,7 @@ ST FERGUS 132KV SWITCHING STATION,57.5662,-1.881,SHET,100,0,1,2033,2033,0,0,bat:
 Broadford GSP,57.2481,-5.9361,SHET,100,0,1,2034,2034,0,0,bat:100
 St Fergus,57.5662,-1.881,SHET,100,0,1,2033,2033,0,0,bat:100
 Abham 132kV Substation,50.4721,-3.7304,NGET,100,0,1,2037,2037,0,0,bat:100
-Taunton 400kV Substation,51.0173,-3.1537,NGET,100,0,2,2031,2034,0,0,bat:100
+Taunton 400kV,51.0173,-3.1537,NGET,100,0,2,2031,2034,0,0,bat:100
 Walpole 132kV Substation,52.7269,0.1994,NGET,100,660,1,2027,2027,0,0,bat:100
 Solent Connection Node A 132kV,,,NGET,100,0,1,2038,2038,0,0,bat:100
 Kemsley GSP,51.3681,0.7411,NGET,100,36,1,2033,2033,0,0,bat:100
@@ -760,7 +760,7 @@ Elland 132kV Substation,53.6945,-1.8228,NGET,100,0,1,2036,2036,0,0,bat:100
 FORSA ENERGY DENNY BESS 132KV GRID SUPPLY POINT SUBSTATION,,,SPT,100,0,1,2030,2030,0,0,bat:100
 Muckraw IDNO GSP,,,SPT,100,0,1,2032,2032,0,0,bat:100
 Norwich Main 132kV,52.5742,1.2727,NGET,100,420,1,2031,2031,0,0,bat:100
-Penn 132kV Substation,52.5565,-2.2096,NGET,100,0,1,2034,2034,0,0,bat:100
+Penn 132kV,52.5565,-2.2096,NGET,100,0,1,2034,2034,0,0,bat:100
 Braehead Park 132/33kV,55.8808,-4.3811,SPT,100,0,2,2025,2026,0,50,bat:100
 Shaftesbury 132kV Substation,51.0209,-2.1839,NGET,100,0,1,2036,2036,0,0,bat:100
 Bishops Wood GSP,52.3124,-2.2419,NGET,100,0,1,2037,2037,0,0,bat:100
@@ -772,7 +772,7 @@ Car Duibh 275kV Substation,,,SHET,99,0,1,2034,2034,0,0,nw:99
 Connagill 132kV Substation,58.5125,-3.8795,SHET,99,0,1,2037,2037,0,0,nw:99
 KXP Alpha 3 Ayr BESS 275kV Substation,,,SPT,99,0,1,2037,2037,0,0,bat:99
 Loch Liath 132/33kV Substation,,,SHET,99,0,1,2035,2035,0,0,nw:99
-Mid Moile Wind Farm 275/132kV Substatio,,,SPT,99,0,1,2031,2031,0,0,nw:99
+Mid Moile Wind Farm 275/132kV,,,SPT,99,0,1,2031,2031,0,0,nw:99
 Norton 275kV Substation,54.5922,-1.3644,NGET,98,0,2,2027,2028,0,0,bat:98
 BALLYGROGGAN 132/33KV,,,SHET,96,0,1,2034,2034,0,0,nw:96
 Chleansaid Wind Farm 132kV Substation,,,SHET,96,0,1,2028,2028,0,0,nw:96
@@ -839,7 +839,7 @@ Olivers Forest Wind Farm 132kV Substation,,,SPT,79,0,1,2031,2031,0,0,nw:79
 Bankend Rig III 132kV Collector Substation,,,SPT,78,0,1,2030,2030,0,0,nw:78
 Stella South GSP,54.9739,-1.7331,NGET,78,0,1,2026,2026,0,78,bat:78
 CRAIGHEAD WIND FARM 132kV SUBSTATION,,,SPT,77,0,1,2032,2032,0,0,nw:77
-Beauly substation 275KV,57.468,-4.492,SHET,77,0,1,2033,2033,0,0,bat:77
+Beauly 275KV,57.468,-4.492,SHET,77,0,1,2033,2033,0,0,bat:77
 Abhainn Dubh Wind Farm 132kV Substation,,,SHET,75,0,1,2029,2029,0,0,nw:75
 CHALMERSTON WINDFARM 132kV SUBSTATION,,,SPT,75,0,1,2037,2037,0,0,nw:75
 ELVANFOOT ENERGY STORAGE 132/33KV COLLECTOR SUBSTATION,55.4374,-3.6721,SPT,75,0,2,2029,2029,0,0,bat:75
@@ -885,15 +885,15 @@ Kilmarnock Town 275/33kV Substation,55.5978,-4.4954,SPT,60,0,1,2027,2027,0,0,bat
 Ayr GSP,55.4572,-4.588,SPT,60,0,1,2028,2028,0,0,dem:60
 Dunfermline 132/33kV,,,SPT,60,0,1,2028,2028,0,0,bat:60
 Scaw Law 132kV substation,,,SPT,60,0,1,2036,2036,0,0,bat:60
+Paisley GSP,55.8404,-4.413,SPT,60,0,1,2028,2028,0,0,bat:60
 Jonhstone 132/33kV Substation,,,SPT,60,0,1,2028,2028,0,0,bat:60
 Finnieston GSP,55.8634,-4.2862,SPT,60,0,1,2031,2031,0,0,bat:60
-Paisley GSP,55.8404,-4.413,SPT,60,0,1,2028,2028,0,0,bat:60
 Stirling 132/33kV,56.1175,-3.9194,SPT,60,0,1,2029,2029,0,0,bat:60
 Drumchapel 275/33kV,55.9156,-4.3491,SPT,60,0,1,2028,2028,0,0,bat:60
 Knockcronal Wind Farm 33kV Substation,,,SPT,59,0,1,2029,2029,0,0,nw:59
 Balnespick Wind Farm 132kV/33kV,,,SHET,58,0,1,2032,2032,0,0,bat:58
 Melvich Community Wind Farm 132/33kV Substation,,,SHET,58,0,1,2030,2030,0,0,bat:58
-Bridgwater 400/132kV Substation,51.1175,-2.9689,NGET,57,6,1,2028,2028,0,0,bat:57
+Bridgwater 400/132kV,51.1175,-2.9689,NGET,57,6,1,2028,2028,0,0,bat:57
 Bridgewater 400kV Substation,,,NGET,57,0,1,2029,2029,0,0,bat:57
 Burwell Main 400kV Substation,52.2802,0.3133,NGET,57,50,1,2029,2029,0,0,bat:57
 Canterbury North 400kV Substation,51.2936,1.0959,NGET,57,0,1,2031,2031,0,0,bat:57
@@ -901,7 +901,7 @@ Capenhurst 400kV Substation,53.2679,-2.9476,NGET,57,0,1,2027,2027,0,0,bat:57
 Carrington 275kV Substation,53.433,-2.406,NGET,57,0,1,2028,2028,0,0,bat:57
 Littlebrook 400kV Substation,51.4638,0.2373,NGET,57,0,1,2029,2029,0,0,bat:57
 Landulph 400kV Substation,50.4448,-4.2429,NGET,57,0,2,2026,2027,0,50,bat:57
-Mill Hill 275kV Substation,51.6175,-0.209,NGET,57,0,1,2025,2025,0,57,bat:57
+Mill Hill 275kV,51.6175,-0.209,NGET,57,0,1,2025,2025,0,57,bat:57
 Oldbury 275kV Substation,52.4983,-2.0259,NGET,57,0,2,2027,2032,0,0,bat:57
 Harker 400/132KV Substation,,,NGET,57,0,1,2029,2029,0,0,bat:57
 Rochdale 275kV Substation,53.6221,-2.2163,NGET,57,0,1,2029,2029,0,0,bat:57
@@ -915,7 +915,7 @@ Scatsta 132kV Substation,,,SHET,55,0,2,2028,2028,0,0,dem:50;bat:5
 Sclenteuch Energy Park 132kV,,,SPT,54,0,1,2029,2029,0,0,bat:54
 Dunlaw Extension 132/33kV,,,SPT,53,30,1,2031,2031,0,0,bat:53
 Craig Murrail 275/33kV GSP Substation,55.1653,-3.0685,SHET,53,0,1,2034,2034,0,0,nw:53
-Hopsrig Collector 132/33kV Substation,,,SPT,52,0,2,2026,2027,0,0,nw:52
+Hopsrig Collector 132/33kV Substation,,,SPT,52,0,2,2029,2030,0,0,nw:52
 Kaimes GSP,55.892,-3.1653,SPT,51,0,1,2027,2027,0,0,dem:51
 Brora GSP,58.0201,-3.8751,SHET,50,0,1,2034,2034,0,0,bat:50
 Blackbraes IDNO GSP,,,SPT,50,0,1,2031,2031,0,0,bat:50
@@ -940,7 +940,7 @@ Grudie Bridge GSP,57.6194,-4.831,SHET,50,0,1,2027,2027,0,0,bat:50
 Axminster 400kV Substation,50.7867,-2.9243,NGET,50,0,1,2027,2027,0,0,bat:50
 Lunanhead 2 GSP,56.6544,-2.8656,SHET,50,0,1,2032,2032,0,0,bat:50
 Tynemouth GSP (NPG),55.0237,-1.5,NGET,50,0,1,2035,2035,0,0,bat:50
-Strathaven GSP 33kV,55.7534,-4.0807,SPT,50,0,1,2032,2032,0,0,so:50
+Strathaven 33kV,55.7534,-4.0807,SPT,50,0,1,2032,2032,0,0,so:50
 Fetteresso GSP,56.9648,-2.3471,SHET,50,0,1,2028,2028,0,0,bat:50
 Bridge of Dun GSP,56.7204,-2.5569,SHET,50,17,1,2032,2032,0,0,bat:50
 Arbroath 2 132/33kV GSP Substation,56.564,-2.6198,SHET,50,0,1,2032,2032,0,0,so:50
@@ -983,7 +983,7 @@ Alness GSP,57.7082,-4.2748,SHET,43,95,1,2032,2032,0,0,nw:43
 Bainsford 132/33kV,56.0137,-3.7679,SPT,43,0,1,2025,2025,0,43,bat:43
 Killin GSP,56.4769,-4.3296,SHET,43,4,1,2031,2031,0,0,bat:43
 Killermont GSP,55.9033,-4.31,SPT,43,0,1,2031,2031,0,0,bat:43
-Harburn 132/33kV Grid Supply Point Substation,,,SPT,43,0,1,2032,2032,0,0,nw:43
+Harburn 132/33kV,,,SPT,43,0,1,2032,2032,0,0,nw:43
 Inverkeithing 132/33kV,56.0422,-3.3897,SPT,42,0,1,2026,2026,0,42,bat:42
 Fetteresso 132/33kV,56.9648,-2.3471,SHET,42,0,1,2030,2030,0,0,nw:42
 GH DEVCO KINCARDINE BESS 132kV SUBSTATION,,,SPT,42,0,1,2029,2029,0,0,bat:42
@@ -994,7 +994,6 @@ Eccles GSP,55.6691,-2.3288,SPT,41,0,1,2031,2031,0,0,so:41
 North Humber Connection Node C 132kV Substation,,,NGET,40,0,1,2035,2035,0,0,bat:40
 DALMARNOCK 132/33KV SUBSTATION,55.8355,-4.2041,SPT,40,0,1,2024,2024,0,40,bat:40
 West Melton GSP,53.5016,-1.3773,NGET,40,0,1,2034,2034,0,0,bat:40
-Clydesmill GSP,,,SPT,40,0,1,2029,2029,0,0,bat:40
 Giffnock 275/33kV,55.7986,-4.2997,SPT,40,0,1,2028,2028,0,0,bat:40
 Haggs Road GSP,55.83,-4.2966,SPT,40,0,1,2031,2031,0,0,bat:40
 Mossy Hill 132kV Substation,,,SHET,40,0,1,2029,2029,0,0,dem:40
@@ -1030,10 +1029,10 @@ Tarland 132/33kV GSP Substation,57.152,-2.7871,SHET,20,0,1,2026,2026,0,20,bat:20
 Redmoss GSP,57.1084,-2.0916,SHET,20,50,1,2031,2031,0,0,bat:20
 Killin 132/11kV Substation,56.4769,-4.3296,SHET,18,16,1,2031,2031,0,0,hy:18
 Finstown GSP,,,SHET,16,0,1,2029,2029,0,0,nw:16
-Creag Riabhach 132/33kV Substation,58.2106,-4.5037,SHET,13,92,1,2027,2027,0,0,nw:13
+Creag Riabhach 132/33kV,58.2106,-4.5037,SHET,13,92,1,2027,2027,0,0,nw:13
 Dersalloch 132/33kV,55.3192,-4.4697,SPT,11,69,1,2027,2027,0,0,bat:11
 Enoch Hill 2 Wind Farm 33kV Substation,55.3436,-4.2672,SPT,10,0,1,2027,2027,0,0,bat:10
 Elvanfoot 400/275/33kV,55.4374,-3.6721,SPT,10,0,1,2027,2027,0,0,bat:10
 Walpole 400kV substations,52.7269,0.1994,NGET,7,50,1,2030,2030,0,0,bat:7
-Lochay 132/11kV Substation,56.4846,-4.3641,SHET,6,45,1,2027,2027,0,0,hy:6
+Lochay 132/11kV Substation,56.4846,-4.3641,SHET,6,45,1,2028,2028,0,0,hy:6
 Whitelaw Brae BESS  33kV substation,,,SPT,1,0,1,2026,2026,0,1,bat:1
