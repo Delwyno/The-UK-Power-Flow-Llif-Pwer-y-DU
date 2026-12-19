@@ -1,0 +1,16 @@
+Last week on the grid (Mon 7 Dec – Sun 13 Dec)
+Wind turned down: 212 GWh, £3.1 million paid to wind farms
+(net −£401,500 after £3.5 million paid back)
+Gas turned up for grid constraints: £19.9 million
+Average carbon: 162 gCO₂/kWh (moderate). Cleanest Thu (95), dirtiest Mon (232)
+18% cleaner than the week before.
+Wind made 36% of Britain’s electricity, gas 36%.
+The wind turned down was enough to power about 4.1 million homes for a week.
+Demand on the transmission grid: lowest 24.8 GW (Sun 05:30), peak 44.1 GW (Tue 17:00).
+Cleanest region: North Scotland (0). Dirtiest: South Wales (342).
+★ Thu: cleanest day this month
+Live map: https://delwyno.github.io/The-UK-Power-Flow-Llif-Pwer-y-DU/
+Data: NESO, Elexon BMRS
+
+Alt text for the image:
+Card showing the week Mon 7 Dec – Sun 13 Dec on Britain’s electricity grid: 212 GWh of wind turned down, average carbon intensity 162 gCO₂/kWh, a chart for each day, and the generation mix: wind 36%, gas 36%.
