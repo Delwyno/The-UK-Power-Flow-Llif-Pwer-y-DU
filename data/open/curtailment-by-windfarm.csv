@@ -461,3 +461,8 @@ date,wind_farm,site_id,scheme,turned_down_mwh,payments_gbp,gbp_per_mwh
 2026-12-21,Seagreen,seagreen,part,1462,18898,12.93
 2026-12-21,Beatrice,beatrice,ic,78,3733,47.86
 2026-12-21,Neart na Gaoithe,nng,cfd,155,554,3.57
+2026-12-22,Moray West,moraywest,part,13078,0,0.0
+2026-12-22,Moray East,morayeast,cfd,11550,0,0.0
+2026-12-22,Seagreen,seagreen,part,2996,41222,13.76
+2026-12-22,Neart na Gaoithe,nng,cfd,557,18981,34.08
+2026-12-22,Beatrice,beatrice,ic,355,25202,70.99
