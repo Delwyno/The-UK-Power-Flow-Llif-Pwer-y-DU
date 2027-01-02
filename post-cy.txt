@@ -1,0 +1,16 @@
+Ddoe ar y grid (Gwener 1 Ion)
+Gwynt wedi’i droi i lawr: 2.8 GWh, £0 wedi’i dalu i ffermydd gwynt
+(net −£86,000 ar ôl i £86,000 gael ei dalu’n ôl)
+Nwy wedi’i droi i fyny oherwydd cyfyngiadau’r grid: £2.6 miliwn
+Carbon cyfartalog: 107 gCO₂/kWh (isel). Glanaf: 23:30 (55), mwyaf budr: 09:30 (137)
+Gwynt a gynhyrchodd 33% o drydan Prydain, nwy 17%. 53% o wynt, solar, niwclear a dŵr.
+101% yn fwy budr na’r 7 diwrnod blaenorol.
+Digon i bweru tua 370,000 o gartrefi am ddiwrnod: dyna’r gwynt a droddwyd i lawr.
+Galw ar y grid trawsyrru: isaf 23.7 GW (05:00), uchaf 39.1 GW (17:30).
+Rhanbarth glanaf: Gogledd yr Alban (0). Mwyaf budr: De Cymru (231).
+Rhagolwg Dydd Sadwrn: glanaf 02:30–06:30 (tua 79 gCO₂/kWh).
+Map byw: https://delwyno.github.io/The-UK-Power-Flow-Llif-Pwer-y-DU/
+Data: NESO, Elexon BMRS
+
+Testun amgen ar gyfer y ddelwedd:
+Cerdyn yn dangos Dydd Gwener 1 Ionawr ar grid trydan Prydain: 2.8 GWh o wynt wedi’i droi i lawr, dwysedd carbon cyfartalog o 107 gCO₂/kWh, siart bob hanner awr a chymysgedd cynhyrchu: gwynt 33%, nwy 17%.
