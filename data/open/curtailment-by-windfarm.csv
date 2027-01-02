@@ -509,3 +509,5 @@ date,wind_farm,site_id,scheme,turned_down_mwh,payments_gbp,gbp_per_mwh
 2026-12-31,Moray West,moraywest,part,7167,659,0.09
 2026-12-31,Moray East,morayeast,cfd,7379,8404,1.14
 2026-12-31,Hornsea One,hornsea1,ic,11,1345,122.27
+2027-01-01,Moray East,morayeast,cfd,1407,0,0.0
+2027-01-01,Moray West,moraywest,part,1372,0,0.0
